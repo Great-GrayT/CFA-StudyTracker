@@ -1,4 +1,5 @@
 import type { StudyPlan } from "@prisma/client";
+import { parsePeriods } from "../core/availability";
 import { db } from "./db";
 import {
   targetDailyPace,
@@ -64,19 +65,21 @@ export async function writeSnapshotForPlan(plan: StudyPlan, today: Date): Promis
     }),
   ]);
 
+  const periods = parsePeriods(plan.availabilityPeriods);
   const holidays = holidayRows.filter((h) => !h.released).map((h) => ({ start: h.startDate, end: h.endDate }));
 
   // The pace rate is fixed from the plan's whole start-to-exam span rather than
   // recomputed from today's remaining backlog. Recomputing would make the
   // target chase the actual, so falling behind could never be detected.
   const totalLosCount = losRows.length;
-  const totalHoursWhole = remainingHours(weeklyAvailability, plan.startDate, plan.examDate, holidays);
+  const totalHoursWhole = remainingHours(weeklyAvailability, plan.startDate, plan.examDate, holidays, periods);
   const basePaceRate = targetDailyPace(totalLosCount, totalLosCount, totalHoursWhole);
   const hoursElapsedBeforeToday = remainingHours(
     weeklyAvailability,
     plan.startDate,
     addUTCDays(today, -1),
     holidays,
+    periods,
   );
   const targetCumulative = Math.max(
     0,

@@ -9,15 +9,18 @@ import { RegionError } from "@/components/states/region-states";
 import { PlannerSettings } from "@/components/planner-settings";
 import { api, ApiError, messageForStatus } from "@/lib/api";
 import { useHolidays, usePlanPackages } from "@/lib/hooks";
-import { hoursBetween, startOfUTCDay } from "@/lib/pace";
+import { startOfUTCDay, toISODate } from "@/lib/pace";
 import { invalidateAfterSetup } from "@/lib/plan-invalidation";
-import { WEEKDAYS, type Plan, type WeeklyAvailability, type PackageRole } from "@/lib/types";
+import { totals, validatePeriod } from "@/lib/periods";
+import { WEEKDAYS, type AvailabilityPeriod, type Plan, type WeeklyAvailability, type PackageRole } from "@/lib/types";
 import { useOnline } from "@/hooks/use-online";
 import { ExamDateEditor } from "./exam-date-editor";
 import { HolidaysEditor } from "./holidays-editor";
 import { HoursEditor } from "./hours-editor";
 import { PackagesEditor, type PackageDraft } from "./packages-editor";
 import { PriorWorkForm } from "./prior-work-form";
+import { PeriodCalendar } from "./period-calendar";
+import { PeriodsEditor } from "./periods-editor";
 import { PriorityEditor } from "./priority-editor";
 
 const hoursFmt = new Intl.NumberFormat("en", { maximumFractionDigits: 1 });
@@ -41,24 +44,26 @@ export function SetupTab({ plan }: { plan: Plan }) {
 
   const [hoursDraft, setHoursDraft] = useState<WeeklyAvailability | null>(null);
   const [packagesDraft, setPackagesDraft] = useState<PackageDraft[] | null>(null);
-  const [saving, setSaving] = useState<"hours" | "packages" | null>(null);
+  const [periodsDraft, setPeriodsDraft] = useState<AvailabilityPeriod[] | null>(null);
+  const [selectedPeriod, setSelectedPeriod] = useState<string | null>(null);
+  const [saving, setSaving] = useState<"hours" | "periods" | "packages" | null>(null);
 
   const hours = hoursDraft ?? plan.weeklyAvailability;
   const weeklyTotal = WEEKDAYS.reduce((sum, day) => sum + (hours[day] ?? 0), 0);
   const hoursDirty = hoursDraft !== null && WEEKDAYS.some((d) => hoursDraft[d] !== plan.weeklyAvailability[d]);
 
-  // What the hours leave before the exam, after holidays come off. The same
-  // figure Pace uses, so the line and the pace sentence agree.
+  const savedPeriods = plan.availabilityPeriods ?? [];
+  const periods = periodsDraft ?? savedPeriods;
+  const periodsDirty = periodsDraft !== null && JSON.stringify(periodsDraft) !== JSON.stringify(savedPeriods);
+  const periodsInvalid = periods.some((p) => validatePeriod(p) !== null);
+  const todayIso = useMemo(() => toISODate(startOfUTCDay(new Date())), []);
+
+  // Same day-by-day sum as the period calendar, so the line and the calendar totals agree.
   const weeksLeft = useMemo(() => {
     if (!holidays.data) return null;
-    const today = startOfUTCDay(new Date());
-    const exam = startOfUTCDay(new Date(plan.examDate));
-    const ranges = holidays.data.map((h) => ({
-      start: startOfUTCDay(new Date(h.startDate)),
-      end: startOfUTCDay(new Date(h.endDate)),
-    }));
-    return hoursBetween(hours, today, exam, ranges);
-  }, [hours, plan.examDate, holidays.data]);
+    const exam = toISODate(startOfUTCDay(new Date(plan.examDate)));
+    return totals(todayIso, exam, hours, periods, holidays.data).withPeriods;
+  }, [hours, periods, plan.examDate, holidays.data, todayIso]);
 
   const savedPackages: PackageDraft[] = (planPackages.data ?? []).map((p) => ({
     packageId: p.packageId,
@@ -73,7 +78,7 @@ export function SetupTab({ plan }: { plan: Plan }) {
         return !s || !sameRoles(s.roles, d.roles);
       }));
 
-  async function run(kind: "hours" | "packages", task: () => Promise<void>, failure: string) {
+  async function run(kind: "hours" | "periods" | "packages", task: () => Promise<void>, failure: string) {
     setSaving(kind);
     try {
       await task();
@@ -95,6 +100,19 @@ export function SetupTab({ plan }: { plan: Plan }) {
         setHoursDraft(null);
       },
       "Failed to save hours.",
+    );
+  }
+
+  function savePeriods() {
+    if (!periodsDraft || periodsInvalid) return;
+    void run(
+      "periods",
+      async () => {
+        await api.patch(`plans/${planId}`, { availabilityPeriods: periodsDraft });
+        toast.success("Study periods saved. Pace updated.");
+        setPeriodsDraft(null);
+      },
+      "Failed to save study periods.",
     );
   }
 
@@ -155,6 +173,47 @@ export function SetupTab({ plan }: { plan: Plan }) {
             onCancel={() => setHoursDraft(null)}
           />
         ) : null}
+
+        <div className="border-border mt-2 flex flex-col gap-3 border-t pt-6">
+          <h3 className="text-[14px] font-semibold">Study periods</h3>
+          <p className="text-muted-foreground text-[13px]">
+            Each period adds or removes hours per weekday, on top of the base week, between two dates. Overlapping
+            periods add up, and each day is held between 0 and 12 hours.
+          </p>
+          <div className="grid items-start gap-8 md:grid-cols-[minmax(0,410px)_minmax(0,1fr)]">
+            <div className="flex min-w-0 flex-col gap-4">
+              <PeriodsEditor
+                value={periods}
+                disabled={saving !== null}
+                todayIso={todayIso}
+                selectedId={selectedPeriod}
+                onSelect={setSelectedPeriod}
+                onChange={(next) => setPeriodsDraft(next)}
+              />
+              {periodsDirty ? (
+                <SaveBar
+                  label="Save study periods"
+                  saving={saving === "periods"}
+                  disabled={periodsInvalid || (saving !== null && saving !== "periods")}
+                  onSave={savePeriods}
+                  onCancel={() => setPeriodsDraft(null)}
+                  note={periodsInvalid ? "Fix the periods marked above to save." : undefined}
+                />
+              ) : null}
+            </div>
+            <div className="min-w-0">
+              <PeriodCalendar
+                weekly={hours}
+                periods={periods}
+                holidays={holidays.data ?? []}
+                todayIso={todayIso}
+                examIso={plan.examDate.slice(0, 10)}
+                selectedId={selectedPeriod}
+                onSelect={setSelectedPeriod}
+              />
+            </div>
+          </div>
+        </div>
       </Section>
 
       <Section title="Holidays">

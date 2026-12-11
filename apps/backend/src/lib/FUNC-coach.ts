@@ -23,6 +23,7 @@ import { daySlots, messagesFor } from "../core/coach-ladder";
 import { ladderFacts, type LadderFacts } from "../core/coach-facts";
 import { getProjection } from "./FUNC-projection";
 import { dialogueFor, type DialogueKey, type DialogueVars, type LineContext } from "../core/coach-dialogue";
+import { hoursOn, parsePeriods, type AvailabilityPeriod } from "../core/availability";
 import { missedStudyDays, type WeeklyAvailability } from "../core/pace";
 import { holidayFacts } from "../core/holiday";
 import { unsubscribeUrl } from "./FUNC-unsubscribe";
@@ -41,7 +42,6 @@ const MS_PER_DAY = 24 * 60 * 60 * 1000;
 // FUNC-schedule.ts both use for plan dates, duplicated here per this
 // codebase's existing pattern of not sharing these tiny helpers across files
 // (see cron/tick/route.ts, progress/route.ts).
-const WEEKDAY_KEYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"] as const;
 
 const KIND_LABELS: Record<string, string> = {
   read: "Reading",
@@ -88,6 +88,7 @@ type TodayTask = {
 async function computeStreakDays(
   planId: string,
   weeklyAvailability: Record<string, number>,
+  periods: AvailabilityPeriod[],
   startDate: Date,
   yesterday: Date,
 ): Promise<number> {
@@ -102,8 +103,8 @@ async function computeStreakDays(
   const holidays = holidayRows.filter((h) => !h.released).map((h) => ({ start: h.startDate, end: h.endDate }));
   const availability = weeklyAvailability as unknown as WeeklyAvailability;
 
-  const missedSet = new Set(missedStudyDays(availability, loggedDates, { from, to: yesterday }, holidays));
-  const studyDaySet = new Set(missedStudyDays(availability, [], { from, to: yesterday }, holidays));
+  const missedSet = new Set(missedStudyDays(availability, loggedDates, { from, to: yesterday }, holidays, periods));
+  const studyDaySet = new Set(missedStudyDays(availability, [], { from, to: yesterday }, holidays, periods));
 
   let streakDays = 0;
   let cursor = yesterday;
@@ -303,7 +304,7 @@ export async function runCoachForPlan(
   }
 
   const weeklyAvailability = plan.weeklyAvailability as Record<string, number>;
-  const streakDays = await computeStreakDays(planId, weeklyAvailability, plan.startDate, yesterday);
+  const streakDays = await computeStreakDays(planId, weeklyAvailability, parsePeriods(plan.availabilityPeriods), plan.startDate, yesterday);
 
   let droppedCount = 0;
   if (anchorCandidates.includes("prescription") && streakDays >= 1) {
@@ -506,7 +507,7 @@ export async function buildCoachContext(
   const readingNames = new Map(readingRows.map((r) => [r.id, r.name]));
 
   const taskMinutes = todayTasks.reduce((sum, t) => sum + t.estimatedMinutes, 0);
-  const availableMinutes = weeklyAvailability[WEEKDAY_KEYS[todayDate.getUTCDay()]] ?? 0;
+  const availableMinutes = hoursOn(localDate, weeklyAvailability, parsePeriods(plan.availabilityPeriods));
 
   const holidayRows = await db.planHoliday.findMany({ where: { planId } });
   // The full three-act picture rather than just "is today off". The day before
@@ -723,6 +724,7 @@ export async function previewCoach(
   const streakDays = await computeStreakDays(
     planId,
     plan.weeklyAvailability as Record<string, number>,
+    parsePeriods(plan.availabilityPeriods),
     plan.startDate,
     yesterday,
   );

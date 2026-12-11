@@ -2,6 +2,8 @@
 // Tasks 9-13 import these to compute plan progress; keep every function
 // deterministic and side-effect free so the math is independently verifiable.
 
+import { hoursOn, type AvailabilityPeriod } from "./availability";
+
 export type WeeklyAvailability = {
   mon: number;
   tue: number;
@@ -60,8 +62,13 @@ function isWithinAnyRange(day: Date, ranges: DateRange[]): boolean {
   });
 }
 
-function plannedHoursFor(weeklyAvailability: WeeklyAvailability, day: Date): number {
-  return weeklyAvailability[WEEKDAY_KEYS[day.getUTCDay()]];
+function plannedHoursFor(
+  weeklyAvailability: WeeklyAvailability,
+  day: Date,
+  periods: AvailabilityPeriod[] = [],
+): number {
+  if (periods.length === 0) return weeklyAvailability[WEEKDAY_KEYS[day.getUTCDay()]];
+  return hoursOn(toISODate(day), weeklyAvailability, periods);
 }
 
 function round2(n: number): number {
@@ -79,7 +86,20 @@ function round2(n: number): number {
  * either end of the range, the total is the same either way. O(1): no loop
  * over the span itself, only ever at most 6 iterations for the remainder.
  */
-function sumAvailability(weeklyAvailability: WeeklyAvailability, start: Date, end: Date): number {
+function sumAvailability(
+  weeklyAvailability: WeeklyAvailability,
+  start: Date,
+  end: Date,
+  periods: AvailabilityPeriod[] = [],
+): number {
+  // Periods break the weekly repetition, so walk the days (plans are months long, not decades).
+  if (periods.length > 0) {
+    let sum = 0;
+    for (let d = start; d.getTime() <= end.getTime(); d = addUTCDays(d, 1)) {
+      sum += plannedHoursFor(weeklyAvailability, d, periods);
+    }
+    return sum;
+  }
   const totalDays = Math.round((end.getTime() - start.getTime()) / MS_PER_DAY) + 1;
   const fullWeeks = Math.floor(totalDays / 7);
   const remainderDays = totalDays % 7;
@@ -109,13 +129,14 @@ export function remainingHours(
   weeklyAvailability: WeeklyAvailability,
   from: Date,
   examDate: Date,
-  holidays: DateRange[]
+  holidays: DateRange[],
+  periods: AvailabilityPeriod[] = [],
 ): number {
   const start = startOfUTCDay(from);
   const end = startOfUTCDay(examDate);
   if (end.getTime() < start.getTime()) return 0;
 
-  const total = sumAvailability(weeklyAvailability, start, end);
+  const total = sumAvailability(weeklyAvailability, start, end, periods);
 
   // Clip each holiday range to [start, end], then merge overlaps (a sweep
   // over start-sorted intervals) before summing, so a day double-covered by
@@ -134,7 +155,7 @@ export function remainingHours(
   for (const r of clipped) {
     const segStart = Math.max(r.start, mergedEnd + MS_PER_DAY);
     if (segStart > r.end) continue; // fully covered by a previous (earlier-starting, longer) range already
-    holidayHours += sumAvailability(weeklyAvailability, new Date(segStart), new Date(r.end));
+    holidayHours += sumAvailability(weeklyAvailability, new Date(segStart), new Date(r.end), periods);
     mergedEnd = Math.max(mergedEnd, r.end);
   }
 
@@ -246,7 +267,8 @@ export function missedStudyDays(
   weeklyAvailability: WeeklyAvailability,
   loggedDates: Date[],
   { from, to }: { from: Date; to: Date },
-  holidays: DateRange[]
+  holidays: DateRange[],
+  periods: AvailabilityPeriod[] = [],
 ): string[] {
   const loggedKeys = new Set(loggedDates.map((d) => toISODate(d)));
   const start = startOfUTCDay(from);
@@ -254,7 +276,7 @@ export function missedStudyDays(
 
   const missed: string[] = [];
   for (let d = start; d.getTime() <= end.getTime(); d = addUTCDays(d, 1)) {
-    if (plannedHoursFor(weeklyAvailability, d) <= 0) continue;
+    if (plannedHoursFor(weeklyAvailability, d, periods) <= 0) continue;
     if (isWithinAnyRange(d, holidays)) continue;
     const iso = toISODate(d);
     if (!loggedKeys.has(iso)) missed.push(iso);

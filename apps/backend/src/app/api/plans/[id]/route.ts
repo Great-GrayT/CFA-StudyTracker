@@ -2,6 +2,7 @@ import { Prisma } from "@prisma/client";
 import { db } from "../../../../lib/db";
 import { requireUser } from "../../../../lib/FUNC-auth";
 import { patchPlanSchema } from "../../../../lib/validation";
+import { parsePeriods } from "../../../../core/availability";
 import { parseTuning } from "../../../../core/tuning";
 import { todayIn } from "../../../../lib/FUNC-today";
 import { generateHorizon } from "../../../../lib/FUNC-schedule";
@@ -56,6 +57,10 @@ export async function PATCH(req: Request): Promise<Response> {
   if (parsed.data.examDate !== undefined) data.examDate = parsed.data.examDate;
   if (parsed.data.weeklyAvailability !== undefined) {
     data.weeklyAvailability = parsed.data.weeklyAvailability as Prisma.InputJsonValue;
+  }
+  if (parsed.data.availabilityPeriods !== undefined) {
+    data.availabilityPeriods =
+      parsed.data.availabilityPeriods.length > 0 ? (parsed.data.availabilityPeriods as Prisma.InputJsonValue) : Prisma.DbNull;
   }
   if (parsed.data.timeZone !== undefined) data.timeZone = parsed.data.timeZone;
   if (parsed.data.emailCoach !== undefined) data.emailCoach = parsed.data.emailCoach;
@@ -152,6 +157,7 @@ export async function PATCH(req: Request): Promise<Response> {
   // reads it as the setting not having taken.
   const replans =
     parsed.data.weeklyAvailability !== undefined ||
+    parsed.data.availabilityPeriods !== undefined ||
     parsed.data.examDate !== undefined ||
     parsed.data.planMode !== undefined ||
     parsed.data.reviewPolicy !== undefined ||
@@ -173,7 +179,7 @@ export async function PATCH(req: Request): Promise<Response> {
   }
 
   return Response.json(
-    { ...updated, tuning: effectiveTuning, rejectedTuning },
+    { ...updated, availabilityPeriods: parsePeriods(updated.availabilityPeriods), tuning: effectiveTuning, rejectedTuning },
     { status: 200 },
   );
 }

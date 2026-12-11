@@ -3,6 +3,7 @@
 // mock topic scores, holidays), so past and future share one shape.
 import { db } from "./db";
 import { generateHorizon, horizonVersion, type HorizonResult } from "./FUNC-schedule";
+import { hoursOn, parsePeriods } from "../core/availability";
 import { adequateMinutes } from "../core/steps/catalog";
 import { MIN_PER_QUESTION, DEFAULT_RULES, type StepRules } from "../core/steps/rules";
 import { adequacyNeeded, adequateQuestionCount } from "../core/steps/work";
@@ -429,9 +430,9 @@ export async function buildProjection(planId: string, today: string): Promise<Pr
   // The engine's own remaining work, so penalty extras and unplaced work count as left.
   const leftMin = Math.round(hz.metrics.requiredMinutes);
   // Same day arithmetic as the scheduler's caps: weekday hours, none on a holiday that still stands.
-  const plan = await db.studyPlan.findUnique({ where: { id: planId }, select: { weeklyAvailability: true, startDate: true } });
+  const plan = await db.studyPlan.findUnique({ where: { id: planId }, select: { weeklyAvailability: true, availabilityPeriods: true, startDate: true } });
   const avail = (plan?.weeklyAvailability ?? {}) as Record<string, number>;
-  const WEEKDAY = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+  const periods = parsePeriods(plan?.availabilityPeriods);
   const live = holidays.filter((h) => !h.released);
   const daysLeft = Math.max(0, diffDays(asOf, hz.exam));
   let workDays = 0, availMin = 0;
@@ -439,7 +440,7 @@ export async function buildProjection(planId: string, today: string): Promise<Pr
     const date = addDays(asOf, i);
     if (live.some((h) => iso(h.startDate) <= date && date <= iso(h.endDate))) continue;
     workDays++;
-    availMin += Math.max(0, Number(avail[WEEKDAY[new Date(`${date}T00:00:00Z`).getUTCDay()]!] ?? 0) || 0) * 60;
+    availMin += hoursOn(date, avail, periods) * 60;
   }
   const allMods = sections.flatMap((s) => s.questions);
   const questions = {

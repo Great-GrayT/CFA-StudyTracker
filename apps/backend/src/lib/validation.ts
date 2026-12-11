@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { availabilityPeriodsSchema } from "../core/availability";
 import { TUNING_RANGES } from "../core/tuning";
 import { formatSchedule, parseSchedule } from "../core/slots";
 
@@ -102,6 +103,7 @@ export const tuningSchema = z
 export const patchPlanSchema = z.object({
   examDate: examDateSchema.optional(),
   weeklyAvailability: weeklyAvailabilitySchema.optional(),
+  availabilityPeriods: availabilityPeriodsSchema.optional(),
   timeZone: timeZoneSchema.optional(),
   // Closed sets, matching the StudyPlan column comments. One per channel,
   // because wanting the full written briefing in your inbox and only the

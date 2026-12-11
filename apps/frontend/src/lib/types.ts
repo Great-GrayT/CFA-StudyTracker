@@ -36,6 +36,15 @@ export const WEEKDAY_LABELS: Record<keyof WeeklyAvailability, string> = {
 /** How much of the study coach one delivery channel sends. */
 export type CoachPreference = "all" | "debrief-only" | "off";
 
+/** A dated change to the base week: positive adds hours, negative removes them. */
+export type AvailabilityPeriod = {
+  id: string;
+  name: string;
+  start: string;
+  end: string;
+  delta: WeeklyAvailability;
+};
+
 export type Plan = {
   id: string;
   userId: string;
@@ -43,6 +52,7 @@ export type Plan = {
   examDate: string;
   startDate: string;
   weeklyAvailability: WeeklyAvailability;
+  availabilityPeriods: AvailabilityPeriod[];
   isActive: boolean;
   createdAt: string;
   // IANA zone the coach times its messages to. Set from the chosen city, and

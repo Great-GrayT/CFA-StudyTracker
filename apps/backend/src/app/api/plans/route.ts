@@ -1,4 +1,5 @@
 import type { Prisma } from "@prisma/client";
+import { parsePeriods } from "../../../core/availability";
 import { db } from "../../../lib/db";
 import { requireUser } from "../../../lib/FUNC-auth";
 import { createPlanSchema } from "../../../lib/validation";
@@ -16,7 +17,7 @@ export async function GET(req: Request): Promise<Response> {
     return Response.json({ error: "No active plan" }, { status: 404 });
   }
 
-  return Response.json(plan, { status: 200 });
+  return Response.json({ ...plan, availabilityPeriods: parsePeriods(plan.availabilityPeriods) }, { status: 200 });
 }
 
 export async function POST(req: Request): Promise<Response> {

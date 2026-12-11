@@ -38,6 +38,7 @@ const plan = (p: Partial<Plan> = {}): Plan => ({
   startDate: "2026-09-01",
   examDate: "2027-05-18",
   weeklyAvailability: fullWeek,
+  availabilityPeriods: [],
   isActive: true,
   createdAt: "2026-09-01",
   timeZone: "UTC",

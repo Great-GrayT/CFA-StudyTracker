@@ -192,6 +192,8 @@ model StudyPlan {
   examDate           DateTime
   startDate          DateTime           @default(now())
   weeklyAvailability Json
+  // Date-range overlays on the base week, null = none. See src/core/availability.ts.
+  availabilityPeriods Json?
   // Strategy for ordering tasks on each day (e.g., "curriculum", "weakness-first", "practice-dense")
   // Superseded as a candidate-facing choice by planMode below, but kept: it is
   // still what effort-return passes down to ordering.ts, and the existing

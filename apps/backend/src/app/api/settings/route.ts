@@ -1,3 +1,4 @@
+import { parsePeriods } from "../../../core/availability";
 import { db } from "../../../lib/db";
 import { requireUser } from "../../../lib/FUNC-auth";
 import {
@@ -117,6 +118,7 @@ export async function GET(req: Request): Promise<Response> {
             examDate: plan.examDate,
             startDate: plan.startDate,
             weeklyAvailability: plan.weeklyAvailability,
+            availabilityPeriods: parsePeriods(plan.availabilityPeriods),
             orderingStrategy: plan.orderingStrategy,
             timeZone: plan.timeZone,
             // One per channel. Both are closed sets of "all", "debrief-only",

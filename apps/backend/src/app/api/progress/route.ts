@@ -2,6 +2,7 @@ import { z } from "zod";
 import { db } from "../../../lib/db";
 import { requireUser } from "../../../lib/FUNC-auth";
 import { todayIn } from "../../../lib/FUNC-today";
+import { parsePeriods } from "../../../core/availability";
 import { OFF_PLAN } from "../../../core/task-credit";
 import { nextPlanTasks } from "../../../core/study-next-plan";
 import {
@@ -65,6 +66,7 @@ export async function GET(req: Request): Promise<Response> {
   const now = new Date();
   const today = startOfUTCDay(now);
   const weeklyAvailability = plan.weeklyAvailability as unknown as WeeklyAvailability;
+  const periods = parsePeriods(plan.availabilityPeriods);
 
   const [holidayRows, planPackageRows, losRows, logs, history] = await Promise.all([
     db.planHoliday.findMany({ where: { planId } }),
@@ -181,13 +183,14 @@ export async function GET(req: Request): Promise<Response> {
   // Baseline pace fixed at the plan's own start-to-exam span (recomputed
   // each request from startDate/examDate/template, since nothing is stored
   // between requests) - this is what projects a target for "today".
-  const totalHoursWhole = remainingHours(weeklyAvailability, plan.startDate, plan.examDate, holidays);
+  const totalHoursWhole = remainingHours(weeklyAvailability, plan.startDate, plan.examDate, holidays, periods);
   const basePaceRate = targetDailyPace(totalLosCount, totalLosCount, totalHoursWhole);
   const hoursElapsedBeforeToday = remainingHours(
     weeklyAvailability,
     plan.startDate,
     addUTCDays(today, -1),
     holidays,
+    periods,
   );
   const targetCumulative = Math.max(
     0,
@@ -253,6 +256,7 @@ export async function GET(req: Request): Promise<Response> {
         logs.map((l) => l.date),
         { from: window.start, to: window.end },
         holidays,
+        periods,
       )
     : [];
 

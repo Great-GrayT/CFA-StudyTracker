@@ -2,6 +2,7 @@
 // and writes only the next horizon (14 days) as PlanTask rows. Step state is derived
 // from history on every call, so undo, edits and self-states can never drift.
 import { db } from "./db";
+import { hoursOn, parsePeriods } from "../core/availability";
 import { parseTuning, rulesOf } from "../core/tuning";
 import { OFF_PLAN } from "../core/task-credit";
 import { buildCatalog } from "../core/steps/catalog";
@@ -342,6 +343,7 @@ async function planAndWrite(
       throw new Error(`weeklyAvailability.${day} must be hours as a number`);
     }
   }
+  const periods = parsePeriods(plan.availabilityPeriods);
   const holidays = await q.planHoliday.findMany({ where: { planId } });
   const windowTasks = await q.planTask.findMany({
     where: { planId, date: { gte: todayDate, lte: horizonEnd }, frozen: false },
@@ -364,7 +366,7 @@ async function planAndWrite(
   const nDays = Math.max(0, diffDays(today, exam));
   for (let i = 0; i < nDays; i++) {
     const date = addDays(today, i);
-    const base = Math.max(0, Number(avail[WEEKDAY[new Date(`${date}T00:00:00Z`).getUTCDay()]] ?? 0)) * 60;
+    const base = hoursOn(date, avail, periods) * 60;
     // A released holiday is studied through, so it carries no holidayId and counts as a normal day.
     const hol = holidays.find((h) => !h.released && iso(h.startDate) <= date && date <= iso(h.endDate));
     caps.push({ date, minutes: Math.max(0, base - (usedByDate.get(date) ?? 0)), holidayId: hol?.id ?? null });
