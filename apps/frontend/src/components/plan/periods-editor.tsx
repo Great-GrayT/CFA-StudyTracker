@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { Fragment, useEffect, useRef } from "react";
+import { Minus, Plus, Trash2 } from "lucide-react";
 import { format } from "date-fns";
 import { Button } from "@/components/ui/button";
 import { DatePicker } from "@/components/ui/date-picker";
@@ -68,6 +69,17 @@ export function PeriodsEditor({
 
   return (
     <div className="flex flex-col gap-3">
+      <div className="flex items-center justify-between gap-3">
+        <h3 className="text-[14px] font-semibold">Study periods</h3>
+        <Button variant="outline" size="sm" onClick={add} disabled={disabled || value.length >= MAX_PERIODS}>
+          <Plus aria-hidden /> Add period
+        </Button>
+      </div>
+      <p className="text-muted-foreground text-[14px]">
+        A period adds or removes hours per weekday on top of the base week, between two dates. Overlaps add up, and
+        each day is held between 0 and 12 hours.
+        {value.length >= MAX_PERIODS ? ` Up to ${MAX_PERIODS} periods.` : ""}
+      </p>
       {value.length === 0 ? (
         <p className="text-muted-foreground text-[14px]">No periods yet. Add one for a heavy work stretch or a leave week.</p>
       ) : (
@@ -84,16 +96,16 @@ export function PeriodsEditor({
                 onFocusCapture={() => onSelect(p.id)}
                 className={cn(
                   "border-border bg-background flex flex-col gap-3 rounded-sm border p-3",
-                  selected && "outline-ring outline-2 outline-offset-1",
+                  selected && "outline-[var(--focus)] outline-2 outline-offset-1",
                 )}
               >
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
                     aria-pressed={selected}
                     aria-label={`Show period ${periodLetter(i)}, ${label}, on the calendar`}
                     onClick={() => onSelect(selected ? null : p.id)}
-                    className="focus-visible:outline-ring size-8 shrink-0 bg-[var(--pc)] text-[14px] font-bold text-[var(--on-gate)] focus-visible:outline-2 focus-visible:outline-offset-2"
+                    className="focus-visible:outline-ring size-8 shrink-0 bg-[var(--pc)] text-[14px] font-bold text-[var(--on-gate)] focus-visible:outline-2 focus-visible:outline-offset-2 max-md:size-11"
                   >
                     {periodLetter(i)}
                   </button>
@@ -106,12 +118,29 @@ export function PeriodsEditor({
                     maxLength={MAX_NAME}
                     disabled={disabled}
                     onChange={(e) => patch(p.id, { name: e.target.value })}
-                    className="min-w-0 flex-1 font-semibold"
+                    className="min-w-0 flex-1 basis-40 font-semibold"
                   />
+                  <div className="flex items-center gap-2">
+                    {(["start", "end"] as const).map((k) => (
+                      <Fragment key={k}>
+                        {k === "end" ? <span className="text-muted-foreground text-[13px]">to</span> : null}
+                        <label htmlFor={`${p.id}-${k}`} className="sr-only">
+                          {k === "start" ? "From" : "To"}
+                        </label>
+                        <DatePicker
+                          id={`${p.id}-${k}`}
+                          className="w-[9.5rem] max-sm:w-[8.5rem]"
+                          disabled={disabled}
+                          value={toLocal(p[k])}
+                          onChange={(d) => d && patch(p.id, { [k]: format(d, "yyyy-MM-dd") })}
+                        />
+                      </Fragment>
+                    ))}
+                  </div>
                   <Button
                     variant="outline"
-                    size="sm"
-                    className="max-md:h-11"
+                    size="icon"
+                    className="max-md:size-11"
                     disabled={disabled}
                     aria-label={`Remove ${label}`}
                     onClick={() => {
@@ -119,57 +148,38 @@ export function PeriodsEditor({
                       onChange(value.filter((x) => x.id !== p.id));
                     }}
                   >
-                    Remove
+                    <Trash2 aria-hidden />
                   </Button>
                 </div>
 
-                <div className="flex flex-wrap gap-x-4 gap-y-2">
-                  {(["start", "end"] as const).map((k) => (
-                    <div key={k} className="flex items-center gap-2">
-                      <label htmlFor={`${p.id}-${k}`} className="text-muted-foreground text-[13px]">
-                        {k === "start" ? "From" : "To"}
-                      </label>
-                      <DatePicker
-                        id={`${p.id}-${k}`}
-                        className="w-44"
-                        disabled={disabled}
-                        value={toLocal(p[k])}
-                        onChange={(d) => d && patch(p.id, { [k]: format(d, "yyyy-MM-dd") })}
-                      />
-                    </div>
-                  ))}
-                </div>
-
-                <div className="grid grid-cols-7 gap-1">
+                <div className="grid grid-cols-4 gap-x-2 gap-y-2 min-[420px]:grid-cols-7">
                   {WEEKDAYS.map((day, k) => {
                     const v = p.delta[day];
                     const set = (n: number) =>
                       patch(p.id, { delta: { ...p.delta, [day]: Math.max(-LIMIT, Math.min(LIMIT, n)) } });
+                    const where = `${label}, ${WEEKDAY_LABELS[day]}`;
                     return (
-                      <div
-                        key={day}
-                        role="group"
-                        aria-label={`${label}, ${WEEKDAY_LABELS[day]} hours`}
-                        className="flex min-w-0 flex-col items-center gap-0.5"
-                      >
-                        <span className="text-muted-foreground text-[11.5px]">{SHORT[k]}</span>
-                        <StepButton label="Add half an hour" disabled={disabled || v >= LIMIT} onClick={() => set(v + 0.5)}>
-                          +
-                        </StepButton>
-                        <output
-                          aria-label={v === 0 ? "No change" : `${v > 0 ? "Plus" : "Minus"} ${formatHours(Math.abs(v))} hours`}
-                          className={cn(
-                            "text-[14px] leading-7 tabular-nums",
-                            v > 0 && "font-bold text-[var(--strong)]",
-                            v < 0 && "font-bold text-[var(--alarm-ink)]",
-                            v === 0 && "text-muted-foreground",
-                          )}
-                        >
-                          {formatSigned(v)}
-                        </output>
-                        <StepButton label="Remove half an hour" disabled={disabled || v <= -LIMIT} onClick={() => set(v - 0.5)}>
-                          {"−"}
-                        </StepButton>
+                      <div key={day} role="group" aria-label={`${where} hours`} className="flex min-w-0 flex-col gap-0.5">
+                        <span className="text-muted-foreground text-center text-[12px]">{SHORT[k]}</span>
+                        <div className="flex items-center justify-between gap-0.5">
+                          <StepButton label={`${where}, remove half an hour`} disabled={disabled || v <= -LIMIT} onClick={() => set(v - 0.5)}>
+                            <Minus aria-hidden className="size-3.5" />
+                          </StepButton>
+                          <output
+                            aria-label={v === 0 ? "No change" : `${v > 0 ? "Plus" : "Minus"} ${formatHours(Math.abs(v))} hours`}
+                            className={cn(
+                              "min-w-[2.5ch] text-center text-[13px] tabular-nums",
+                              v > 0 && "font-bold text-[var(--strong)]",
+                              v < 0 && "font-bold text-[var(--alarm-ink)]",
+                              v === 0 && "text-muted-foreground",
+                            )}
+                          >
+                            {formatSigned(v)}
+                          </output>
+                          <StepButton label={`${where}, add half an hour`} disabled={disabled || v >= LIMIT} onClick={() => set(v + 0.5)}>
+                            <Plus aria-hidden className="size-3.5" />
+                          </StepButton>
+                        </div>
                       </div>
                     );
                   })}
@@ -185,14 +195,6 @@ export function PeriodsEditor({
           })}
         </ul>
       )}
-      <div className="flex flex-wrap items-center gap-3">
-        <Button variant="outline" className="max-md:h-11" onClick={add} disabled={disabled || value.length >= MAX_PERIODS}>
-          Add period
-        </Button>
-        {value.length >= MAX_PERIODS ? (
-          <span className="text-muted-foreground text-[13px]">Up to {MAX_PERIODS} periods.</span>
-        ) : null}
-      </div>
     </div>
   );
 }
@@ -208,13 +210,14 @@ function StepButton({
   onClick: () => void;
   children: React.ReactNode;
 }) {
+  // Visible box is 28px; padding-free touch target grows to 44px on coarse pointers.
   return (
     <button
       type="button"
       aria-label={label}
       disabled={disabled}
       onClick={onClick}
-      className="border-input bg-card hover:bg-accent focus-visible:outline-ring h-8 w-full min-w-0 rounded-sm border text-[15px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 md:h-7"
+      className="border-input bg-card hover:bg-accent focus-visible:outline-ring flex h-7 min-w-7 shrink-0 items-center justify-center rounded-sm border focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:min-w-11 max-[420px]:[@media(pointer:coarse)]:min-w-9"
     >
       {children}
     </button>

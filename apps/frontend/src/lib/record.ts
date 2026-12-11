@@ -6,13 +6,14 @@ import type { DeclarationItem, StepNo } from "./types";
 const SESSION_KINDS = new Set<string>(["content-notes", "content-video", "eocq", "questions", "review"]);
 
 // The step engine writes its own task kinds (backend core/steps/work.ts); the
-// sheet's toggle uses session kinds. Answer review shows as Review, which asks
-// for no question counts: the task route needs none.
-const ENGINE_TO_SHEET: Record<string, SessionKind> = {
+// sheet's toggle uses session kinds. Answer review is its own display type: the
+// sessions API has no such kind, so it exists only while locked to a task.
+export type SheetKind = SessionKind | "answer-review";
+const ENGINE_TO_SHEET: Record<string, SheetKind> = {
   read: "content-notes",
   questions: "questions",
   review: "review",
-  "answer-review": "review",
+  "answer-review": "answer-review",
 };
 const MATCHES: Record<string, SessionKind[]> = {
   read: ["content-notes", "content-video"],
@@ -20,7 +21,7 @@ const MATCHES: Record<string, SessionKind[]> = {
 };
 
 /** The sheet kind a task displays as; undefined for mocks. */
-export function sheetKindForTask(taskKind: string): SessionKind | undefined {
+export function sheetKindForTask(taskKind: string): SheetKind | undefined {
   if (SESSION_KINDS.has(taskKind)) return taskKind as SessionKind;
   return ENGINE_TO_SHEET[taskKind];
 }
@@ -35,7 +36,7 @@ export function taskMatchesKind(taskKind: string, kind: SessionKind): boolean {
 type PresetInput = { taskId?: string; losId?: string; date?: string };
 type TopicLike = { id: string; readings: { id: string; los: { id: string }[] }[] };
 type TaskLike = { id: string; kind: string; readingIds: string[]; packageId?: string | null };
-export type PresetFields = { topicId?: string; readingId?: string; kind?: SessionKind; packageId?: string };
+export type PresetFields = { topicId?: string; readingId?: string; kind?: SheetKind; packageId?: string };
 
 /**
  * The fields a preset sets, or undefined while what it needs is still loading.

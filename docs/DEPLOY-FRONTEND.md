@@ -64,7 +64,7 @@ Then deploy:
 npx vercel --prod
 ```
 
-Note the production URL. Everything below needs it.
+Note the production URL. Everything below needs it. Current production frontend: https://study-cfa.vercel.app (API: https://cfa.polarislab.ir).
 
 ## 3. Update the backend's environment (you, over SSH)
 

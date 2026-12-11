@@ -16,14 +16,13 @@ import { stepForTask } from "@/lib/record";
 import { useState } from "react";
 import { useProjection } from "@/lib/hooks";
 import { findModule, penaltyExtraQuestions, questionStats } from "@/lib/question-stats";
-import { QuestionStatsBlock } from "./question-stats";
+import { StatValue } from "./question-stats";
 import { useRecord } from "@/components/record/record-provider";
 import { useUndoRecord } from "@/components/record/use-undo-record";
 import { cn } from "@/lib/utils";
 import { kindLabel, minutesShort, paceHint, postponedLabel, sortCells } from "@/lib/today";
 import type { PrescribedDay, PrescribedMaterial, PrescribedTask } from "@/lib/types";
 import { RegionError } from "@/components/states/region-states";
-import { TruncatedText } from "@/components/states/truncated-text";
 
 const shortDay = new Intl.DateTimeFormat("en-GB", {
   weekday: "long",
@@ -148,111 +147,126 @@ function WorkRow({
       )
     : null;
   const canDeclare = !recorded && !task.offPlan && step !== null && !!readingId;
+  const hasMeta = !!stats || (!!speed && !done) || !!task.postponedFrom || task.offPlan || canDeclare;
 
   return (
     <li className="border-border border-b">
-    {/* The main line is the same for every row; stats never share it, so they cannot squeeze the name. */}
-    <div
-      className={cn(
-        "flex min-h-11 flex-wrap items-center gap-x-3 gap-y-1 py-1.5 md:min-h-9 md:flex-nowrap md:py-1",
-        // Settles into its recorded look rather than snapping.
-        "transition-colors duration-(--dur-move) ease-(--ease-settle) motion-reduce:transition-none",
-      )}
-    >
-      {/* Data mark: empty square planned, half partway, full done. */}
-      <span
-        aria-hidden="true"
+      {/* Top-aligned: the name may wrap to two lines, and actions line up with its first line. */}
+      <div
         className={cn(
-          "border-foreground/60 relative size-3 shrink-0 border",
-          done && "bg-primary border-primary",
-          partial && "border-primary bg-[linear-gradient(to_top,var(--claimed)_50%,transparent_50%)]",
+          "flex min-h-11 flex-wrap items-start gap-x-3 gap-y-1 py-0 md:min-h-9 md:flex-nowrap",
+          // Settles into its recorded look rather than snapping.
+          "transition-colors duration-(--dur-move) ease-(--ease-settle) motion-reduce:transition-none",
         )}
-      />
-      <span className="text-muted-foreground w-24 shrink-0 text-[13px] max-md:w-auto">{kindLabel(task.kind)}</span>
-
-      <span className="flex min-w-0 flex-1 basis-40 items-center gap-2">
-        <TruncatedText text={moduleName} className={cn("text-[14px]", recorded && "text-muted-foreground")} />
-      </span>
-
-      {task.postponedFrom || task.offPlan || (speed && !done) ? (
-        <span className="flex shrink-0 gap-1.5 max-md:order-last max-md:basis-full max-md:pl-6">
-          {speed && !done ? (
-            <Badge
-              variant="outline"
-              title={speed.long}
-              aria-label={speed.long}
-              className="rounded-sm border-[var(--gate)] px-1.5 text-[12px] font-medium text-[var(--gate-ink)]"
-            >
-              {speed.short}
-            </Badge>
-          ) : null}
-          {task.postponedFrom ? (
-            <Badge variant="outline" className="rounded-sm px-1.5 text-[12px] font-medium">
-              {postponedLabel(task.postponedFrom)}
-            </Badge>
-          ) : null}
-          {task.offPlan ? (
-            <Badge variant="outline" className="text-muted-foreground rounded-sm px-1.5 text-[12px] font-medium">
-              Off plan
-            </Badge>
-          ) : null}
+      >
+        {/* Data mark: empty square planned, half partway, full done. */}
+        <span
+          aria-hidden="true"
+          className={cn(
+            "border-foreground/60 relative mt-2.5 size-3 shrink-0 border",
+            done && "bg-primary border-primary",
+            partial && "border-primary bg-[linear-gradient(to_top,var(--claimed)_50%,transparent_50%)]",
+          )}
+        />
+        <span className="text-muted-foreground w-24 shrink-0 py-1.5 text-[13px] leading-5 max-md:w-auto">
+          {kindLabel(task.kind)}
         </span>
-      ) : null}
 
-      <span className="text-muted-foreground shrink-0 text-right text-[13px] tabular-nums md:w-24">
-        {done
-          ? `done ${minutesShort(task.actualMinutes ?? task.estimatedMinutes)}`
-          : partial
-            ? `${minutesShort(task.actualMinutes ?? 0)} of ${minutesShort(task.estimatedMinutes)}`
-            : minutesShort(task.estimatedMinutes)}
-      </span>
-
-      <span className="flex shrink-0 items-center gap-1">
-        {canDeclare ? (
-          <Button
-            variant="ghost"
-            size="sm"
-            className="text-muted-foreground rounded-sm text-[13px] max-md:h-11"
-            onClick={() => onDeclare({ readingId, moduleName, step })}
-            aria-label={`Did this before: ${moduleName}`}
+        {/* Name gets the width; badges and numbers drop to line 2 instead of squeezing it. */}
+        <div className="flex min-w-0 flex-1 basis-40 flex-col gap-0.5 py-1.5">
+          <span
+            title={moduleName}
+            className={cn("line-clamp-2 text-[14px] leading-5 break-words", recorded && "text-muted-foreground")}
           >
-            Did this before
-          </Button>
-        ) : null}
-        <Materials materials={task.materials} moduleName={moduleName} />
-        {recorded ? (
-          task.offPlan ? (
-            // An off-plan cell is the record itself; undoing it would leave a
-            // pending cell the plan never asked for.
-            <span className="w-16" />
-          ) : (
+            {moduleName}
+          </span>
+          {hasMeta ? (
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] tabular-nums">
+              {stats ? (
+                <>
+                  <StatValue stat={stats.progress} />
+                  {stats.total ? <StatValue stat={stats.total} /> : null}
+                  {stats.overall ? <StatValue stat={stats.overall} /> : null}
+                  {stats.round ? <StatValue stat={stats.round} /> : null}
+                </>
+              ) : null}
+              {speed && !done ? (
+                <Badge
+                  variant="outline"
+                  title={speed.long}
+                  aria-label={speed.long}
+                  className="rounded-sm border-[var(--gate)] px-1.5 text-[12px] font-medium text-[var(--gate-ink)]"
+                >
+                  {speed.short}
+                </Badge>
+              ) : null}
+              {task.postponedFrom ? (
+                <Badge variant="outline" className="rounded-sm px-1.5 text-[12px] font-medium">
+                  {postponedLabel(task.postponedFrom)}
+                </Badge>
+              ) : null}
+              {task.offPlan ? (
+                <Badge variant="outline" className="text-muted-foreground rounded-sm px-1.5 text-[12px] font-medium">
+                  Off plan
+                </Badge>
+              ) : null}
+              {canDeclare ? (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  className="text-muted-foreground -mx-1.5 h-6 rounded-sm px-1.5 text-[13px] font-normal max-md:h-8"
+                  onClick={() => onDeclare({ readingId, moduleName, step })}
+                  aria-label={`Did this before: ${moduleName}`}
+                >
+                  Did this before
+                </Button>
+              ) : null}
+            </div>
+          ) : null}
+        </div>
+
+        <span className="text-muted-foreground shrink-0 py-1.5 text-right text-[13px] leading-5 tabular-nums md:w-24">
+          {done
+            ? `done ${minutesShort(task.actualMinutes ?? task.estimatedMinutes)}`
+            : partial
+              ? `${minutesShort(task.actualMinutes ?? 0)} of ${minutesShort(task.estimatedMinutes)}`
+              : minutesShort(task.estimatedMinutes)}
+        </span>
+
+        <span className="flex shrink-0 items-center gap-1 max-md:h-11 md:h-8">
+          <Materials materials={task.materials} moduleName={moduleName} />
+          {recorded ? (
+            task.offPlan ? (
+              // An off-plan cell is the record itself; undoing it would leave a
+              // pending cell the plan never asked for.
+              <span className="w-16" />
+            ) : (
+              <Button
+                variant="ghost"
+                size="sm"
+                className="w-16 rounded-sm text-[13px] max-md:h-11"
+                disabled={pending}
+                onClick={() => void undo(task.id)}
+                aria-label={`Undo record of ${moduleName}`}
+              >
+                Undo
+              </Button>
+            )
+          ) : recordable ? (
             <Button
-              variant="ghost"
+              variant="outline"
               size="sm"
               className="w-16 rounded-sm text-[13px] max-md:h-11"
-              disabled={pending}
-              onClick={() => void undo(task.id)}
-              aria-label={`Undo record of ${moduleName}`}
+              onClick={() => record.open({ taskId: task.id, date })}
+              aria-label={`Record ${kindLabel(task.kind).toLowerCase()} for ${moduleName}`}
             >
-              Undo
+              Record
             </Button>
-          )
-        ) : recordable ? (
-          <Button
-            variant="outline"
-            size="sm"
-            className="w-16 rounded-sm text-[13px] max-md:h-11"
-            onClick={() => record.open({ taskId: task.id, date })}
-            aria-label={`Record ${kindLabel(task.kind).toLowerCase()} for ${moduleName}`}
-          >
-            Record
-          </Button>
-        ) : (
-          <span className="w-16" />
-        )}
-      </span>
-    </div>
-    {stats ? <QuestionStatsBlock stats={stats} /> : null}
+          ) : (
+            <span className="w-16" />
+          )}
+        </span>
+      </div>
     </li>
   );
 }

@@ -175,12 +175,7 @@ export function SetupTab({ plan }: { plan: Plan }) {
         ) : null}
 
         <div className="border-border mt-2 flex flex-col gap-3 border-t pt-6">
-          <h3 className="text-[14px] font-semibold">Study periods</h3>
-          <p className="text-muted-foreground text-[13px]">
-            Each period adds or removes hours per weekday, on top of the base week, between two dates. Overlapping
-            periods add up, and each day is held between 0 and 12 hours.
-          </p>
-          <div className="grid items-start gap-8 md:grid-cols-[minmax(0,410px)_minmax(0,1fr)]">
+          <div className="flex min-w-0 flex-col gap-6">
             <div className="flex min-w-0 flex-col gap-4">
               <PeriodsEditor
                 value={periods}

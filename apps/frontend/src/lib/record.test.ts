@@ -112,7 +112,7 @@ test("engine kinds map to a sheet kind, mocks to none", () => {
   expect(sheetKindForTask("read")).toBe("content-notes");
   expect(sheetKindForTask("questions")).toBe("questions");
   expect(sheetKindForTask("review")).toBe("review");
-  expect(sheetKindForTask("answer-review")).toBe("review");
+  expect(sheetKindForTask("answer-review")).toBe("answer-review");
   expect(sheetKindForTask("eocq")).toBe("eocq");
   expect(sheetKindForTask("mock")).toBeUndefined();
 });
@@ -138,7 +138,7 @@ test("presets resolve engine kinds and carry the task's package", () => {
     ],
   };
   expect(resolvePreset({ taskId: "a" }, topics, d, today)).toEqual({
-    topicId: "t1", readingId: "r2", kind: "review", packageId: "pk1",
+    topicId: "t1", readingId: "r2", kind: "answer-review", packageId: "pk1",
   });
   expect(resolvePreset({ taskId: "b" }, topics, d, today)).toEqual({
     topicId: "t1", readingId: "r1", kind: "content-notes",

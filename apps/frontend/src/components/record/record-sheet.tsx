@@ -183,7 +183,8 @@ export function RecordSheet({
     if (!preset.taskId && !preset.losId) return;
     setTopicId(fields.topicId ?? "");
     setReadingId(fields.readingId ?? "");
-    if (fields.kind) setKind(fields.kind);
+    // Answer review has no session kind; the chip comes from the locked task.
+    if (fields.kind) setKind(fields.kind === "answer-review" ? "review" : fields.kind);
     setPackageTouched(false);
     if (fields.packageId) {
       setPackageId(fields.packageId);
@@ -214,6 +215,7 @@ export function RecordSheet({
       if (n) setAnswered((a) => a || String(n));
     }
   }, [matchedTask]);
+  const isAnswerReview = !!lockedTaskId && matchedTask?.id === lockedTaskId && matchedTask.kind === "answer-review";
   const recordsTask = matchedTask !== undefined && attach;
   const knownCount = recordsTask ? taskQuestionCount(matchedTask!) : null;
 
@@ -373,13 +375,17 @@ export function RecordSheet({
           <ToggleGroup
             type="single"
             variant="outline"
-            value={kind}
+            value={isAnswerReview ? "answer-review" : kind}
             // Radix clears the value when the active item is pressed again; a
             // record always has a type, so that press is ignored.
-            onValueChange={(v) => v && setKind(v as SessionKind)}
+            onValueChange={(v) => {
+              if (!v || v === "answer-review") return;
+              if (isAnswerReview) setLockedTaskId(null); // leaving the task also leaves its type
+              setKind(v as SessionKind);
+            }}
             className="flex w-full flex-wrap gap-1.5"
           >
-            {KINDS.map((k) => (
+            {(isAnswerReview ? [...KINDS, { value: "answer-review", label: "Answer review", verb: "Review" }] : KINDS).map((k) => (
               <ToggleGroupItem
                 key={k.value}
                 value={k.value}
@@ -389,6 +395,9 @@ export function RecordSheet({
               </ToggleGroupItem>
             ))}
           </ToggleGroup>
+          {isAnswerReview ? (
+            <p className="text-muted-foreground text-[13px]">Going back over the questions you answered</p>
+          ) : null}
         </fieldset>
 
         <div className="grid grid-cols-[1fr_7rem] gap-3">
@@ -454,7 +463,7 @@ export function RecordSheet({
                 onCheckedChange={(v) => setAttach(v === true)}
               />
               <Label htmlFor="record-attach" className="leading-snug font-normal">
-                This is the planned {kindMeta.label.toLowerCase()} for this module ({minutesLabel(matchedTask.estimatedMinutes)})
+                This is the planned {isAnswerReview ? "answer review" : kindMeta.label.toLowerCase()} for this module ({minutesLabel(matchedTask.estimatedMinutes)})
               </Label>
             </div>
             {attach ? (

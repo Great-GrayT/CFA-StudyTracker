@@ -23,13 +23,16 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 // Past this many days since the last rating, "weak" becomes "stale".
 const STALE_DAYS = 30;
 
+const STEP_NAMES: Record<string, string> = { "1": "read", "2": "questions", "3": "review", "4": "review questions", "5": "mock" };
+const stepName = (n: number | string) => `step ${n} ${STEP_NAMES[String(n)] ?? ""}`.trim();
+
 /** The plan's next tasks in plan order; the title is topic and reading, or the task kind when it has none. */
 export function studyNextRows(p: Progress, limit = 5): StudyNextRow[] {
   return p.studyNext.slice(0, limit).map((t) => {
     const first = t.readingNames[0];
     const reading = !first ? "" : t.readingNames.length > 1 ? `${first} and ${t.readingNames.length - 1} more` : first;
     const title = [t.topicName, reading].filter(Boolean).join(" · ") || kindLabel(t.kind);
-    return { taskId: t.taskId, date: t.date, title, step: t.step ? `Step ${t.step}` : null, minutes: t.estimatedMinutes };
+    return { taskId: t.taskId, date: t.date, title, step: t.step ? stepName(t.step) : null, minutes: t.estimatedMinutes };
   });
 }
 
