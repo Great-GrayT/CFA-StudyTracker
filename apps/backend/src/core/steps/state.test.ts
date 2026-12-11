@@ -83,6 +83,14 @@ describe("deriveState", () => {
     expect(s.s2.passed).toBe(true);
   });
 
+  it("a done answer-review clears the owed review even when faster than estimated", () => {
+    const qt = task({ kind: "questions", step: 2, minutes: 90, answered: 30, correct: 27, answerReviewDone: false });
+    const done = st([qt, task({ kind: "answer-review", step: 2, date: "2026-01-02", minutes: 10 })]);
+    expect(done.s2.pendingAnswerReview).toBe(0);
+    const part = st([qt, task({ kind: "answer-review", step: 2, date: "2026-01-02", status: "partial", minutes: 10 })]);
+    expect(part.s2.pendingAnswerReview).toBe(20);
+  });
+
   it("exemption opens round 2 and owes a review", () => {
     // 60 q at 67%: 240 min = 2 x adequate
     const s = st([task({ kind: "questions", step: 2, minutes: 180, answered: 60, correct: 40 })]);

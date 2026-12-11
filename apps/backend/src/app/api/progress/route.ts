@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { db } from "../../../lib/db";
 import { requireUser } from "../../../lib/FUNC-auth";
+import { todayIn } from "../../../lib/FUNC-today";
+import { OFF_PLAN } from "../../../core/task-credit";
+import { nextPlanTasks } from "../../../core/study-next-plan";
 import {
   coverageCount,
   weightedCoveragePercent,
@@ -76,7 +79,7 @@ export async function GET(req: Request): Promise<Response> {
     db.progressSnapshot.findMany({ where: { planId }, orderBy: { date: "asc" } }),
   ]);
 
-  const holidays: DateRange[] = holidayRows.map((h) => ({ start: h.startDate, end: h.endDate }));
+  const holidays: DateRange[] = holidayRows.filter((h) => !h.released).map((h) => ({ start: h.startDate, end: h.endDate }));
 
   // Curriculum order: topic order, then reading order, then LOS order -
   // LOS.order is only unique within its reading, so a global index is
@@ -146,7 +149,26 @@ export async function GET(req: Request): Promise<Response> {
     })),
   );
 
-  const studyNext = studyNextList(losWithStatus);
+  // Flagged outcomes only, oldest first; the planned work lives in studyNext.
+  const dueForReview = studyNextList(losWithStatus)
+    .filter((l) => l.status === "flagged")
+    .slice(0, 3);
+
+  const planTasks = await db.planTask.findMany({
+    where: { planId, status: "pending", date: { gt: new Date(`${todayIn(plan.timeZone)}T00:00:00Z`) } },
+    orderBy: [{ date: "asc" }, { order: "asc" }],
+    take: 40,
+  });
+  const readingIds = [...new Set(planTasks.flatMap((t) => t.readingIds))];
+  const readingRows = readingIds.length
+    ? await db.reading.findMany({ where: { id: { in: readingIds } }, include: { topic: true } })
+    : [];
+  const studyNext = nextPlanTasks(
+    planTasks.map((t) => ({ ...t, offPlan: t.insertedBecause === OFF_PLAN })),
+    new Map(readingRows.map((r) => [r.id, { name: r.name, topicName: r.topic.name }])),
+    todayIn(plan.timeZone),
+    5,
+  );
 
   // --- today's view: cumulative actual (new coverage + review work) vs.
   // cumulative target, both computed live for "today" per spec; past days
@@ -272,6 +294,7 @@ export async function GET(req: Request): Promise<Response> {
     {
       coveragePercent,
       studyNext,
+      dueForReview,
       today: { targetCumulative, newCoverage, reviewWork, actualCumulative, delta, percent },
       paceRealistic,
       diversityNudges,

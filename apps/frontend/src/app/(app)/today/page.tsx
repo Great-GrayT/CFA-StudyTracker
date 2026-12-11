@@ -27,7 +27,7 @@ import {
 import { ApiError } from "@/lib/api";
 import { addUTCDays, buildSeries, missedDays, readPace, startOfUTCDay } from "@/lib/pace";
 import { debriefTime, msUntilDayEnd } from "@/lib/day-end";
-import { examPhase, studyNextRows } from "@/lib/today";
+import { examPhase, reviewRows, studyNextRows } from "@/lib/today";
 import { useOnline } from "@/hooks/use-online";
 
 const fullDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -121,6 +121,7 @@ export default function TodayPage() {
   }, [paceInputs, todayISO]);
 
   const rows = useMemo(() => (progress.data ? studyNextRows(progress.data) : undefined), [progress.data]);
+  const review = useMemo(() => (progress.data ? reviewRows(progress.data) : undefined), [progress.data]);
 
   const planState = regionState(plan);
   if (planState.loading) {
@@ -274,6 +275,7 @@ export default function TodayPage() {
           />
           <StudyNext
             rows={rows}
+            review={review}
             byId={byId}
             loading={nextState.some((r) => r.loading)}
             error={nextState.find((r) => r.error)?.error}

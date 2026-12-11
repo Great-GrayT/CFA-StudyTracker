@@ -48,7 +48,32 @@ test("a LOS with low question-bank accuracy is flagged for review even at high c
   await createLog(user, { planId: plan.id, losId, confidence: 5, questionsAnswered: 5, questionsCorrect: 1 });
   const res = await GET(authedRequest(user, `/api/progress?planId=${plan.id}`));
   const body = await readJson(res);
-  expect(body.studyNext[0]).toEqual(expect.objectContaining({ losId, status: "flagged" }));
+  expect(body.dueForReview[0]).toEqual(expect.objectContaining({ losId, status: "flagged" }));
+  expect(body.studyNext).toEqual([]); // a flagged outcome is never planned work
+});
+
+test("studyNext is the plan's next pending tasks in plan order, after today", async () => {
+  const { user, plan, losId } = await setupUserWithPlan();
+  await createLog(user, { planId: plan.id, losId, confidence: 5, questionsAnswered: 5, questionsCorrect: 1 });
+  const reading = await db.reading.findFirstOrThrow({ where: { los: { some: { id: losId } } } });
+  const day = (n: number) => new Date(Date.UTC(2030, 0, n));
+  const mk = (date: Date, order: number, extra: Record<string, unknown> = {}) =>
+    db.planTask.create({
+      data: { planId: plan.id, date, order, kind: "content-notes", estimatedMinutes: 30, readingIds: [reading.id], step: 1, ...extra },
+    });
+  await mk(day(3), 0);
+  await mk(day(2), 1);
+  await mk(day(2), 0);
+  await mk(day(2), 2, { status: "done" });
+  const res = await GET(authedRequest(user, `/api/progress?planId=${plan.id}`));
+  const body = await readJson(res);
+  expect(body.studyNext.map((t: any) => [t.date, t.readingNames[0]])).toEqual([
+    ["2030-01-02", reading.name],
+    ["2030-01-02", reading.name],
+    ["2030-01-03", reading.name],
+  ]);
+  expect(body.studyNext[0]).toEqual(expect.objectContaining({ kind: "content-notes", step: 1, estimatedMinutes: 30 }));
+  expect(body.dueForReview.map((l: any) => l.losId)).toEqual([losId]);
 });
 
 test("today's actual progress splits into newCoverage and reviewWork", async () => {

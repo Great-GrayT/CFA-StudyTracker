@@ -9,21 +9,36 @@ export function examPhase(examDate: string, todayISO: string): ExamPhase {
   return todayISO === exam ? "exam-day" : "after";
 }
 
-export type StudyNextReason = "weak" | "stale" | "untouched" | "flagged";
-export type StudyNextRow = { losId: string; reason: StudyNextReason; label: string };
+export type ReviewReason = "weak" | "stale" | "flagged";
+export type ReviewRow = { losId: string; reason: ReviewReason; label: string };
+export type StudyNextRow = {
+  taskId: string;
+  date: string;
+  title: string;
+  step: string | null;
+  minutes: number;
+};
 
 const DAY_MS = 24 * 60 * 60 * 1000;
-// Same threshold the old list used to swap the low-confidence flag for the stale one.
+// Past this many days since the last rating, "weak" becomes "stale".
 const STALE_DAYS = 30;
 
+/** The plan's next tasks in plan order; the title is topic and reading, or the task kind when it has none. */
+export function studyNextRows(p: Progress, limit = 5): StudyNextRow[] {
+  return p.studyNext.slice(0, limit).map((t) => {
+    const first = t.readingNames[0];
+    const reading = !first ? "" : t.readingNames.length > 1 ? `${first} and ${t.readingNames.length - 1} more` : first;
+    const title = [t.topicName, reading].filter(Boolean).join(" · ") || kindLabel(t.kind);
+    return { taskId: t.taskId, date: t.date, title, step: t.step ? `Step ${t.step}` : null, minutes: t.estimatedMinutes };
+  });
+}
+
 /**
- * The top of the backend's study-next list, in its order, with why each was
- * picked. A flagged outcome with no rating date has no age to judge, so it
- * says only that it is flagged.
+ * Flagged outcomes due for review, oldest first as the backend sends them.
+ * One with no rating date has no age to judge, so it says only that it is flagged.
  */
-export function studyNextRows(p: Progress, limit = 5, nowMs = Date.now()): StudyNextRow[] {
-  return p.studyNext.slice(0, limit).map((item) => {
-    if (item.status !== "flagged") return { losId: item.losId, reason: "untouched", label: "Not started" };
+export function reviewRows(p: Progress, limit = 3, nowMs = Date.now()): ReviewRow[] {
+  return p.dueForReview.slice(0, limit).map((item) => {
     if (!item.lastRatedAt) return { losId: item.losId, reason: "flagged", label: "Flagged" };
     const days = Math.round((nowMs - new Date(item.lastRatedAt).getTime()) / DAY_MS);
     return days >= STALE_DAYS

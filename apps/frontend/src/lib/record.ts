@@ -5,10 +5,37 @@ import type { DeclarationItem, StepNo } from "./types";
 
 const SESSION_KINDS = new Set<string>(["content-notes", "content-video", "eocq", "questions", "review"]);
 
+// The step engine writes its own task kinds (backend core/steps/work.ts); the
+// sheet's toggle uses session kinds. Answer review shows as Review, which asks
+// for no question counts: the task route needs none.
+const ENGINE_TO_SHEET: Record<string, SessionKind> = {
+  read: "content-notes",
+  questions: "questions",
+  review: "review",
+  "answer-review": "review",
+};
+const MATCHES: Record<string, SessionKind[]> = {
+  read: ["content-notes", "content-video"],
+  questions: ["questions", "eocq"],
+};
+
+/** The sheet kind a task displays as; undefined for mocks. */
+export function sheetKindForTask(taskKind: string): SessionKind | undefined {
+  if (SESSION_KINDS.has(taskKind)) return taskKind as SessionKind;
+  return ENGINE_TO_SHEET[taskKind];
+}
+
+/** Manual matching by the Type toggle. Answer review tasks match only by task id. */
+export function taskMatchesKind(taskKind: string, kind: SessionKind): boolean {
+  if (taskKind === "answer-review") return false;
+  if (taskKind === kind) return true;
+  return MATCHES[taskKind]?.includes(kind) ?? false;
+}
+
 type PresetInput = { taskId?: string; losId?: string; date?: string };
 type TopicLike = { id: string; readings: { id: string; los: { id: string }[] }[] };
-type TaskLike = { id: string; kind: string; readingIds: string[] };
-export type PresetFields = { topicId?: string; readingId?: string; kind?: SessionKind };
+type TaskLike = { id: string; kind: string; readingIds: string[]; packageId?: string | null };
+export type PresetFields = { topicId?: string; readingId?: string; kind?: SessionKind; packageId?: string };
 
 /**
  * The fields a preset sets, or undefined while what it needs is still loading.
@@ -32,10 +59,12 @@ export function resolvePreset(
     const rid = task?.readingIds[0];
     const topic = rid ? topics.find((t) => t.readings.some((r) => r.id === rid)) : undefined;
     if (task && topic) {
+      const kind = sheetKindForTask(task.kind);
       return {
         topicId: topic.id,
         readingId: rid,
-        ...(SESSION_KINDS.has(task.kind) ? { kind: task.kind as SessionKind } : {}),
+        ...(kind ? { kind } : {}),
+        ...(task.packageId ? { packageId: task.packageId } : {}),
       };
     }
   }

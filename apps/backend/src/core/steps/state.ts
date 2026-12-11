@@ -184,7 +184,8 @@ export function deriveState(
       } else if ((step === 2 || step === 4) && isAR) {
         const r = step === 2 ? w.s2 : w.s4;
         r.minutes += min;
-        r.pendingAnswerReview = Math.max(0, r.pendingAnswerReview - min);
+        // Done means the review is finished, however fast; only partial leaves a remainder owed.
+        r.pendingAnswerReview = t.status === "done" ? 0 : Math.max(0, r.pendingAnswerReview - min);
         w.lastQStep = step;
         evaluate(w, step);
       }

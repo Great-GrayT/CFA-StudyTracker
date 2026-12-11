@@ -1,5 +1,5 @@
 import { test, expect } from "vitest";
-import { effectiveAnswered, questionNumbersPayload, resolvePreset } from "./record";
+import { effectiveAnswered, questionNumbersPayload, resolvePreset, sheetKindForTask, taskMatchesKind } from "./record";
 
 const topics = [
   { id: "t1", readings: [{ id: "r1", los: [{ id: "l1" }] }, { id: "r2", los: [{ id: "l2" }] }] },
@@ -106,4 +106,41 @@ test("answered falls back to the listed question count only when empty", () => {
 test("question numbers are sent only when given", () => {
   expect(questionNumbersPayload([])).toEqual({});
   expect(questionNumbersPayload([1, 2])).toEqual({ questionNumbers: [1, 2] });
+});
+
+test("engine kinds map to a sheet kind, mocks to none", () => {
+  expect(sheetKindForTask("read")).toBe("content-notes");
+  expect(sheetKindForTask("questions")).toBe("questions");
+  expect(sheetKindForTask("review")).toBe("review");
+  expect(sheetKindForTask("answer-review")).toBe("review");
+  expect(sheetKindForTask("eocq")).toBe("eocq");
+  expect(sheetKindForTask("mock")).toBeUndefined();
+});
+
+test("manual matching accepts engine kinds, answer-review never", () => {
+  expect(taskMatchesKind("read", "content-notes")).toBe(true);
+  expect(taskMatchesKind("read", "content-video")).toBe(true);
+  expect(taskMatchesKind("read", "questions")).toBe(false);
+  expect(taskMatchesKind("questions", "questions")).toBe(true);
+  expect(taskMatchesKind("questions", "eocq")).toBe(true);
+  expect(taskMatchesKind("review", "review")).toBe(true);
+  expect(taskMatchesKind("answer-review", "review")).toBe(false);
+  expect(taskMatchesKind("answer-review", "questions")).toBe(false);
+  expect(taskMatchesKind("eocq", "eocq")).toBe(true);
+});
+
+test("presets resolve engine kinds and carry the task's package", () => {
+  const d = {
+    date: today,
+    tasks: [
+      { id: "a", kind: "answer-review", readingIds: ["r2"], packageId: "pk1" },
+      { id: "b", kind: "read", readingIds: ["r1"], packageId: null },
+    ],
+  };
+  expect(resolvePreset({ taskId: "a" }, topics, d, today)).toEqual({
+    topicId: "t1", readingId: "r2", kind: "review", packageId: "pk1",
+  });
+  expect(resolvePreset({ taskId: "b" }, topics, d, today)).toEqual({
+    topicId: "t1", readingId: "r1", kind: "content-notes",
+  });
 });

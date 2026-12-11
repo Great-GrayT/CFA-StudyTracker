@@ -99,7 +99,7 @@ async function computeStreakDays(
     db.planHoliday.findMany({ where: { planId } }),
   ]);
   const loggedDates = logs.map((l) => l.date);
-  const holidays = holidayRows.map((h) => ({ start: h.startDate, end: h.endDate }));
+  const holidays = holidayRows.filter((h) => !h.released).map((h) => ({ start: h.startDate, end: h.endDate }));
   const availability = weeklyAvailability as unknown as WeeklyAvailability;
 
   const missedSet = new Set(missedStudyDays(availability, loggedDates, { from, to: yesterday }, holidays));

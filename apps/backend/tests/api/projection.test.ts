@@ -94,13 +94,16 @@ describe("GET /api/plans/:id/projection", () => {
     expect(p.daily[0].date).toBe("2027-01-04");
   });
 
-  test("holidays are listed with their cancelled flag from the fit", async () => {
+  test("holidays are listed with their released flag, mirrored as cancelled", async () => {
     const { planId, user } = await ownedPlan();
     const h = await db.planHoliday.create({
       data: { planId, startDate: new Date("2027-02-01"), endDate: new Date("2027-02-03") },
     });
     const p = await readJson(await get(user, planId));
-    expect(p.holidays).toEqual([{ id: h.id, start: "2027-02-01", end: "2027-02-03", cancelled: false }]);
+    expect(p.holidays).toEqual([{ id: h.id, start: "2027-02-01", end: "2027-02-03", cancelled: false, released: false }]);
+    await db.planHoliday.update({ where: { id: h.id }, data: { released: true } });
+    const q = await readJson(await get(user, planId));
+    expect(q.holidays[0]).toMatchObject({ cancelled: true, released: true });
   });
 
   test("a rebuild invalidates the cached projection", async () => {

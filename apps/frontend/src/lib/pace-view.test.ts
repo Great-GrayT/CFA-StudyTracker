@@ -303,7 +303,7 @@ const row = (date: string, plannedMin: number, doneMin = 0) => ({
 const totals = { requiredMin: 944 * 60, doneMin: 9 * 60, leftMin: 425 * 60, minPerDayAvailable: 120, workDays: 100, daysLeft: 150 };
 const base = (over: Record<string, unknown> = {}) => ({
   asOf: "2026-11-20", exam: "2027-05-18", gate: "2027-04-18",
-  fit: { crash: 1, cancelledHolidayIds: [], feasible: true, belowPass: false, trims: [] },
+  fit: { crash: 1, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: true, belowPass: false, trims: [] },
   totals, daily: [row("2026-11-19", 60, 60), row("2026-11-20", 600), row("2026-11-21", 300)],
   holidays: [{ id: "h", start: "2026-12-24", end: "2027-01-02", cancelled: false }],
   mocks: { done: 0, planned: 0, firstDate: null },
@@ -321,7 +321,7 @@ describe("hourFigures", () => {
     expect(f.reason).toBe("Does not fit your available hours");
   });
   it("names the below-pass trim and shows no reason when everything is scheduled", () => {
-    const fit = { crash: 1, cancelledHolidayIds: [], feasible: false, belowPass: true, trims: [] };
+    const fit = { crash: 1, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: false, belowPass: true, trims: [] };
     expect(hourFigures(base({ fit }))!.reason).toMatch(/^Below-pass plan/);
     expect(hourFigures(base({ totals: { ...totals, requiredMin: 960 } }))!.reason).toBeNull();
   });
@@ -384,7 +384,7 @@ describe("budget split", () => {
     { readingId: "r", step: 4, minutes: 300, reason: "step 4 base" },
     { readingId: null, step: 5, minutes: 0, reason: "mock-window-full" },
   ];
-  const fit = { crash: 1.5, cancelledHolidayIds: [], feasible: false, belowPass: true, trims };
+  const fit = { crash: 1.5, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: false, belowPass: true, trims };
   const p = () => base({ fit, daily: [row("2026-11-19", 60, 60), row("2026-11-20", 600), row("2026-11-21", 300)] });
   it("adds up to the required hours and counts only today onwards as ahead", () => {
     const b = budgetSplit(p())!;
@@ -452,7 +452,7 @@ describe("planVsSchedule", () => {
   });
   const d = (n: number[]) => ({ date: "2026-11-20", plannedMin: 0, doneMin: 0, byStep: Object.fromEntries(n.map((x, i) => [String(i + 1), x])) });
   it("cuts only step 4, by its trims; other gaps are pace, not cuts", () => {
-    const fit = { crash: 1.5, cancelledHolidayIds: [], feasible: false, belowPass: true,
+    const fit = { crash: 1.5, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: false, belowPass: true,
       trims: [{ readingId: "r", step: 4, minutes: 400, reason: "step 4 base" }] };
     const r = planVsSchedule(base({ totals: t([600, 300, 0, 600, 0]), daily: [d([400, 200, 0, 133, 0])], calendar: undefined, fit }))!;
     expect(r.rows.map((x) => x.key)).toEqual(["1", "2", "4"]);
@@ -465,7 +465,7 @@ describe("planVsSchedule", () => {
   it("counts mocks as two sessions and groups trim reasons", () => {
     const mocks = Array.from({ length: 14 }, (_, i) => ({ date: `2027-05-${String(i + 1).padStart(2, "0")}`, done: false, title: null }));
     const trims = [1, 2, 3].map(() => ({ readingId: null, step: 5, minutes: 120, reason: "mock-window-full" }));
-    const fit = { crash: 1, cancelledHolidayIds: [], feasible: false, belowPass: true, trims };
+    const fit = { crash: 1, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: false, belowPass: true, trims };
     const r = planVsSchedule(base({ totals: t([60, 0, 0, 0, 600]), daily: [d([60, 0, 0, 0, 420])], calendar: { start: "2026-11-01", mocks }, fit }))!;
     const m = r.rows.find((x) => x.key === "5")!;
     expect(m.text).toBe("10 mocks, 7 scheduled, 3 cut (mock window full)");

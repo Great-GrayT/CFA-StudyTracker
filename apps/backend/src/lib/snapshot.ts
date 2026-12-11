@@ -64,7 +64,7 @@ export async function writeSnapshotForPlan(plan: StudyPlan, today: Date): Promis
     }),
   ]);
 
-  const holidays = holidayRows.map((h) => ({ start: h.startDate, end: h.endDate }));
+  const holidays = holidayRows.filter((h) => !h.released).map((h) => ({ start: h.startDate, end: h.endDate }));
 
   // The pace rate is fixed from the plan's whole start-to-exam span rather than
   // recomputed from today's remaining backlog. Recomputing would make the

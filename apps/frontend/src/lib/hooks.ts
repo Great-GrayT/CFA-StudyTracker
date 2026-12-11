@@ -23,7 +23,7 @@ import type {
   HistoryResponse,
 } from "./types";
 import type { Campaign } from "./campaign-types";
-import { invalidateAfterEdit } from "./plan-invalidation";
+import { invalidateAfterEdit, invalidateAfterSetup } from "./plan-invalidation";
 
 export const keys = {
   plan: ["plan"] as const,
@@ -299,6 +299,20 @@ export function usePlanPackages(planId: string | undefined): UseQueryResult<Plan
     queryKey: keys.planPackages(planId ?? ""),
     queryFn: () => api.get<PlanPackage[]>(`plans/${planId}/packages`),
     enabled: !!planId,
+  });
+}
+
+/** Release a holiday so it counts as study time, or restore it. The backend replans. */
+export function usePatchHoliday(planId: string | undefined) {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (v: { id: string; released: boolean }) =>
+      api.patch<{ id: string; released: boolean }>(`plans/${planId}/holidays/${v.id}`, { released: v.released }),
+    onSuccess: async () => {
+      if (!planId) return;
+      await qc.invalidateQueries({ queryKey: keys.holidays(planId) });
+      await invalidateAfterSetup(qc, planId);
+    },
   });
 }
 

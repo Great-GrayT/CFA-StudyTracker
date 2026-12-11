@@ -12,7 +12,7 @@ const input = (o: Partial<FitInput>): FitInput => ({
 describe("fitPlan", () => {
   it("fits uncrashed when capacity allows", () => {
     const r = fitPlan(input({ work: [item({ minutes: 5000 })] }));
-    expect(r.fit).toMatchObject({ crash: 1, cancelledHolidayIds: [], feasible: true, belowPass: false, trims: [] });
+    expect(r.fit).toMatchObject({ crash: 1, cancelledHolidayIds: [], suggestReleaseHolidayIds: [], feasible: true, belowPass: false, trims: [] });
   });
 
   it("crashes before cancelling anything", () => {
@@ -24,27 +24,30 @@ describe("fitPlan", () => {
     expect(r.result.tasks.reduce((a, t) => a + (t.item.kind === "read" ? t.workMinutes : 0), 0)).toBeCloseTo(24000, 3);
   });
 
-  it("cancels the holiday nearest the exam first, one at a time, at crash 1.5", () => {
+  it("never cancels a holiday; suggests the latest-first releases that would fit at crash 1.5", () => {
     const hol: Record<string, string> = {};
     for (let d = 9; d <= 28; d++) hol[`2026-01-${String(d + 1).padStart(2, "0")}`] = "H1";
     for (let d = 1; d <= 10; d++) hol[`2026-02-${String(d).padStart(2, "0")}`] = "H2";
     // Before the gate: 71 days x 300 = 21300 minus 30 holiday days = 12300 (H2 back: 15300).
     const one = fitPlan(input({ caps: caps(TODAY, 100, 300, hol), work: [item({ minutes: 22500 })] }));
-    expect(one.fit.crash).toBe(1.5); // 22500 / 1.5 = 15000 fits 15300
-    expect(one.fit.cancelledHolidayIds).toEqual(["H2"]);
+    expect(one.fit.cancelledHolidayIds).toEqual([]);
+    expect(one.fit.feasible).toBe(false);
+    expect(one.fit.suggestReleaseHolidayIds).toEqual(["H2"]);
     const two = fitPlan(input({ caps: caps(TODAY, 100, 300, hol), work: [item({ minutes: 27000 })] }));
-    expect(two.fit.cancelledHolidayIds).toEqual(["H2", "H1"]);
-    expect(two.fit.feasible).toBe(true);
+    expect(two.fit.cancelledHolidayIds).toEqual([]);
+    expect(two.fit.suggestReleaseHolidayIds).toEqual(["H2", "H1"]);
+    expect(two.fit.feasible).toBe(false);
   });
 
-  it("an all-day holiday ladder terminates and ends infeasible without consent", () => {
+  it("suggests nothing when releasing every holiday would still not fit", () => {
     const hol: Record<string, string> = {};
     for (const c of caps(TODAY, 71, 300)) hol[c.date] = "ALL";
     const r = fitPlan(input({ caps: caps(TODAY, 100, 300, hol), work: [item({ minutes: 60000 })] }));
     expect(r.fit.feasible).toBe(false);
     expect(r.fit.belowPass).toBe(false);
     expect(r.fit.crash).toBe(1.5);
-    expect(r.fit.cancelledHolidayIds).toEqual(["ALL"]);
+    expect(r.fit.cancelledHolidayIds).toEqual([]);
+    expect(r.fit.suggestReleaseHolidayIds).toEqual([]);
     expect(r.result.tasks.length).toBeGreaterThan(0);
   });
 

@@ -286,6 +286,8 @@ export const createHolidaySchema = z.object({
   note: z.string().optional(),
 });
 
+export const patchHolidaySchema = z.object({ released: z.boolean() });
+
 export const planPackageSchema = z.object({
   packageId: z.string(),
   roles: z.array(z.enum(["content", "questions", "mocks"])).min(1),

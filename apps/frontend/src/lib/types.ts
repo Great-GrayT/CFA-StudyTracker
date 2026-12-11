@@ -174,8 +174,19 @@ export type MockExam = {
 export type StudyPackage = { id: string; name: string; userId: string | null };
 export type PackageRole = "content" | "questions" | "mocks";
 export type PlanPackage = { packageId: string; roles: PackageRole[]; name?: string };
-export type Holiday = { id: string; startDate: string; endDate: string; note: string | null };
+export type Holiday = { id: string; startDate: string; endDate: string; note: string | null; released: boolean };
 
+export type StudyNextTask = {
+  taskId: string;
+  date: string;
+  kind: string;
+  step: number | null;
+  topicName: string;
+  readingNames: string[];
+  estimatedMinutes: number;
+};
+
+/** A flagged outcome due for review. */
 export type StudyNextItem = {
   losId: string;
   status: "not-started" | "covered" | "flagged";
@@ -185,7 +196,8 @@ export type StudyNextItem = {
 
 export type Progress = {
   coveragePercent: number;
-  studyNext: StudyNextItem[];
+  studyNext: StudyNextTask[];
+  dueForReview: StudyNextItem[];
   // Named `today` but newCoverage and reviewWork are lifetime totals, and
   // actualCumulative counts log rows while targetCumulative counts distinct
   // outcomes. The client computes its own behind/ahead figure from the log
@@ -386,6 +398,7 @@ export type Projection = {
   fit: {
     crash: number;
     cancelledHolidayIds: string[];
+    suggestReleaseHolidayIds: string[];
     feasible: boolean;
     belowPass: boolean;
     trims: FitTrim[];
@@ -402,7 +415,8 @@ export type Projection = {
     doneMin: number;
     byStep: Record<"1" | "2" | "3" | "4" | "5", number>;
   }[];
-  holidays: { id: string; start: string; end: string; cancelled: boolean }[];
+  /** cancelled mirrors released: a holiday the user chose to study through no longer counts as a day off. */
+  holidays: { id: string; start: string; end: string; cancelled: boolean; released?: boolean }[];
   mocks: { done: number; planned: number; firstDate: string | null };
   extras: ProjectionExtra[];
 };

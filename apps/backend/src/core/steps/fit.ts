@@ -8,13 +8,18 @@ export const CRASH_LADDER = [1, 1.1, 1.2, 1.3, 1.4, 1.5];
 const LOAD_EPS = 1e-9;
 
 export type FitReport = {
-  crash: number; cancelledHolidayIds: string[]; feasible: boolean; belowPass: boolean;
+  crash: number;
+  /** Always empty: holidays are never cancelled automatically. Kept for consumers. */
+  cancelledHolidayIds: string[];
+  /** Minimal latest-first holidays whose release would fit at the crash ceiling. Reported only. */
+  suggestReleaseHolidayIds: string[];
+  feasible: boolean; belowPass: boolean;
   trims: Array<{ readingId: string | null; step: 4 | 5; minutes: number; reason: string }>;
 };
 
 export type FitInput = {
   today: string; exam: string;
-  caps: DayCap[]; // base caps; days with a holidayId count as zero unless the ladder cancels it
+  caps: DayCap[]; // base caps; days with a holidayId count as zero; a released holiday arrives without one
   work: WorkItem[];
   modules: Array<{ readingId: string; topicOrder: number }>;
   mockSessions: MockSession[];
@@ -44,19 +49,19 @@ export function fitPlan(i: FitInput): FitResult {
     });
     return force || !r.unplaced.length ? r : null;
   };
-  const report = (o: Partial<FitReport> & { crash: number; cancelled: Set<string> }): FitReport => ({
-    crash: o.crash, cancelledHolidayIds: [...o.cancelled], feasible: o.feasible ?? true,
-    belowPass: o.belowPass ?? false, trims: o.trims ?? [],
+  const report = (o: Partial<FitReport> & { crash: number }): FitReport => ({
+    crash: o.crash, cancelledHolidayIds: [], suggestReleaseHolidayIds: o.suggestReleaseHolidayIds ?? [],
+    feasible: o.feasible ?? true, belowPass: o.belowPass ?? false, trims: o.trims ?? [],
   });
 
-  // 1. Crash pace in six even steps.
+  // 1. Crash pace in six even steps. Every unreleased holiday stays whole.
   const none = new Set<string>();
   for (const k of CRASH_LADDER) {
     const r = run(k, none, i.work, 0, false);
-    if (r) return { result: r, fit: report({ crash: k, cancelled: none }), work: i.work };
+    if (r) return { result: r, fit: report({ crash: k }), work: i.work };
   }
 
-  // 2. Cancel holidays, closest to the exam first, one at a time, at the crash ceiling.
+  // 2. Suggest, never apply: unreleased holidays closest to the exam first, one at a time, at the crash ceiling.
   const kMax = CRASH_LADDER[CRASH_LADDER.length - 1];
   const last = new Map<string, string>();
   const base = new Map<string, number>();
@@ -67,17 +72,17 @@ export function fitPlan(i: FitInput): FitResult {
   }
   const holidays = [...last.entries()].filter(([id]) => (base.get(id) ?? 0) > 0)
     .sort((a, b) => b[1].localeCompare(a[1]) || a[0].localeCompare(b[0])).map(([id]) => id);
-  const cancelled = new Set<string>();
+  let suggest: string[] = [];
+  const hypo = new Set<string>();
   for (const h of holidays) {
-    cancelled.add(h);
-    const r = run(kMax, cancelled, i.work, 0, false);
-    if (r) return { result: r, fit: report({ crash: kMax, cancelled }), work: i.work };
+    hypo.add(h);
+    if (run(kMax, hypo, i.work, 0, false)) { suggest = [...hypo]; break; }
   }
 
-  // 3. Infeasible. The best plan keeps every cancellation and the full crash.
+  // 3. Infeasible with every holiday honored.
   if (!i.belowPassAccepted) {
-    const r = run(kMax, cancelled, i.work, 0, true)!;
-    return { result: r, fit: report({ crash: kMax, cancelled, feasible: false }), work: i.work };
+    const r = run(kMax, none, i.work, 0, true)!;
+    return { result: r, fit: report({ crash: kMax, feasible: false, suggestReleaseHolidayIds: suggest }), work: i.work };
   }
 
   // Consent given: trim step 4 extras, step 4 base, then mocks. Steps 1 to 3 stay whole.
@@ -106,7 +111,7 @@ export function fitPlan(i: FitInput): FitResult {
   extras.forEach((u) => { u.reason = "step 4 extra"; });
   baseUnits.forEach((u) => { u.reason = "step 4 base, lowest exam weight first"; });
   // Mocks the window cannot hold whole go first: no step 4 trim can make them place.
-  const pre = windowMockTrim({ today: i.today, exam: i.exam, caps: effCaps(cancelled), sessions: i.mockSessions });
+  const pre = windowMockTrim({ today: i.today, exam: i.exam, caps: effCaps(none), sessions: i.mockSessions });
   const mockUnits: Unit[] = Array.from({ length: trimmableMocks(i.today, i.exam, i.mockSessions) - pre },
     () => ({ kind: "mock", reason: "mock count, busiest week first" }));
   const units = [...extras, ...baseUnits, ...mockUnits];
@@ -117,7 +122,7 @@ export function fitPlan(i: FitInput): FitResult {
     for (const u of units.slice(0, n)) { if (u.kind === "mock") mocks++; else u.ids.forEach((id) => gone.add(id)); }
     return { work: i.work.filter((w) => !gone.has(w.id)), mocks };
   };
-  const tryN = (n: number) => { const a = apply(n); return run(kMax, cancelled, a.work, a.mocks, false); };
+  const tryN = (n: number) => { const a = apply(n); return run(kMax, none, a.work, a.mocks, false); };
   // Dropping more work never makes the plan harder to fit, so search the smallest prefix.
   let lo = 0, hi = units.length;
   while (lo < hi) {
@@ -125,7 +130,7 @@ export function fitPlan(i: FitInput): FitResult {
     if (tryN(mid)) hi = mid; else lo = mid + 1;
   }
   const a = apply(lo);
-  const res = tryN(lo) ?? run(kMax, cancelled, a.work, a.mocks, true)!;
+  const res = tryN(lo) ?? run(kMax, none, a.work, a.mocks, true)!;
   const mockCost = 2 * (MOCK_SESSION_MIN + MOCK_REVIEW_MIN);
   const preTrims = Array.from({ length: pre }, (): FitReport["trims"][number] =>
     ({ readingId: null, step: 5, minutes: mockCost, reason: "mock window full" }));
@@ -134,6 +139,6 @@ export function fitPlan(i: FitInput): FitResult {
     : { readingId: u.readingId, step: 4, minutes: u.minutes, reason: u.reason }));
   return {
     result: res, work: a.work,
-    fit: report({ crash: kMax, cancelled, feasible: false, belowPass: true, trims }),
+    fit: report({ crash: kMax, feasible: false, belowPass: true, trims, suggestReleaseHolidayIds: suggest }),
   };
 }

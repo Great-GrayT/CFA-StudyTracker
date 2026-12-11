@@ -1,12 +1,14 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { TriangleAlert } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { usePatchPlanSettings, usePlannerState, useProjection } from "@/lib/hooks";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { usePatchHoliday, usePatchPlanSettings, usePlannerState, useProjection } from "@/lib/hooks";
 import { ApiError } from "@/lib/api";
-import { fitNotes, fitState } from "@/lib/fit";
+import { fitNotes, fitState, releaseText } from "@/lib/fit";
 import { cn } from "@/lib/utils";
 
 const focus = "focus-visible:ring-ring rounded-sm outline-hidden focus-visible:ring-2";
@@ -20,12 +22,17 @@ export function FitBanner({ planId, className }: { planId: string | undefined; c
   const projection = useProjection(planId);
   const planner = usePlannerState(planId);
   const patch = usePatchPlanSettings(planId);
+  const patchHoliday = usePatchHoliday(planId);
+  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [kept, setKept] = useState(false);
 
   const p = projection.data;
   if (!p || !planner.data) return null;
   const state = fitState(p.fit, planner.data.belowPassAccepted);
   if (state === "ok") return null;
-  const notes = fitNotes(p.fit, p.holidays);
+  const notes = fitNotes(p.fit);
+  const suggested = p.fit.suggestReleaseHolidayIds ?? [];
+  const when = releaseText(suggested, p.holidays);
 
   if (state === "below-pass") {
     return (
@@ -50,6 +57,52 @@ export function FitBanner({ planId, className }: { planId: string | undefined; c
       {
         onError: (err) => toast.error(err instanceof ApiError ? err.message : "Could not save that. Try again."),
       },
+    );
+  }
+
+  async function release() {
+    try {
+      for (const id of suggested) await patchHoliday.mutateAsync({ id, released: true });
+      setConfirmOpen(false);
+    } catch (err) {
+      toast.error(err instanceof ApiError ? err.message : "Could not save that. Try again.");
+    }
+  }
+
+  if (suggested.length > 0 && when && !kept) {
+    return (
+      <section aria-label="Plan fit" className={cn("border-border flex flex-col gap-2 border-y py-3", className)}>
+        <p className="text-alarm-ink flex items-start gap-1.5 text-[14px] font-medium" role="alert">
+          <TriangleAlert aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
+          Not enough time before the exam. Studying through {when} would fit the plan.
+        </p>
+        <div className="flex flex-wrap gap-2">
+          <Button size="sm" className="max-md:h-11" onClick={() => setConfirmOpen(true)}>
+            Study through it
+          </Button>
+          <Button variant="outline" size="sm" className="max-md:h-11" onClick={() => setKept(true)}>
+            Keep my holidays
+          </Button>
+        </div>
+        <Dialog open={confirmOpen} onOpenChange={setConfirmOpen}>
+          <DialogContent>
+            <DialogHeader>
+              <DialogTitle>Study through your holiday?</DialogTitle>
+              <DialogDescription>
+                {when} will count as study days. You can restore the holiday later in Setup.
+              </DialogDescription>
+            </DialogHeader>
+            <DialogFooter>
+              <Button variant="outline" onClick={() => setConfirmOpen(false)} disabled={patchHoliday.isPending}>
+                Cancel
+              </Button>
+              <Button onClick={() => void release()} disabled={patchHoliday.isPending}>
+                {patchHoliday.isPending ? "Saving" : "Study through it"}
+              </Button>
+            </DialogFooter>
+          </DialogContent>
+        </Dialog>
+      </section>
     );
   }
 

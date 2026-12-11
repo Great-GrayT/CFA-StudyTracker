@@ -13,7 +13,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Skeleton } from "@/components/ui/skeleton";
 import { OfflineLine, RegionError, regionState } from "@/components/states/region-states";
 import { api, ApiError, messageForStatus } from "@/lib/api";
-import { keys, useHolidays } from "@/lib/hooks";
+import { keys, useHolidays, usePatchHoliday } from "@/lib/hooks";
 import { invalidateAfterSetup } from "@/lib/plan-invalidation";
 import { useOnline } from "@/hooks/use-online";
 import type { Holiday } from "@/lib/types";
@@ -31,6 +31,14 @@ export function HolidaysEditor({ planId }: { planId: string }) {
   const online = useOnline();
   const holidays = useHolidays(planId);
   const state = regionState(holidays);
+  const patchHoliday = usePatchHoliday(planId);
+
+  function setReleased(id: string, released: boolean) {
+    patchHoliday.mutate(
+      { id, released },
+      { onError: (err) => toast.error(err instanceof ApiError ? messageForStatus(err.status) : "Could not save that. Try again.") },
+    );
+  }
 
   const [range, setRange] = useState<DateRange | undefined>(undefined);
   const [note, setNote] = useState("");
@@ -128,15 +136,28 @@ export function HolidaysEditor({ planId }: { planId: string }) {
                 <span className="truncate text-[14px] tabular-nums" title={rangeLabel(h)}>
                   {rangeLabel(h)}
                 </span>
+                {h.released ? (
+                  <span className="text-muted-foreground text-[13px]">Studying through</span>
+                ) : null}
                 {h.note ? (
                   <span className="text-muted-foreground truncate text-[13px]" title={h.note}>
                     {h.note}
                   </span>
                 ) : null}
               </div>
+              <div className="flex shrink-0 items-center">
+              {h.released ? (
+                <Button
+                  variant="ghost" size="sm" className="max-md:h-11" disabled={patchHoliday.isPending}
+                  aria-label={`Restore holiday ${rangeLabel(h)}`} onClick={() => setReleased(h.id, false)}
+                >
+                  Restore holiday
+                </Button>
+              ) : null}
               <Button variant="ghost" size="sm" className="max-md:h-11" aria-label={`Delete holiday ${rangeLabel(h)}`} onClick={() => setToDelete(h)}>
                 Delete
               </Button>
+              </div>
             </li>
           ))}
         </ul>

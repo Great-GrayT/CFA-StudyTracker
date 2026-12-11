@@ -19,7 +19,7 @@ import type { PackageRole } from "@/lib/types";
 import { useIsMobile } from "@/hooks/ui/use-mobile";
 import { cn } from "@/lib/utils";
 import { minutesLabel } from "@/components/day-plan";
-import { effectiveAnswered, questionNumbersPayload, questionsError, resolvePreset, taskQuestionCount } from "@/lib/record";
+import { effectiveAnswered, questionNumbersPayload, questionsError, resolvePreset, taskMatchesKind, taskQuestionCount } from "@/lib/record";
 import { parseQuestionNumbers } from "@/lib/question-numbers";
 import { useOnline } from "@/hooks/use-online";
 import { useUndoRecord } from "./use-undo-record";
@@ -107,6 +107,7 @@ export function RecordSheet({
   const [kind, setKind] = useState<SessionKind>("content-notes");
   const [packageId, setPackageId] = useState("");
   const [packageTouched, setPackageTouched] = useState(false);
+  const [lockedTaskId, setLockedTaskId] = useState<string | null>(null);
   const [minutes, setMinutes] = useState("");
   const [confidence, setConfidence] = useState(3);
   const [answered, setAnswered] = useState("");
@@ -153,12 +154,20 @@ export function RecordSheet({
   const dayTasks = dayPlan.data?.days[0]?.tasks;
 
   // Every open clears the error and returns the date to the preset's or today.
-  // Section, module and kind change only when the preset names them; a plain
-  // open keeps the last sitting's.
+  // A plain open keeps the last sitting's section, module and kind; a task or
+  // outcome preset clears them first so a stale sitting never shows.
   useEffect(() => {
     if (!open) return;
     setError(null);
     setDate(preset.date ?? localToday());
+    if (preset.taskId || preset.losId) {
+      setTopicId("");
+      setReadingId("");
+      setKind("content-notes");
+      setPackageId("");
+      setPackageTouched(false);
+      setLockedTaskId(null);
+    }
   }, [open, preset]);
 
   // Applied once per preset object (each open makes a new one). Records and
@@ -171,17 +180,28 @@ export function RecordSheet({
     const fields = resolvePreset(preset, topics, day, localToday());
     if (!fields) return; // waits for the syllabus or the day's cells
     appliedPreset.current = preset;
-    if (fields.topicId) setTopicId(fields.topicId);
-    if (fields.readingId) setReadingId(fields.readingId);
+    if (!preset.taskId && !preset.losId) return;
+    setTopicId(fields.topicId ?? "");
+    setReadingId(fields.readingId ?? "");
     if (fields.kind) setKind(fields.kind);
+    setPackageTouched(false);
+    if (fields.packageId) {
+      setPackageId(fields.packageId);
+      setPackageTouched(true); // else the follow-the-kind effect overwrites it
+    }
+    // Record against the preset's own task, whatever the Type toggle says.
+    setLockedTaskId(fields.readingId && day?.tasks.some((t) => t.id === preset.taskId) ? (preset.taskId ?? null) : null);
   }, [open, preset, topics, dayPlan.data]);
 
   const matchedTask = useMemo(() => {
     if (!readingId) return undefined;
-    return (dayTasks ?? []).find(
-      (t) => !t.offPlan && t.status === "pending" && t.kind === kind && t.readingIds.includes(readingId),
+    const tasks = dayTasks ?? [];
+    const locked = lockedTaskId ? tasks.find((t) => t.id === lockedTaskId) : undefined;
+    if (locked && locked.status === "pending" && locked.readingIds.includes(readingId)) return locked;
+    return tasks.find(
+      (t) => !t.offPlan && t.status === "pending" && taskMatchesKind(t.kind, kind) && t.readingIds.includes(readingId),
     );
-  }, [dayTasks, readingId, kind]);
+  }, [dayTasks, readingId, kind, lockedTaskId]);
   useEffect(() => {
     setAttach(true);
     setFinished(true);
@@ -256,6 +276,7 @@ export function RecordSheet({
         // Longer than the default so Undo can be reached before it goes.
         ...(taskId ? { action: { label: "Undo", onClick: () => undo(taskId) }, duration: 10_000 } : {}),
       });
+      setLockedTaskId(null);
       setMinutes("");
       setAnswered("");
       setCorrect("");

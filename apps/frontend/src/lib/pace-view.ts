@@ -558,7 +558,7 @@ export function dayInfo(p: Projection, isoDate: string, sessions: Map<string, Mo
   for (const h of p.holidays) {
     if (date >= h.start.slice(0, 10) && date <= h.end.slice(0, 10)) {
       holiday ||= !h.cancelled;
-      events.push({ kind: "holiday", text: `Holiday ${range(h.start, h.end)}${h.cancelled ? " (cancelled)" : ""}`, short: "Holiday" });
+      events.push({ kind: "holiday", text: `Holiday ${range(h.start, h.end)}${h.cancelled ? " (studying through)" : ""}`, short: "Holiday" });
     }
   }
   if (mock) events.push({ kind: "mock", text: `Mock ${mock.n} session ${mock.s}${mock.done ? ", taken" : ""}`, short: "Mock" });

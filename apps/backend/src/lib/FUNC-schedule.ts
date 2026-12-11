@@ -365,7 +365,8 @@ async function planAndWrite(
   for (let i = 0; i < nDays; i++) {
     const date = addDays(today, i);
     const base = Math.max(0, Number(avail[WEEKDAY[new Date(`${date}T00:00:00Z`).getUTCDay()]] ?? 0)) * 60;
-    const hol = holidays.find((h) => iso(h.startDate) <= date && date <= iso(h.endDate));
+    // A released holiday is studied through, so it carries no holidayId and counts as a normal day.
+    const hol = holidays.find((h) => !h.released && iso(h.startDate) <= date && date <= iso(h.endDate));
     caps.push({ date, minutes: Math.max(0, base - (usedByDate.get(date) ?? 0)), holidayId: hol?.id ?? null });
   }
 

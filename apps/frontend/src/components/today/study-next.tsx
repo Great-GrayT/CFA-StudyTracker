@@ -5,14 +5,16 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { cn } from "@/lib/utils";
 import type { FlatLos } from "@/lib/hooks";
-import type { StudyNextRow } from "@/lib/today";
+import { minutesShort, type ReviewRow, type StudyNextRow } from "@/lib/today";
 import { RegionError } from "@/components/states/region-states";
 import { useIsCut } from "@/components/states/truncated-text";
 
+const shortDate = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+
 export function StudyNext({
   rows,
+  review,
   byId,
   loading,
   error,
@@ -20,6 +22,7 @@ export function StudyNext({
   onRetry,
 }: {
   rows: StudyNextRow[] | undefined;
+  review: ReviewRow[] | undefined;
   byId: Map<string, FlatLos>;
   loading: boolean;
   error: unknown;
@@ -47,20 +50,56 @@ export function StudyNext({
       ) : !rows && error ? (
         <RegionError error={error} online={online} onRetry={onRetry} />
       ) : !rows || rows.length === 0 ? (
-        <p className="text-muted-foreground text-[14px]">
-          Everything is covered at least once; weak outcomes appear here as they go stale.{" "}
-          <Link href="/syllabus" className="text-claimed-ink underline underline-offset-4">
-            Open the syllabus
-          </Link>
-        </p>
+        <p className="text-muted-foreground text-[14px]">Nothing scheduled after today.</p>
       ) : (
         <ol className="flex flex-col">
           {rows.map((row, i) => (
-            <Row key={row.losId} row={row} index={i} los={byId.get(row.losId)} pathname={pathname} />
+            <TaskRow key={row.taskId} row={row} index={i} />
           ))}
         </ol>
       )}
+      {!loading && review && review.length > 0 ? (
+        <div className="mt-3 flex flex-col gap-1">
+          <h3 id="due-for-review" className="text-muted-foreground text-[13px] font-medium">
+            Due for review
+          </h3>
+          <ol aria-labelledby="due-for-review" className="flex flex-col">
+            {review.map((row, i) => (
+              <Row key={row.losId} row={row} index={i} los={byId.get(row.losId)} pathname={pathname} />
+            ))}
+          </ol>
+        </div>
+      ) : null}
     </section>
+  );
+}
+
+function TaskRow({ row, index }: { row: StudyNextRow; index: number }) {
+  const textRef = useRef<HTMLSpanElement>(null);
+  const cut = useIsCut(textRef, row.title);
+  return (
+    <li>
+      <Tooltip open={cut ? undefined : false}>
+        <TooltipTrigger asChild>
+          <div tabIndex={0} className="focus-visible:ring-ring -mx-2 flex min-h-11 items-center gap-3 rounded-sm px-2 py-1 outline-hidden focus-visible:ring-2 md:min-h-9">
+            <span className="text-muted-foreground w-4 shrink-0 text-[13px] tabular-nums">{index + 1}</span>
+            <span className="flex min-w-0 flex-1 flex-col">
+              <span ref={textRef} className="font-prose truncate text-[16px] leading-snug">
+                {row.title}
+              </span>
+              <span className="text-muted-foreground truncate text-[12px]">
+                {shortDate.format(new Date(`${row.date}T00:00:00Z`))}
+                {row.step ? `, ${row.step}` : ""}
+              </span>
+            </span>
+            <span className="text-muted-foreground shrink-0 text-right text-[12px] tabular-nums">{minutesShort(row.minutes)}</span>
+          </div>
+        </TooltipTrigger>
+        <TooltipContent side="top" align="start" className="max-w-xs">
+          {row.title}
+        </TooltipContent>
+      </Tooltip>
+    </li>
   );
 }
 
@@ -70,7 +109,7 @@ function Row({
   los,
   pathname,
 }: {
-  row: StudyNextRow;
+  row: ReviewRow;
   index: number;
   los: FlatLos | undefined;
   pathname: string;
@@ -97,10 +136,7 @@ function Row({
               {los ? <span className="text-muted-foreground truncate text-[12px]">{los.readingName}</span> : null}
             </span>
             <span
-              className={cn(
-                "shrink-0 text-right text-[12px] tabular-nums",
-                row.reason === "untouched" ? "text-muted-foreground" : "text-foreground",
-              )}
+              className="text-foreground shrink-0 text-right text-[12px] tabular-nums"
             >
               {row.label}
             </span>

@@ -183,7 +183,7 @@ describe("missedDays", () => {
   });
 
   it("never flags a holiday", () => {
-    const holidays = [{ id: "h", startDate: "2026-09-07", endDate: "2026-09-08", note: null }];
+    const holidays = [{ id: "h", startDate: "2026-09-07", endDate: "2026-09-08", note: null, released: false }];
     const out = missedDays({
       plan: base,
       logs: [],

@@ -1,6 +1,6 @@
 import { test, expect } from "vitest";
-import { examPhase, studyNextRows, minutesShort, kindLabel, daysLeft, sortCells, postponedLabel, zoneSuffix, paceHint } from "./today";
-import type { Progress, StudyNextItem } from "./types";
+import { examPhase, studyNextRows, reviewRows, minutesShort, kindLabel, daysLeft, sortCells, postponedLabel, zoneSuffix, paceHint } from "./today";
+import type { Progress, StudyNextItem, StudyNextTask } from "./types";
 
 const NOW = Date.parse("2026-11-15T12:00:00Z");
 const daysAgo = (n: number) => new Date(NOW - n * 24 * 60 * 60 * 1000).toISOString();
@@ -14,7 +14,12 @@ const studyNext: StudyNextItem[] = [
   { losId: "f", status: "not-started", order: 4 },
 ];
 
-const progressFixture = { studyNext } as Progress;
+const tasks: StudyNextTask[] = [
+  { taskId: "t1", date: "2026-11-16", kind: "content-notes", step: 1, topicName: "Quant", readingNames: ["Rates"], estimatedMinutes: 45 },
+  { taskId: "t2", date: "2026-11-16", kind: "questions", step: 2, topicName: "Quant", readingNames: ["Rates", "Returns"], estimatedMinutes: 60 },
+  { taskId: "t3", date: "2026-11-17", kind: "mock", step: null, topicName: "", readingNames: [], estimatedMinutes: 120 },
+];
+const progressFixture = { studyNext: tasks, dueForReview: studyNext } as Progress;
 
 test("exam phase", () => {
   expect(examPhase("2027-05-20", "2027-05-19")).toBe("before");
@@ -26,27 +31,30 @@ test("exam phase reads a full instant as its calendar day", () => {
   expect(examPhase("2027-05-20T00:00:00.000Z", "2027-05-20")).toBe("exam-day");
 });
 
-test("study next keeps backend order and caps at five", () => {
+test("study next rows keep plan order and read as topic, reading, step", () => {
   const rows = studyNextRows(progressFixture);
-  expect(rows).toHaveLength(5);
-  expect(rows[0].losId).toBe(progressFixture.studyNext[0].losId);
+  expect(rows.map((r) => r.taskId)).toEqual(["t1", "t2", "t3"]);
+  expect(rows[0]).toEqual({ taskId: "t1", date: "2026-11-16", title: "Quant · Rates", step: "Step 1", minutes: 45 });
+  expect(rows[1].title).toBe("Quant · Rates and 1 more");
 });
 
-test("study next derives each reason from status and last rating, as the old list did", () => {
-  const rows = studyNextRows(progressFixture, 5, NOW);
-  expect(rows.map((r) => r.reason)).toEqual(["stale", "weak", "flagged", "untouched", "untouched"]);
-  expect(rows.map((r) => r.label)).toEqual([
-    "Stale, rated 40d ago",
-    "Weak, rated 5d ago",
-    "Flagged",
-    "Not started",
-    "Not started",
-  ]);
+test("a task with no readings or step falls back to its kind", () => {
+  const row = studyNextRows(progressFixture)[2];
+  expect(row.title).toBe("Mock");
+  expect(row.step).toBeNull();
 });
 
 test("study next honours a smaller limit and an empty list", () => {
   expect(studyNextRows(progressFixture, 2)).toHaveLength(2);
   expect(studyNextRows({ studyNext: [] } as unknown as Progress)).toEqual([]);
+});
+
+test("review rows derive each reason from status and last rating, capped at the limit", () => {
+  const rows = reviewRows(progressFixture, 3, NOW);
+  expect(rows.map((r) => r.reason)).toEqual(["stale", "weak", "flagged"]);
+  expect(rows.map((r) => r.label)).toEqual(["Stale, rated 40d ago", "Weak, rated 5d ago", "Flagged"]);
+  expect(reviewRows(progressFixture, 2, NOW)).toHaveLength(2);
+  expect(reviewRows({ dueForReview: [] } as unknown as Progress)).toEqual([]);
 });
 
 test("minutes read the way the header sketches them", () => {

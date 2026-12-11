@@ -59,7 +59,7 @@ export type Projection = {
   }>;
   readiness: number; readinessPlanToday: number;
   daily: Array<{ date: string; plannedMin: number; doneMin: number; byStep: Record<StepKey, number> }>;
-  holidays: Array<{ id: string; start: string; end: string; cancelled: boolean }>;
+  holidays: Array<{ id: string; start: string; end: string; cancelled: boolean; released: boolean }>;
   mocks: { done: number; planned: number; firstDate: string | null };
   extras: Array<{
     taskId: string | null; readingId: string; step: number; reason: string;
@@ -432,7 +432,7 @@ export async function buildProjection(planId: string, today: string): Promise<Pr
   const plan = await db.studyPlan.findUnique({ where: { id: planId }, select: { weeklyAvailability: true, startDate: true } });
   const avail = (plan?.weeklyAvailability ?? {}) as Record<string, number>;
   const WEEKDAY = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
-  const live = holidays.filter((h) => !hz.fit.cancelledHolidayIds.includes(h.id));
+  const live = holidays.filter((h) => !h.released);
   const daysLeft = Math.max(0, diffDays(asOf, hz.exam));
   let workDays = 0, availMin = 0;
   for (let i = 0; i < daysLeft; i++) {
@@ -470,7 +470,7 @@ export async function buildProjection(planId: string, today: string): Promise<Pr
     readiness: hz.metrics.readiness, readinessPlanToday: hz.metrics.readinessPlanToday,
     daily: [...rows.values()].sort((a, b) => a.date.localeCompare(b.date)),
     holidays: holidays.map((h) => ({
-      id: h.id, start: iso(h.startDate), end: iso(h.endDate), cancelled: hz.fit.cancelledHolidayIds.includes(h.id),
+      id: h.id, start: iso(h.startDate), end: iso(h.endDate), cancelled: h.released, released: h.released,
     })),
     mocks: {
       done: mockExams.length,

@@ -472,6 +472,8 @@ model PlanHoliday {
   startDate DateTime
   endDate   DateTime
   note      String?
+  // The user chose to study through this holiday; the planner counts it as normal days.
+  released  Boolean   @default(false)
   plan      StudyPlan @relation(fields: [planId], references: [id])
   updatedAt DateTime @default(now()) @updatedAt
 }
