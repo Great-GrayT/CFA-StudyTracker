@@ -1,5 +1,5 @@
-import { describe, test, expect } from "vitest";
-import { ladderFacts, behindDays, type FactsInput } from "./coach-facts";
+import { describe, test, it, expect } from "vitest";
+import { ladderFacts, behindDays, greetingName, type FactsInput } from "./coach-facts";
 
 const w = (step: number, status: string) => ({ step, status });
 function input(over: Partial<FactsInput> = {}): FactsInput {
@@ -54,5 +54,17 @@ describe("ladderFacts", () => {
   test("extra reason prefers today's", () => {
     const extras = [{ reason: "mock-retest", date: "2027-01-11" }, { reason: "top-up-80", date: "2027-01-10" }];
     expect(ladderFacts(input({ extras }), 100, false).extraReason).toBe("top-up-80");
+  });
+});
+
+describe("greetingName", () => {
+  it("never exposes the email address", () => {
+    expect(greetingName("sina.sep.tech@gmail.com")).toBe("Sina");
+    expect(greetingName("j_doe99@x.io")).toBe("Doe");
+    expect(greetingName("ALEX@x.io")).toBe("Alex");
+  });
+  it("falls back when no usable name exists", () => {
+    expect(greetingName("12345@x.io")).toBe("there");
+    expect(greetingName("a1@x.io")).toBe("there");
   });
 });

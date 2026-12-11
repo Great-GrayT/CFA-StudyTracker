@@ -20,7 +20,7 @@ import { renderCoachMail, type MailData, type MailTask } from "./FUNC-mail-rende
 import { dueSlots, localDateFor, parseSchedule, type DaySlot, type Slot } from "../core/slots";
 import { classify, type CoachInput } from "../core/coach-state";
 import { daySlots, messagesFor } from "../core/coach-ladder";
-import { ladderFacts, type LadderFacts } from "../core/coach-facts";
+import { greetingName, ladderFacts, type LadderFacts } from "../core/coach-facts";
 import { getProjection } from "./FUNC-projection";
 import { dialogueFor, type DialogueKey, type DialogueVars, type LineContext } from "../core/coach-dialogue";
 import { hoursOn, parsePeriods, type AvailabilityPeriod } from "../core/availability";
@@ -610,7 +610,7 @@ export async function buildCoachContext(
   const coveragePercent = await coveragePercentFor(planId, plan.levelId);
   const firstTask = todayTasks[0] ? titleForTask(todayTasks[0], readingNames) : "today's plan";
   const vars: DialogueVars = {
-    name: user.email,
+    name: greetingName(user.email),
     daysToExam,
     streak: streakDays,
     todayMinutes: taskMinutes,

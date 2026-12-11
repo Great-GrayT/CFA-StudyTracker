@@ -69,3 +69,13 @@ export function ladderFacts(p: FactsInput, daysToExam: number, belowPassAccepted
     readinessPlan: percent(p.readinessPlanToday),
   };
 }
+
+/**
+ * A first name for greetings, guessed from the email's local part. Users have no
+ * name field, and the raw email must never reach a lock-screen push.
+ */
+export function greetingName(email: string): string {
+  const local = email.split("@")[0] ?? "";
+  const word = local.match(/[A-Za-z]{2,}/)?.[0];
+  return word ? word[0]!.toUpperCase() + word.slice(1).toLowerCase() : "there";
+}
