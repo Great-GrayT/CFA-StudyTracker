@@ -152,7 +152,7 @@ export function PeriodsEditor({
                   </Button>
                 </div>
 
-                <div className="grid grid-cols-4 gap-x-3 gap-y-2 min-[420px]:grid-cols-7">
+                <div className="grid grid-cols-4 gap-x-1.5 gap-y-2 min-[420px]:grid-cols-7 [@media(pointer:coarse)]:grid-cols-4">
                   {WEEKDAYS.map((day, k) => {
                     const v = p.delta[day];
                     const set = (n: number) =>
@@ -162,14 +162,14 @@ export function PeriodsEditor({
                       <div key={day} role="group" aria-label={`${where} hours`} className="flex min-w-0 flex-col gap-0.5">
                         <span className="text-muted-foreground text-center text-[12px]">{SHORT[k]}</span>
                         {/* One bordered unit per day, so neighbouring days' buttons never read as a pair. */}
-                        <div className="border-border bg-background flex items-center justify-between gap-0.5 rounded-[4px] border p-0.5">
+                        <div className="border-border bg-background grid min-w-0 grid-cols-[auto_minmax(0,1fr)_auto] items-center rounded-[4px] border">
                           <StepButton label={`${where}, remove half an hour`} disabled={disabled || v <= -LIMIT} onClick={() => set(v - 0.5)}>
                             <Minus aria-hidden className="size-3.5" />
                           </StepButton>
                           <output
                             aria-label={v === 0 ? "No change" : `${v > 0 ? "Plus" : "Minus"} ${formatHours(Math.abs(v))} hours`}
                             className={cn(
-                              "min-w-[4ch] whitespace-nowrap text-center text-[13px] tabular-nums",
+                              "min-w-0 whitespace-nowrap text-center text-[12px] tabular-nums",
                               v > 0 && "font-bold text-[var(--strong)]",
                               v < 0 && "font-bold text-[var(--alarm-ink)]",
                               v === 0 && "text-muted-foreground",
@@ -211,14 +211,14 @@ function StepButton({
   onClick: () => void;
   children: React.ReactNode;
 }) {
-  // Visible box is 28px; padding-free touch target grows to 44px on coarse pointers.
+  // 24px wide so seven days fit the row; touch devices get 40x44 and a 4-column grid.
   return (
     <button
       type="button"
       aria-label={label}
       disabled={disabled}
       onClick={onClick}
-      className="hover:bg-accent focus-visible:outline-ring flex h-7 min-w-7 shrink-0 items-center justify-center rounded-sm border focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:min-w-11 max-[420px]:[@media(pointer:coarse)]:min-w-9"
+      className="hover:bg-accent focus-visible:outline-ring flex h-7 w-6 shrink-0 items-center justify-center rounded-[3px] focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:w-10"
     >
       {children}
     </button>
