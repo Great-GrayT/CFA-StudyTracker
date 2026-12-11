@@ -168,7 +168,7 @@ export function PeriodsEditor({
                           <output
                             aria-label={v === 0 ? "No change" : `${v > 0 ? "Plus" : "Minus"} ${formatHours(Math.abs(v))} hours`}
                             className={cn(
-                              "min-w-[2.5ch] text-center text-[13px] tabular-nums",
+                              "min-w-[4ch] whitespace-nowrap text-center text-[13px] tabular-nums",
                               v > 0 && "font-bold text-[var(--strong)]",
                               v < 0 && "font-bold text-[var(--alarm-ink)]",
                               v === 0 && "text-muted-foreground",

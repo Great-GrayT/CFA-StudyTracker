@@ -198,12 +198,13 @@ export function PeriodCalendar({
                 aria-pressed={on}
                 aria-label={`Period ${periodLetter(i)}, ${p.name || "unnamed"}`}
                 className={cn(s.lane, on && s.picked)}
-                style={{ "--pc": periodColor(i), width: Math.max(0, (c1 + 1) * pitch - GAP) } as React.CSSProperties}
+                style={{ "--pc": periodColor(i), width: weeks * pitch - GAP } as React.CSSProperties}
                 onClick={() => onSelect(on ? null : p.id)}
               >
                 <span className={s.lname}>
                   <b>{periodLetter(i)}</b>
                   {p.name || "Unnamed period"}
+                  <span className={s.ldates}>{rangeLabel(p.start, p.end)}</span>
                 </span>
                 <span className={s.track} style={{ width: "100%" }}>
                   <i className={s.bar} style={{ left: c0 * pitch, width: (c1 - c0 + 1) * pitch - GAP }} />
@@ -271,4 +272,11 @@ export function PeriodCalendar({
       </ul>
     </div>
   );
+}
+
+// Short "27 Dec to 1 Jan" so a lane names its dates without the reader hunting the grid.
+function rangeLabel(a: string, b: string): string {
+  const f = (iso: string) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  return `${f(a)} to ${f(b)}`;
 }

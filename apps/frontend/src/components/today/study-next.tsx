@@ -84,7 +84,7 @@ function TaskRow({ row, index }: { row: StudyNextRow; index: number }) {
           <div tabIndex={0} className="focus-visible:ring-ring -mx-2 flex min-h-11 items-center gap-3 rounded-sm px-2 py-1 outline-hidden focus-visible:ring-2 md:min-h-9">
             <span className="text-muted-foreground w-4 shrink-0 text-[13px] tabular-nums">{index + 1}</span>
             <span className="flex min-w-0 flex-1 flex-col">
-              <span ref={textRef} className="line-clamp-2 text-[16px] leading-snug">
+              <span ref={textRef} className="font-ui line-clamp-2 text-[15px] leading-snug">
                 {row.title}
               </span>
               <span className="text-muted-foreground truncate text-[12px]">

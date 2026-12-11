@@ -107,11 +107,12 @@
   cursor: pointer;
   color: var(--text);
   font-size: 13px;
-  width: max-content;
   max-width: 100%;
 }
 .lane:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.lname { display: flex; gap: 6px; align-items: baseline; overflow-wrap: anywhere; }
+/* Lanes span the whole grid so a short period never squeezes its own name. */
+.lname { display: flex; gap: 6px; align-items: baseline; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ldates { color: var(--muted); font-size: 12px; }
 .lname b {
   display: inline-block;
   min-width: 16px;

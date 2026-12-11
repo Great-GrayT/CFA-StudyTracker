@@ -34,8 +34,10 @@ test("exam phase reads a full instant as its calendar day", () => {
 test("study next rows keep plan order and read as topic, reading, step", () => {
   const rows = studyNextRows(progressFixture);
   expect(rows.map((r) => r.taskId)).toEqual(["t1", "t2", "t3"]);
-  expect(rows[0]).toEqual({ taskId: "t1", date: "2026-11-16", title: "Quant · Rates", step: "step 1 read", minutes: 45 });
+  expect(rows[0]).toEqual({ taskId: "t1", date: "2026-11-16", title: "Quant · Rates", step: "step 1, reading", minutes: 45 });
   expect(rows[1].title).toBe("Quant · Rates and 1 more");
+  const ar = studyNextRows({ ...progressFixture, studyNext: [{ ...progressFixture.studyNext[0]!, kind: "answer-review", step: 2 }] });
+  expect(ar[0]!.step).toBe("step 2, answer review");
 });
 
 test("a task with no readings or step falls back to its kind", () => {
