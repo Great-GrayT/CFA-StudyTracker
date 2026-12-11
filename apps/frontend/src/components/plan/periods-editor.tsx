@@ -152,7 +152,7 @@ export function PeriodsEditor({
                   </Button>
                 </div>
 
-                <div className="grid grid-cols-4 gap-x-2 gap-y-2 min-[420px]:grid-cols-7">
+                <div className="grid grid-cols-4 gap-x-3 gap-y-2 min-[420px]:grid-cols-7">
                   {WEEKDAYS.map((day, k) => {
                     const v = p.delta[day];
                     const set = (n: number) =>
@@ -161,7 +161,8 @@ export function PeriodsEditor({
                     return (
                       <div key={day} role="group" aria-label={`${where} hours`} className="flex min-w-0 flex-col gap-0.5">
                         <span className="text-muted-foreground text-center text-[12px]">{SHORT[k]}</span>
-                        <div className="flex items-center justify-between gap-0.5">
+                        {/* One bordered unit per day, so neighbouring days' buttons never read as a pair. */}
+                        <div className="border-border bg-background flex items-center justify-between gap-0.5 rounded-[4px] border p-0.5">
                           <StepButton label={`${where}, remove half an hour`} disabled={disabled || v <= -LIMIT} onClick={() => set(v - 0.5)}>
                             <Minus aria-hidden className="size-3.5" />
                           </StepButton>
@@ -217,7 +218,7 @@ function StepButton({
       aria-label={label}
       disabled={disabled}
       onClick={onClick}
-      className="border-input bg-card hover:bg-accent focus-visible:outline-ring flex h-7 min-w-7 shrink-0 items-center justify-center rounded-sm border focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:min-w-11 max-[420px]:[@media(pointer:coarse)]:min-w-9"
+      className="hover:bg-accent focus-visible:outline-ring flex h-7 min-w-7 shrink-0 items-center justify-center rounded-sm border focus-visible:outline-2 focus-visible:outline-offset-1 disabled:opacity-40 [@media(pointer:coarse)]:h-11 [@media(pointer:coarse)]:min-w-11 max-[420px]:[@media(pointer:coarse)]:min-w-9"
     >
       {children}
     </button>
