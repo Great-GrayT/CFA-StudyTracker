@@ -123,6 +123,37 @@ describe("GET /api/plans/:id/coverage", () => {
     expect(p.videos.watched).toBe(2);
   });
 
+  describe("step 1 parts", () => {
+    const statuses = async (s: Awaited<ReturnType<typeof setup>>) =>
+      (await readJson(await get(s.user, s.plan.id))).packages[0].topics[0].units[0].videos.map((v: { status: string }) => v.status);
+    const decl = (s: Awaited<ReturnType<typeof setup>>, readingId: string, parts: string[]) =>
+      db.stepDeclaration.create({ data: { planId: s.plan.id, readingId, step: 1, confidence: 4, parts, date: new Date("2027-01-04") } });
+
+    test("a stated step 1 with parts marks exactly those resources done", async () => {
+      const s = await setup();
+      await decl(s, s.r1.id, ["eocq"]);
+      await decl(s, s.r2.id, ["eocq"]);
+      expect(await statuses(s)).toEqual(["not-started", "watched"]);
+      await db.stepDeclaration.deleteMany({});
+      await decl(s, s.r1.id, ["lecture"]);
+      await decl(s, s.r2.id, ["lecture"]);
+      expect(await statuses(s)).toEqual(["watched", "not-started"]);
+    });
+
+    test("a stated step 1 with empty parts still marks every step 1 resource done", async () => {
+      const s = await setup();
+      await decl(s, s.r1.id, []);
+      await decl(s, s.r2.id, []);
+      expect(await statuses(s)).toEqual(["watched", "watched"]);
+    });
+
+    test("a recorded part task marks its own resource, not the first in ref order", async () => {
+      const s = await setup();
+      await task(s.plan.id, { kind: "content-video", status: "done", part: "eocq", workMinutes: 5, resourceIds: [s.lec2.id] });
+      expect(await statuses(s)).toEqual(["not-started", "watched"]);
+    });
+  });
+
   test("numbered question work lists what is left; unnumbered work hides it", async () => {
     const s = await setup();
     const t = await task(s.plan.id, { status: "done", resourceIds: [s.qs.id], questionNumbers: [1, 2, 3, 7] });

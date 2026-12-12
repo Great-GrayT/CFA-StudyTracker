@@ -1,6 +1,7 @@
 // Loads a plan's rows, runs the pure step engine over the whole span to the exam,
 // and writes only the next horizon (14 days) as PlanTask rows. Step state is derived
 // from history on every call, so undo, edits and self-states can never drift.
+import { isStaleStep1 } from "../core/steps/stale";
 import { db } from "./db";
 import { hoursOn, parsePeriods } from "../core/availability";
 import { parseTuning, rulesOf } from "../core/tuning";
@@ -451,6 +452,18 @@ async function planAndWrite(
     let deletedCount = 0;
     for (const task of tasksInWindow) {
       if (!newSlots.has(`${task.date.getTime()}|${task.order}`) && !isProtectedWork(task)) {
+        await tx.planTask.delete({ where: { id: task.id } });
+        deletedCount++;
+      }
+    }
+
+    // Pre-parts step 1 tasks past the persisted window would otherwise outlive every replan.
+    const withParts = new Set(catalog.filter((m) => m.options[1][0]?.parts?.length).map((m) => m.readingId));
+    const beyond = await tx.planTask.findMany({
+      where: { planId, date: { gt: horizonEnd }, frozen: false, step: 1, part: null, status: "pending" },
+    });
+    for (const task of beyond) {
+      if (isStaleStep1(task, todayDate, withParts)) {
         await tx.planTask.delete({ where: { id: task.id } });
         deletedCount++;
       }

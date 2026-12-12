@@ -21,9 +21,16 @@ export async function GET(req: Request): Promise<Response> {
 
   const hz = await generateHorizon(planId, todayIn(plan.timeZone), { dryRun: true });
   const modules: Record<string, Array<{ part: string; minutes: number }>> = {};
+  const owner: Record<string, string> = {};
   for (const m of hz.catalog) {
     const parts = m.options[1][0]?.parts;
-    if (parts?.length) modules[m.readingId] = parts.map((p) => ({ part: p.part, minutes: Math.round(p.minutes * 10) / 10 }));
+    if (parts?.length) {
+      modules[m.readingId] = parts.map((p) => ({ part: p.part, minutes: Math.round(p.minutes * 10) / 10 }));
+      owner[m.readingId] = m.options[1][0]!.packageId;
+    }
   }
-  return Response.json({ modules });
+  // Which package the parts come from, so the record sheet can point its package at it.
+  const names = new Map((await db.studyPackage.findMany({ where: { id: { in: [...new Set(Object.values(owner))] } }, select: { id: true, name: true } })).map((p) => [p.id, p.name]));
+  const packages = Object.fromEntries(Object.entries(owner).map(([r, id]) => [r, { id, name: names.get(id) ?? "Package" }]));
+  return Response.json({ modules, packages });
 }

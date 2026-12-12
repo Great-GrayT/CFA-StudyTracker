@@ -76,7 +76,7 @@ export async function GET(req: Request): Promise<Response> {
     db.planTask.findMany({
       where: { planId, status: { in: ["done", "partial"] } },
       select: {
-        id: true, status: true, kind: true, packageId: true, estimatedMinutes: true, actualMinutes: true, workMinutes: true, readingIds: true, resourceIds: true, questionNumbers: true,
+        id: true, status: true, kind: true, part: true, packageId: true, estimatedMinutes: true, actualMinutes: true, workMinutes: true, readingIds: true, resourceIds: true, questionNumbers: true,
         logs: { select: { losId: true, questionsAnswered: true, questionsCorrect: true, los: { select: { readingId: true } } } },
       },
     }),
@@ -87,7 +87,7 @@ export async function GET(req: Request): Promise<Response> {
     // Low confidence (1-2) is a half read in the engine, so it does not mark videos watched.
     db.stepDeclaration.findMany({
       where: { planId, step: 1, OR: [{ confidence: null }, { confidence: { gt: 2 } }] },
-      select: { readingId: true },
+      select: { readingId: true, parts: true },
     }),
   ]);
 
@@ -104,7 +104,9 @@ export async function GET(req: Request): Promise<Response> {
   }
 
   // A stated step 1 names no package; credit it to the package that leads step 1 on this plan.
-  const statedRead = new Set(stated.map((d) => d.readingId));
+  // An empty parts list states the whole step; otherwise only the named resource types.
+  const statedRead = new Set(stated.filter((d) => d.parts.length === 0).map((d) => d.readingId));
+  const statedParts = new Map(stated.filter((d) => d.parts.length > 0).map((d) => [d.readingId, d.parts]));
   const slugs = planPackages.map((p) => p.package.slug ?? p.packageId);
   const leadSlug = resolvePriority(plan.stepPriority, slugs)["1"].find((x) => slugs.includes(x)) ?? null;
 
@@ -144,7 +146,29 @@ export async function GET(req: Request): Promise<Response> {
       // A task's minutes are credited to the unit's videos in ref order. Read tasks list every
       // video of a module, so a task spanning units splits by each unit's share of listed video time.
       let creditSec = 0;
+      // Resources settled by name rather than by minutes: a done part task or a stated part.
+      const forced = new Set<string>();
+      const partCredit = new Map<string, number>();
+      const isLead = (pp.package.slug ?? pp.packageId) === leadSlug;
       for (const t of tasks) {
+        if (!t.part) continue;
+        const ids = videoRes.filter((r) => t.resourceIds.includes(r.id));
+        if (t.status === "done") ids.forEach((r) => forced.add(r.id));
+        else {
+          // A partial part fills its own resources in ref order.
+          let left = Math.min(Math.max(1, t.estimatedMinutes), t.actualMinutes ?? 0) * 60;
+          for (const r of ids) { const take = Math.min(left, r.durationSeconds!); partCredit.set(r.id, (partCredit.get(r.id) ?? 0) + take); left -= take; }
+        }
+      }
+      if (isLead) {
+        for (const r of videoRes) {
+          if (readings.every((x) => statedParts.get(x.id)?.includes(r.kind) || statedRead.has(x.id))) {
+            if (readings.some((x) => statedParts.get(x.id)?.includes(r.kind))) forced.add(r.id);
+          }
+        }
+      }
+      for (const t of tasks) {
+        if (t.part) continue;
         const mine = videoSecs(t, unit);
         if (mine === 0) continue;
         const total = edition.units.reduce((s, u) => s + videoSecs(t, u), 0);
@@ -153,7 +177,7 @@ export async function GET(req: Request): Promise<Response> {
         const credited = Math.min(est, spent) * ((t.workMinutes ?? t.estimatedMinutes) / est);
         creditSec += credited * 60 * (mine / total);
       }
-      if ((pp.package.slug ?? pp.packageId) === leadSlug) {
+      if (isLead) {
         const share = readings.filter((r) => statedRead.has(r.id)).length / readings.length;
         creditSec += share * videoRes.reduce((s, r) => s + r.durationSeconds!, 0);
       }
@@ -162,9 +186,16 @@ export async function GET(req: Request): Promise<Response> {
       const videos = videoRes.map((r) => {
         const sec = r.durationSeconds!;
         let status: VideoStatus = "not-started";
-        if (selfDeclared || cum + sec <= creditSec + 1e-6) status = "watched";
-        else if (creditSec > cum) { status = "partial"; partialSec += creditSec - cum; }
-        cum += sec;
+        if (selfDeclared || forced.has(r.id)) status = "watched";
+        else if ((partCredit.get(r.id) ?? 0) >= sec - 1e-6) status = "watched";
+        else {
+          // Named resources sit outside the minute-credit ladder so they do not shift it.
+          const own = partCredit.get(r.id) ?? 0;
+          if (own > 0) { status = "partial"; partialSec += own; }
+          else if (cum + sec <= creditSec + 1e-6) status = "watched";
+          else if (creditSec > cum) { status = "partial"; partialSec += creditSec - cum; }
+        }
+        if (!forced.has(r.id) && !partCredit.has(r.id)) cum += sec;
         return { resourceId: r.id, title: r.title ?? r.ref, seconds: sec, status };
       });
       const sets = unit.resources.filter((r) => r.kind === "question_set");

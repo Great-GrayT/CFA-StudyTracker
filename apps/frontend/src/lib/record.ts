@@ -157,3 +157,16 @@ export function declarationItem(
   }
   return item;
 }
+
+/**
+ * The package a picked part belongs to, so the Package select follows the picker. None when the
+ * candidate already changed the package after picking, or when the part's package is unknown.
+ */
+export function packageForPart(owner: { id: string } | undefined, packageEditedAfterPick: boolean): string | null {
+  return owner && !packageEditedAfterPick ? owner.id : null;
+}
+
+/** The part picker's label, naming the package its parts come from. */
+export function partLegend(owner: { name: string } | undefined): string {
+  return owner ? `Which video (${owner.name})` : "Which video";
+}

@@ -153,13 +153,23 @@ export function useDeclarations(planId: string | undefined): UseQueryResult<Decl
 
 /** Step 1 resource types per module from the plan's step 1 package; modules without a split are absent. */
 export type Step1Parts = Record<string, Array<{ part: string; minutes: number }>>;
-export function useStep1Parts(planId: string | undefined): UseQueryResult<Step1Parts> {
+export type Step1PartPackages = Record<string, { id: string; name: string }>;
+type Step1PartsPayload = { modules: Step1Parts; packages?: Step1PartPackages };
+function useStep1PartsPayload<T>(planId: string | undefined, select: (d: Step1PartsPayload) => T): UseQueryResult<T> {
   return useQuery({
     queryKey: keys.step1Parts(planId ?? ""),
-    queryFn: async () => (await api.get<{ modules: Step1Parts }>(`plans/${encodeURIComponent(planId!)}/step1-parts`)).modules,
+    queryFn: () => api.get<Step1PartsPayload>(`plans/${encodeURIComponent(planId!)}/step1-parts`),
+    select,
     enabled: !!planId,
     staleTime: 5 * 60_000,
   });
+}
+export function useStep1Parts(planId: string | undefined): UseQueryResult<Step1Parts> {
+  return useStep1PartsPayload(planId, (d) => d.modules);
+}
+/** The package each module's parts come from, keyed by reading id. */
+export function useStep1PartPackages(planId: string | undefined): UseQueryResult<Step1PartPackages> {
+  return useStep1PartsPayload(planId, (d) => d.packages ?? {});
 }
 
 /** The same per level, for onboarding where no plan exists yet. */

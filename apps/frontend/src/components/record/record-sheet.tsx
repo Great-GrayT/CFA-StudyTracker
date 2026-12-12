@@ -10,6 +10,7 @@ import {
   usePlan,
   usePlanPackages,
   usePrescription,
+  useStep1PartPackages,
   useStep1Parts,
   type SessionInput,
   type SessionKind,
@@ -21,7 +22,7 @@ import { useIsMobile } from "@/hooks/ui/use-mobile";
 import { cn } from "@/lib/utils";
 import { PART_LABELS } from "@/lib/today";
 import { minutesLabel } from "@/components/day-plan";
-import { effectiveAnswered, questionNumbersPayload, questionsError, resolvePreset, taskMatchesKind, taskQuestionCount } from "@/lib/record";
+import { effectiveAnswered, packageForPart, partLegend, questionNumbersPayload, questionsError, resolvePreset, taskMatchesKind, taskQuestionCount } from "@/lib/record";
 import { parseQuestionNumbers } from "@/lib/question-numbers";
 import { useOnline } from "@/hooks/use-online";
 import { useUndoRecord } from "./use-undo-record";
@@ -110,6 +111,7 @@ export function RecordSheet({
   const [packageId, setPackageId] = useState("");
   const [packageTouched, setPackageTouched] = useState(false);
   const [part, setPart] = useState("");
+  const [packageEditedAfterPart, setPackageEditedAfterPart] = useState(false);
   const [lockedTaskId, setLockedTaskId] = useState<string | null>(null);
   const [minutes, setMinutes] = useState("");
   const [confidence, setConfidence] = useState(3);
@@ -157,6 +159,16 @@ export function RecordSheet({
   // A part is chosen only for step 1 video work on a module whose package is split by type.
   const modParts = kind === "content-video" && readingId ? step1Parts.data?.[readingId] ?? [] : [];
   const effectivePart = modParts.some((m) => m.part === part) ? part : "";
+  const partOwner = useStep1PartPackages(planId).data?.[readingId];
+
+  const pickPart = (v: string) => {
+    setPart(v);
+    const pkg = v ? packageForPart(partOwner, packageEditedAfterPart) : null;
+    if (pkg) {
+      setPackageId(pkg);
+      setPackageTouched(true); // else the follow-the-kind effect puts the kind's package back
+    }
+  };
 
   const dayPlan = usePrescription(planId, date, date);
   const dayTasks = dayPlan.data?.days[0]?.tasks;
@@ -173,6 +185,7 @@ export function RecordSheet({
       setReadingId("");
       setKind("content-notes");
       setPart("");
+      setPackageEditedAfterPart(false);
       setPackageId("");
       setPackageTouched(false);
       setLockedTaskId(null);
@@ -195,6 +208,7 @@ export function RecordSheet({
     // Answer review has no session kind; the chip comes from the locked task.
     if (fields.kind) setKind(fields.kind === "answer-review" ? "review" : fields.kind);
     setPart(fields.part ?? "");
+    setPackageEditedAfterPart(false);
     setPackageTouched(false);
     if (fields.packageId) {
       setPackageId(fields.packageId);
@@ -415,12 +429,12 @@ export function RecordSheet({
 
         {modParts.length > 0 && !lockedTaskId ? (
           <fieldset className="space-y-1.5">
-            <legend className="mb-1.5 text-[13px] font-medium">Which video</legend>
+            <legend className="mb-1.5 text-[13px] font-medium">{partLegend(partOwner)}</legend>
             <ToggleGroup
               type="single"
               variant="outline"
               value={effectivePart}
-              onValueChange={(v) => setPart(v)}
+              onValueChange={pickPart}
               className="flex w-full flex-wrap gap-1.5"
             >
               {modParts.map((m) => (
@@ -442,6 +456,7 @@ export function RecordSheet({
               value={packageId || NO_PACKAGE}
               onValueChange={(v) => {
                 setPackageTouched(true);
+                if (effectivePart) setPackageEditedAfterPart(true);
                 setPackageId(v === NO_PACKAGE ? "" : v);
               }}
             >

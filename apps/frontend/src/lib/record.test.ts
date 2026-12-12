@@ -156,3 +156,17 @@ test("a declared step 1 carries its parts, empty meaning all", () => {
   expect(declItem("r", 1, { confidence: 3, answered: "", correct: "", parts: [] }).parts).toEqual([]);
   expect(declItem("r", 1, { confidence: 3, answered: "", correct: "" }).parts).toBeUndefined();
 });
+
+import { packageForPart, partLegend } from "./record";
+
+test("a picked part sets the package it comes from, unless the package was edited after picking", () => {
+  const owner = { id: "mm", name: "Mark Meldrum" };
+  expect(packageForPart(owner, false)).toBe("mm");
+  expect(packageForPart(owner, true)).toBeNull();
+  expect(packageForPart(undefined, false)).toBeNull();
+});
+
+test("the part picker names its package", () => {
+  expect(partLegend({ name: "Mark Meldrum" })).toBe("Which video (Mark Meldrum)");
+  expect(partLegend(undefined)).toBe("Which video");
+});

@@ -12,6 +12,7 @@ import { writeSnapshotForPlan, startOfUTCDay } from "./snapshot";
 import * as coachModule from "./FUNC-coach";
 import * as scheduleModule from "./FUNC-schedule";
 import { parseSchedule, planningDate } from "../core/slots";
+import { findStaleStep1Plans } from "./FUNC-stale-step1";
 import type { StudyPlan } from "@prisma/client";
 
 /**
@@ -32,6 +33,24 @@ export async function rebuildIfNewDay(plan: StudyPlan, now: Date): Promise<boole
     console.error(`sweep: day-end rebuild failed for plan ${plan.id}`, err);
     return false;
   }
+}
+
+/**
+ * One replan per active plan holding step 1 tasks from before parts existed. Run on server start;
+ * once replanned a plan has no stale task, so a repeat finds nothing. Returns plans replanned.
+ */
+export async function replanStaleStep1(now: Date): Promise<number> {
+  let n = 0;
+  for (const planId of await findStaleStep1Plans(now)) {
+    try {
+      const plan = await db.studyPlan.findUniqueOrThrow({ where: { id: planId } });
+      await scheduleModule.generateHorizon(planId, planningDate(now, plan.timeZone, parseSchedule(plan.coachSchedule)));
+      n += 1;
+    } catch (err) {
+      console.error(`startup: stale step 1 replan failed for plan ${planId}`, err);
+    }
+  }
+  return n;
 }
 
 export type SweepResult = {

@@ -1,11 +1,14 @@
 import { startScheduler } from "./lib/FUNC-scheduler";
-import { runSweep } from "./lib/FUNC-sweep";
+import { replanStaleStep1, runSweep } from "./lib/FUNC-sweep";
 import { SWEEP_INTERVAL_MS, nextRunAt } from "./core/cron-schedule";
 
 export function startCoachScheduler(): void {
   // Off switch for a second replica or a local dev server pointed at a shared
   // database; a duplicate sweep is harmless but pointless.
   if (process.env.COACH_SCHEDULER === "off") return;
+
+  // Tasks planned before step 1 was split into parts are replaced once, at startup.
+  void replanStaleStep1(new Date()).catch((err) => console.error("startup: stale step 1 check failed", err));
 
   startScheduler({
     run: runSweep,
