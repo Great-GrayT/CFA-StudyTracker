@@ -270,7 +270,8 @@ export function RecordSheet({
   const answeredEff = effectiveAnswered(answered, parsedNumbers.numbers.length);
   const answeredNum = Number(answeredEff) || 0;
   const correctNum = Number(correct) || 0;
-  const accuracy = asksQuestions && answeredNum > 0 ? (correctNum / answeredNum) * 100 : null;
+  // Only once Correct is typed: an empty field is not 0% and must not flag the record.
+  const accuracy = asksQuestions && answeredNum > 0 && correct !== "" ? (correctNum / answeredNum) * 100 : null;
   const correctTooHigh = asksQuestions && correctNum > answeredNum;
   // A planned question task needs its counts; an off-plan one may skip them.
   const questionsMsg =
@@ -626,7 +627,7 @@ export function RecordSheet({
                     : "Lets the Packages page show which questions are left.")}
               </p>
             </div>
-            {questionsMsg && (answeredEff !== "" || correct !== "") ? (
+            {questionsMsg && correct !== "" ? (
               <p className="text-alarm-ink text-[13px]" role="alert">
                 {questionsMsg}
               </p>
@@ -673,7 +674,7 @@ export function RecordSheet({
               </RadioGroup>
               <p
                 id="record-review-help"
-                className={cn("text-[13px]", reviewMissing ? "text-alarm-ink" : "text-muted-foreground")}
+                className="text-muted-foreground text-[13px]"
                 aria-live="polite"
               >
                 {reviewMissing ??
