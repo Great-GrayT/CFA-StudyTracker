@@ -1,0 +1,4962 @@
+{
+  "slice": "s12",
+  "fragments": [
+    {
+      "id": "s12.cb.weather.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Have you looked outside since I described the sky {earlierSlot}? Worth a glance before you start."
+    },
+    {
+      "id": "s12.cb.weather.002",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The sky I described {earlierSlot} may have changed. If it has, let the afternoon block flex around it."
+    },
+    {
+      "id": "s12.cb.weather.003",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "weather",
+          "op": "in",
+          "value": [
+            "rain",
+            "snow",
+            "storm",
+            "cold"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The bad weather {earlierSlot} was a fair warning. Tomorrow's first block can start indoors."
+    },
+    {
+      "id": "s12.cb.weather.004",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "weather",
+          "op": "in",
+          "value": [
+            "rain",
+            "snow",
+            "storm",
+            "cold"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A layer by the door made sense {earlierSlot}. Check it is still there before you head out."
+    },
+    {
+      "id": "s12.cb.weather.005",
+      "role": "callback",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I quoted a forecast {earlierSlot}. If it has moved on, tomorrow's plan can take the new one."
+    },
+    {
+      "id": "s12.cb.temp.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.temp",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "temp",
+          "op": "lte",
+          "value": "cold"
+        }
+      ],
+      "mentions": [],
+      "text": "I gave you a cold reading {earlierSlot}. A hot drink is a sensible start before the first block."
+    },
+    {
+      "id": "s12.cb.temp.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.temp",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I quoted the temperature {earlierSlot}. Start the block with the task you least want to face."
+    },
+    {
+      "id": "s12.cb.time.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.timeBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Still on the clock from {earlierSlot}. Start the next block at the time you set, not the one after."
+    },
+    {
+      "id": "s12.cb.time.002",
+      "role": "callback",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.timeBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I raised the clock {earlierSlot}. The evening is yours to shape, so shape it well."
+    },
+    {
+      "id": "s12.cb.time.003",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.timeBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Earlier today I wrote about the hour. Same plan, new hour: check which block comes next."
+    },
+    {
+      "id": "s12.cb.time.004",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.timeBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Back to the clock I mentioned {earlierSlot}. Check which block is due next and start there."
+    },
+    {
+      "id": "s12.cb.daylight.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.daylight",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Plan any walk for the brightest part of the day. I said as much {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.daylight.002",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.daylight",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I went on about the light {earlierSlot}. Tomorrow's first block may suit an earlier start."
+    },
+    {
+      "id": "s12.cb.season.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.season",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I raised the season {earlierSlot}. Let the season set the pace, not the deadline."
+    },
+    {
+      "id": "s12.cb.season.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.season",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The season I mentioned {earlierSlot} runs on. Keep your revision on the same rhythm."
+    },
+    {
+      "id": "s12.cb.weekday.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Still on the weekday I named {earlierSlot}. It has a reputation, and today can lift it."
+    },
+    {
+      "id": "s12.cb.weekday.002",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I named the day {earlierSlot}. Before you close up, write down what you finished on it."
+    },
+    {
+      "id": "s12.cb.weekday.003",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I named the weekday {earlierSlot}. Its lessons come with you, so pick one for tomorrow."
+    },
+    {
+      "id": "s12.cb.horizon.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.horizon",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the countdown {earlierSlot}. Each day it shrinks, so spend the first block on the hardest topic."
+    },
+    {
+      "id": "s12.cb.horizon.002",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.horizon",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I gave you the countdown {earlierSlot}. It does not wait, so start the next block on time."
+    },
+    {
+      "id": "s12.cb.holiday.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.holiday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the break {earlierSlot}. The list may disagree, but a rest block still belongs in it."
+    },
+    {
+      "id": "s12.cb.streak.001",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.streak",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "slip"
+        }
+      ],
+      "mentions": [],
+      "text": "The gap in the streak was my topic {earlierSlot}. One gap is only a gap, and today is open."
+    },
+    {
+      "id": "s12.cb.dayshape.001",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.dayShape",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I described the shape of today {earlierSlot}. Hold that shape for the first two blocks, then review it."
+    },
+    {
+      "id": "s12.cb.dayshape.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.dayShape",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Keep to the order I gave for the day {earlierSlot}, and the next block starts easier."
+    },
+    {
+      "id": "s12.cb.logging.001",
+      "role": "callback",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.logging",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the log {earlierSlot}. Log tonight's last task before you stop, so the record is complete."
+    },
+    {
+      "id": "s12.cb.logging.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.logging",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The logging point from {earlierSlot} still applies. Write the next result down straight away."
+    },
+    {
+      "id": "s12.cb.behind.001",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.behind",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [],
+      "text": "Start with the oldest backlog item, the one I named {earlierSlot}. The pile gets smaller that way."
+    },
+    {
+      "id": "s12.cb.coverage.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.coverage",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I quoted the coverage {earlierSlot}. Aim the next block at the weakest area, and the figure follows."
+    },
+    {
+      "id": "s12.cb.belowpass.001",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.belowPass",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Still aiming at the pass line I named {earlierSlot}. The gap closes one block at a time."
+    },
+    {
+      "id": "s12.cb.infeasible.001",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.infeasible",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I called the plan tight {earlierSlot}. Tight is workable, so drop whichever task does not fit."
+    },
+    {
+      "id": "s12.cb.minutes.001",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Log any extra study after the minutes I counted {earlierSlot}, so the count stays true."
+    },
+    {
+      "id": "s12.cb.minutes.002",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The minutes I quoted {earlierSlot} are on the sheet. Add anything you did since, even a short block."
+    },
+    {
+      "id": "s12.cb.ratio.001",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesRatio",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The ratio I flagged {earlierSlot} will look different once more minutes are in."
+    },
+    {
+      "id": "s12.cb.qtoday.001",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.qToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I counted your questions {earlierSlot}. Keep the tally going, and I will count the next batch too."
+    },
+    {
+      "id": "s12.cb.qtoday.002",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.qToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Questions were on my mind {earlierSlot}. Set the next ten as the target."
+    },
+    {
+      "id": "s12.cb.qtoday.003",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.qToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Small batches count. I noted yours {earlierSlot}, so add the next one before you stop."
+    },
+    {
+      "id": "s12.cb.acc.001",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.accToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Accuracy was my topic {earlierSlot}. Redo the questions you missed before moving on."
+    },
+    {
+      "id": "s12.cb.acc.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.accToday",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accToday",
+          "op": "lte",
+          "value": "60-70"
+        }
+      ],
+      "mentions": [],
+      "text": "The accuracy I flagged {earlierSlot} deserves a second look. Review the misses before the next batch."
+    },
+    {
+      "id": "s12.cb.acc7d.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.acc7d",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "acc7d",
+          "op": "gte",
+          "value": "70-80"
+        }
+      ],
+      "mentions": [],
+      "text": "Read the seven day trend before the next batch. I raised it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.acctrend.001",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.accTrend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the next batch at the pace that lifted the trend, which I named {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.acctrend.002",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.accTrend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [],
+      "text": "Two short batches will show whether the dip has turned. I named it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.acc7d.002",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.acc7d",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow's first batch can test whether the seven day figure holds. I named it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.question.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.question",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I asked you something {earlierSlot}. Hold it in mind while you work through the first task."
+    },
+    {
+      "id": "s12.cb.question.002",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.question",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "Earlier I put a question to you. Hold it in mind while you work, and it may come back."
+    },
+    {
+      "id": "s12.cb.question.003",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.question",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "The question from {earlierSlot} is worth keeping in mind for tomorrow's first block."
+    },
+    {
+      "id": "s12.cb.oneliner.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.one-liner",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I kept that message to one line {earlierSlot}. Keep the next task to one line too."
+    },
+    {
+      "id": "s12.cb.quote.001",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.quote-riff",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I borrowed a famous line {earlierSlot}. Your next task deserves a quotation of its own."
+    },
+    {
+      "id": "s12.cb.statcall.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.stat-callout",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I led with the numbers {earlierSlot}. Start the next log with the same figure, for a clean comparison."
+    },
+    {
+      "id": "s12.cb.reflection.001",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.reflection",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I reflected on the day {earlierSlot}. Add one line to that reflection once the block ends."
+    },
+    {
+      "id": "s12.cb.microtask.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.micro-task",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I set you a small task {earlierSlot}. Start there again, then choose the next one."
+    },
+    {
+      "id": "s12.cb.twothings.001",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.two-things",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I gave you two things {earlierSlot}. Tick off whichever you finished, and leave the other for tomorrow."
+    },
+    {
+      "id": "s12.cb.callback.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.callback",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I have looked back once today already. Look at the list again before you start the next block."
+    },
+    {
+      "id": "s12.cb.step.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stepToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I named the step {earlierSlot}. Make it the first thing you open in the next block."
+    },
+    {
+      "id": "s12.cb.steppassed.001",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stepPassedToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I praised the step you passed {earlierSlot}. Name the next step on the ladder before you start."
+    },
+    {
+      "id": "s12.cb.readings.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.readingsDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the reading {earlierSlot}. Keep the next reading to one chapter, then test yourself."
+    },
+    {
+      "id": "s12.cb.reviews.001",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.reviewsDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Run any review you skipped before you close up. I named the reviews {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.reviews.002",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.reviewsOwed",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The reviews I flagged {earlierSlot} are on the list. Clear the oldest one before the next task."
+    },
+    {
+      "id": "s12.cb.week.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekRatio",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I quoted the week {earlierSlot}. Check the running total before you pick today's first task."
+    },
+    {
+      "id": "s12.cb.mock.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockAgo",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the mock {earlierSlot}. Use its weakest section to choose the next block."
+    },
+    {
+      "id": "s12.cb.mock.002",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Pick one section from the mock score I quoted {earlierSlot}. One is enough to revisit."
+    },
+    {
+      "id": "s12.cb.mock.003",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockAgo",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the mock {earlierSlot}. Log what cost you most marks, so the next mock has a target."
+    },
+    {
+      "id": "s12.cb.conf.001",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.confToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Mark any answer you guessed, so it gets reviewed. I noted your confidence {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.postponed.001",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.postponedToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "A task moved once is a schedule change, so give it a slot today. I mentioned moved tasks {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.postponed.002",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.postponed7d",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Give the oldest of the tasks that kept moving a fixed slot tomorrow. I flagged them {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.late.001",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Finish the next task before the evening gets long. The late start I noted {earlierSlot} still counts."
+    },
+    {
+      "id": "s12.cb.active.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.activeStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow's first task keeps the run moving. I praised it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.best.001",
+      "role": "callback",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned your best run {earlierSlot}. Log tomorrow's session so the record has a next line."
+    },
+    {
+      "id": "s12.cb.afterdark.001",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Save the quiet questions for the evening block. The dark is what I mentioned {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.weekend.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Book one gentle block for the weekend, and leave the rest free. I mentioned it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.phase.001",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.phase",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Finish the current module before starting the next one. I named the phase {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.stage.001",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stage",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned where you stand on the ladder {earlierSlot}. Take the next rung's first task."
+    },
+    {
+      "id": "s12.cb.city.001",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Before any outdoor break, check the forecast for the city I named {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.mock.004",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Write one line on what to change before the next mock. I raised the result {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.acc.003",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.accToday",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accToday",
+          "op": "gte",
+          "value": "70-80"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the method that got it right for the next batch. I praised the accuracy {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.minutes.003",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Start the next block with the same timer you used before. I named the minutes {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.step.002",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stepToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the step {earlierSlot}. Start tomorrow there if today's list stayed open."
+    },
+    {
+      "id": "s12.cb.weather.006",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "weather",
+          "op": "in",
+          "value": [
+            "rain",
+            "snow",
+            "storm",
+            "cold"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Weather can change the route to the desk, but the desk stays where it is. I raised it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.temp.003",
+      "role": "callback",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.temp",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "If the room has changed since I quoted the temperature {earlierSlot}, open a window."
+    },
+    {
+      "id": "s12.cb.season.003",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.season",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow's plan may look a little different, given the season I named {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.streak.002",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.streak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the next block short, and the streak takes care of itself. I named it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.dayshape.003",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.dayShape",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow can open with whichever task is still unfinished. I described the day {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.weather.082",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I was on the sky. Glance out of the window before you settle in."
+    },
+    {
+      "id": "s12.cb.time.083",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.timeBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I was on about the clock. Its next job is the block after this one."
+    },
+    {
+      "id": "s12.cb.weather.084",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I left a note on the weather {earlierSlot}. Before the next block, check whether it still holds."
+    },
+    {
+      "id": "s12.cb.temp.085",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.temp",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "temp",
+          "op": "lte",
+          "value": "cold"
+        }
+      ],
+      "mentions": [],
+      "text": "The cold note from {earlierSlot} still stands. Keep the layer on until the block is done."
+    },
+    {
+      "id": "s12.cb.season.086",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.season",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} the season was the topic. Sort tomorrow's reading around it."
+    },
+    {
+      "id": "s12.cb.daylight.087",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.daylight",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} the daylight was my topic. Pick the next block with the light left in mind."
+    },
+    {
+      "id": "s12.cb.weekday.088",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I greeted the weekday. Start the first block with the same energy."
+    },
+    {
+      "id": "s12.cb.holiday.089",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.holiday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I raised the break at {earlierSlotTime}. Plan the rest of today around it, not against it."
+    },
+    {
+      "id": "s12.cb.horizon.090",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.horizon",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow the countdown is one day shorter, so keep the sequence. I raised it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.dayshape.091",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.dayShape",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I gave the day a shape {earlierSlot}. Pick the next task from that shape, not from memory."
+    },
+    {
+      "id": "s12.cb.logging.092",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.logging",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "A single line after each task keeps the record honest. I mentioned logging {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.streak.093",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.streak",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "slip"
+        }
+      ],
+      "mentions": [],
+      "text": "We discussed the streak {earlierSlot}. A broken run can restart the same day, so pick the first task."
+    },
+    {
+      "id": "s12.cb.step.094",
+      "role": "callback",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stepToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Give the next block to a step other than the one with the most minutes, which I named {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.steppassed.095",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stepPassedToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I counted a step as passed. Open the next step's first task."
+    },
+    {
+      "id": "s12.cb.readings.096",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.readingsDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I praised your reading. Pick up the next text where you left it."
+    },
+    {
+      "id": "s12.cb.reviews.097",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.reviewsOwed",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The reviews waiting at {earlierSlotTime} are a short job. Do one before the next block starts."
+    },
+    {
+      "id": "s12.cb.mock.098",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockBand",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Read the lowest section of the mock score before your first task. I raised it at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.mock.099",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.mockAgo",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Its weakest section is the first line of tomorrow's list. I mentioned the mock at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.conf.100",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.confToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I logged your confidence ticks {earlierSlot}. Revisit the lowest-rated answer before you stop."
+    },
+    {
+      "id": "s12.cb.postponed.101",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.postponedToday",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} we talked about moved tasks. Put the one that moved most at the top."
+    },
+    {
+      "id": "s12.cb.postponed.102",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.postponed7d",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Pick one moved task to finish before it moves again. I raised the moves {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.late.103",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "I noted the late start {earlierSlot}. Tomorrow, begin at the planned hour."
+    },
+    {
+      "id": "s12.cb.active.104",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.activeStreak",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "activeStreak",
+          "op": "lte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [],
+      "text": "Count the first session as day one, and log it today. I mentioned the run at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.best.105",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow's session decides whether the best run grows. I named it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.afterdark.106",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the desk lamp on before the next block. I mentioned the dark at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.weekend.107",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The weekend note from {earlierSlot} still stands. Keep the weekend list shorter than the weekday one."
+    },
+    {
+      "id": "s12.cb.phase.108",
+      "role": "callback",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.phase",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the next block inside the phase, not ahead of it. I raised it at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.stage.109",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.stage",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Check tomorrow's list sits on the rung I named {earlierSlot}, not the one above."
+    },
+    {
+      "id": "s12.cb.city.110",
+      "role": "callback",
+      "family": [
+        "F2",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Name one local spot for the break, then get back to the list. I mentioned the city at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.minutes.111",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesDone",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Count the next block from its start, not from when you sat down. I quoted minutes {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.ratio.112",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.minutesRatio",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Round nothing in your log, and the next figure stays honest. I quoted the ratio at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.coverage.113",
+      "role": "callback",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.coverage",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Feed the bar with the next block, not the one after. I quoted coverage at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.belowpass.114",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.belowPass",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Aim tomorrow's first block at the weakest module on the pass line. I raised it {earlierSlot}."
+    },
+    {
+      "id": "s12.cb.infeasible.115",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "said.infeasible",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Ask which task can move, then move only that one. I called the plan tight at {earlierSlotTime}."
+    },
+    {
+      "id": "s12.cb.question.116",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.question",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I asked you something. Let it set the order of your next task."
+    },
+    {
+      "id": "s12.cb.microtask.117",
+      "role": "callback",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.micro-task",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "The small task I set at {earlierSlotTime} may be done. If it is, pick the next one."
+    },
+    {
+      "id": "s12.cb.reflection.118",
+      "role": "callback",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.reflection",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "The reflection I wrote at {earlierSlotTime} is worth rereading. Pick the one line you would change."
+    },
+    {
+      "id": "s12.cb.oneliner.119",
+      "role": "callback",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.one-liner",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "At {earlierSlotTime} I kept it to one line. Pick one task for the morning and write it down."
+    },
+    {
+      "id": "s12.cb.twothings.120",
+      "role": "callback",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "saidShape.two-things",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "Two things were on the list at {earlierSlotTime}. Do the one you can finish before the next send."
+    },
+    {
+      "id": "s12.ack.ms-qtoday.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "60+"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions in one day. That is a lot of desk time, and I counted every one."
+    },
+    {
+      "id": "s12.ack.ms-minutes.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "240+"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes at the desk. The clock has been busy, and so have you."
+    },
+    {
+      "id": "s12.ack.ms-steps.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "{stepsPassed} module steps passed today. I have entered them in the ledger in ink."
+    },
+    {
+      "id": "s12.ack.ms-reviews.001",
+      "role": "workAck",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "eq",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "{reviewsDone} answer reviews cleared today. The pile has been informed."
+    },
+    {
+      "id": "s12.ack.ms-mock.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockAgo",
+        "mockBand"
+      ],
+      "text": "A mock today, scoring {mockScore} percent. The board is pleased, and so am I."
+    },
+    {
+      "id": "s12.ack.ms-acc7d.001",
+      "role": "workAck",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The last week at {acc7d} percent accuracy. I have stopped pretending to be surprised."
+    },
+    {
+      "id": "s12.ack.ms-acctoday.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        },
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "accToday",
+        "qToday"
+      ],
+      "text": "{accToday} percent right across a proper batch of {qToday} questions. The arithmetic holds."
+    },
+    {
+      "id": "s12.ack.ms-readings.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "{readingsDone} readings finished today. The textbook has been informed, and it is unmoved."
+    },
+    {
+      "id": "s12.ack.ms-step5.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s5"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "{stepLabel} took most of today's minutes. That is the top rung, and the ladder can see it."
+    },
+    {
+      "id": "s12.ack.ms-over.001",
+      "role": "workAck",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "over"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "120-239"
+        }
+      ],
+      "mentions": [
+        "minutesRatio",
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes, and the plan asked for less. I have made a note of the generosity."
+    },
+    {
+      "id": "s12.ack.ms-streak.001",
+      "role": "workAck",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, and the log has the receipts."
+    },
+    {
+      "id": "s12.ack.ms-mockyest.001",
+      "role": "workAck",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "1"
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockAgo",
+        "mockBand"
+      ],
+      "text": "Yesterday's mock came in at {mockScore} percent. It is still on the board, and well placed."
+    },
+    {
+      "id": "s12.ack.ms-acclift.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        },
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "80+"
+        },
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy is lifting against the week, and I have the sums to prove it."
+    },
+    {
+      "id": "s12.ack.ms-latewin.001",
+      "role": "workAck",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "lateSession",
+        "accToday"
+      ],
+      "text": "A late start, and {accToday} percent right. The clock forgives that kind of accuracy."
+    },
+    {
+      "id": "s12.ack.ms-catchup.001",
+      "role": "workAck",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "catch-up"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "120-239"
+        }
+      ],
+      "mentions": [
+        "dayShape",
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes on a catch-up day. The backlog had a proper visit."
+    },
+    {
+      "id": "s12.ack.ms-liftfull.001",
+      "role": "workAck",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        },
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "full"
+        }
+      ],
+      "mentions": [
+        "accTrend",
+        "minutesRatio"
+      ],
+      "text": "The accuracy rose, and the minutes landed where the plan put them."
+    },
+    {
+      "id": "s12.ins.ms-activestreak.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 7,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "10+"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days running. I have been waiting to write that down."
+    },
+    {
+      "id": "s12.ins.ms-beststreak.001",
+      "role": "insight",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 7,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak",
+        "bestStreak"
+      ],
+      "text": "{activeStreak} days in a row, and it is the longest run so far. I checked twice."
+    },
+    {
+      "id": "s12.ins.ms-coverage.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "eq",
+          "value": "90+"
+        }
+      ],
+      "mentions": [
+        "coverage"
+      ],
+      "text": "The plan is {coveragePercent} percent covered. The map is nearly drawn."
+    },
+    {
+      "id": "s12.ins.ms-weekratio.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is ahead at {weekPercent} percent. I have written the figure in the margin."
+    },
+    {
+      "id": "s12.ins.ms-cleanweek.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "postponed7d",
+        "behind",
+        "activeStreak"
+      ],
+      "text": "Nothing has moved this week and nothing is behind. The run is clean, and I have noted it."
+    },
+    {
+      "id": "s12.ins.ms-mockaftermath.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "2-7"
+        }
+      ],
+      "mentions": [
+        "mockBand",
+        "mockAgo"
+      ],
+      "text": "The mock came in at {mockScore} percent, {mockDaysAgo} days back. The score has not been forgotten."
+    },
+    {
+      "id": "s12.ins.ms-qtoday.001",
+      "role": "insight",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "60+"
+        },
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "qToday",
+        "accToday"
+      ],
+      "text": "{qToday} questions at {accToday} percent. I have rechecked the sums, and they stand."
+    },
+    {
+      "id": "s12.ins.ms-confidence.001",
+      "role": "insight",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        },
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "confToday",
+        "accTrend",
+        "accToday"
+      ],
+      "text": "The confidence ticks sat at the top, and the accuracy agreed. I have framed the proof."
+    },
+    {
+      "id": "s12.ins.ms-acclift.001",
+      "role": "insight",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        },
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "acc7d",
+        "accTrend"
+      ],
+      "text": "The week sits at {acc7d} percent, and today is lifting it. The lift is on the record."
+    },
+    {
+      "id": "s12.ins.ms-steps.001",
+      "role": "insight",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "{stepsPassed} module steps passed today. The ladder has a new rung, and it is holding."
+    },
+    {
+      "id": "s12.ins.ms-flow.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "Things are flowing. I will not interrupt, but I will keep score."
+    },
+    {
+      "id": "s12.ins.ms-momentum.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        },
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [],
+      "text": "The run has momentum now, and I have stopped being subtle about it."
+    },
+    {
+      "id": "s12.ins.ms-minutes.001",
+      "role": "insight",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "240+"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes in one day. The desk has earned a cushion, and I have made room."
+    },
+    {
+      "id": "s12.ins.ms-heavyclear.001",
+      "role": "insight",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "dayShape",
+        "behind"
+      ],
+      "text": "The plan asked for a lot and nothing is outstanding. Heavy and clear is a rare pairing."
+    },
+    {
+      "id": "s12.open.ms-streak.001",
+      "role": "opener",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "form": "quote",
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "10+"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "Houston, we have a streak, and mission control is thrilled."
+    },
+    {
+      "id": "s12.open.ms-week.001",
+      "role": "opener",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "form": "quote",
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "To be ahead of the plan, that is the question. The week has answered it."
+    },
+    {
+      "id": "s12.open.ms-qtoday.001",
+      "role": "opener",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "form": "quote",
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "60+"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "The best of times, and a lot of questions. I counted every one."
+    },
+    {
+      "id": "s12.open.ms-mock.001",
+      "role": "opener",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "form": "question",
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Did you sit a mock today? You did, and the board remembers."
+    },
+    {
+      "id": "s12.open.ms-coverage.001",
+      "role": "opener",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "form": "question",
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "eq",
+          "value": "90+"
+        }
+      ],
+      "mentions": [
+        "coverage"
+      ],
+      "text": "Shall I describe the map? Nearly all of it is filled in now."
+    },
+    {
+      "id": "s12.open.ms-streakhabit.001",
+      "role": "opener",
+      "family": [
+        "F1",
+        "F2",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "form": "question",
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "Have you noticed the run? It is long enough to start turning into a habit."
+    },
+    {
+      "id": "s12.open.ms-mind.001",
+      "role": "opener",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "form": "plain",
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        },
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [],
+      "text": "The rhythm has picked up, and I am not going to be modest about it."
+    },
+    {
+      "id": "s12.open.ms-best.001",
+      "role": "opener",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "form": "plain",
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "bestStreak"
+      ],
+      "text": "This is the longest run so far, and I have the books open."
+    },
+    {
+      "id": "s12.open.ms-reviews.001",
+      "role": "opener",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "form": "plain",
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "eq",
+          "value": "3+"
+        },
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "reviewsDone",
+        "reviewsOwed"
+      ],
+      "text": "The review pile is empty, and I am recording the moment for posterity."
+    },
+    {
+      "id": "s12.open.ms-veni.001",
+      "role": "opener",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "form": "quote",
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        },
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "I came, I counted, and the accuracy did not blink."
+    },
+    {
+      "id": "s12.open.ms-ladder.001",
+      "role": "opener",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "form": "plain",
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "One rung passed, then another. The climb is visible from the desk."
+    },
+    {
+      "id": "s12.open.ms-over.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "form": "question",
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "over"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "240+"
+        }
+      ],
+      "mentions": [
+        "minutesRatio",
+        "minutesDone"
+      ],
+      "text": "Did the plan ask for less? It did, and you gave it more."
+    },
+    {
+      "id": "s12.subj.ms-week.001",
+      "role": "subject",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "Week ahead. I am smug about it."
+    },
+    {
+      "id": "s12.subj.ms-flow.001",
+      "role": "subject",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "Flow is real. I will keep quiet about it."
+    },
+    {
+      "id": "s12.subj.ms-mockyest.001",
+      "role": "subject",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "1"
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Yesterday's mock, and a good score on it."
+    },
+    {
+      "id": "s12.subj.ms-acclift.001",
+      "role": "subject",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        },
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy is climbing. I am keeping count."
+    },
+    {
+      "id": "s12.subj.ms-catchup.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "catch-up"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "120-239"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "A catch-up day, and I kept the count."
+    },
+    {
+      "id": "s12.subj.ms-coverage75.001",
+      "role": "subject",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "eq",
+          "value": "75-90"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "coverage",
+        "behind"
+      ],
+      "text": "The map is three quarters drawn. Nothing is behind."
+    },
+    {
+      "id": "s12.subj.ms-qtoday30.001",
+      "role": "subject",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "30-59"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "120-239"
+        }
+      ],
+      "mentions": [],
+      "text": "A proper question batch. Done, and logged."
+    },
+    {
+      "id": "s12.subj.ms-stepread.001",
+      "role": "subject",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "1"
+        },
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday",
+        "readingsDone"
+      ],
+      "text": "A step passed and a reading done. Both count."
+    },
+    {
+      "id": "s12.close.ms-streak.001",
+      "role": "closer",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "10+"
+        }
+      ],
+      "mentions": [],
+      "text": "Enjoy the run. The desk will wait."
+    },
+    {
+      "id": "s12.close.ms-best.001",
+      "role": "closer",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Longest run so far. Hold that thought."
+    },
+    {
+      "id": "s12.close.ms-mock.001",
+      "role": "closer",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [],
+      "text": "Mock done. Take a breath."
+    },
+    {
+      "id": "s12.close.ms-coverage.001",
+      "role": "closer",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "eq",
+          "value": "90+"
+        }
+      ],
+      "mentions": [],
+      "text": "The map is drawn. Admire it."
+    },
+    {
+      "id": "s12.close.ms-reviews.001",
+      "role": "closer",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "eq",
+          "value": "3+"
+        },
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [],
+      "text": "Pile cleared. Enjoy the quiet."
+    },
+    {
+      "id": "s12.close.ms-latewin.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [],
+      "text": "Late, and accurate. Well done."
+    },
+    {
+      "id": "s12.sugg.ms-momentum.001",
+      "role": "suggestion",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        },
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [],
+      "text": "Pick one more small task. Then stop."
+    },
+    {
+      "id": "s12.sugg.ms-dayclear.001",
+      "role": "suggestion",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "milestone",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [],
+      "text": "Note what comes first tomorrow."
+    },
+    {
+      "id": "s12.sugg.ms-mocktopic.001",
+      "role": "suggestion",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "milestone",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "2-7"
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [],
+      "text": "Pick the weakest topic from that mock."
+    },
+    {
+      "id": "s12.sugg.ms-minutes.001",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "milestone",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "240+"
+        }
+      ],
+      "mentions": [],
+      "text": "Stretch, then carry on tomorrow."
+    }
+  ]
+}

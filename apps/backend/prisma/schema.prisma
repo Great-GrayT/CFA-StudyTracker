@@ -259,6 +259,8 @@ model StudyPlan {
   planPackages       PlanPackage[]
   tasks              PlanTask[]
   emailSends         EmailSend[]
+  coachUtterances    CoachUtterance[]
+  coachMilestones    CoachMilestone[]
   stepDeclarations   StepDeclaration[]
   updatedAt DateTime @default(now()) @updatedAt
 }
@@ -323,6 +325,8 @@ model PlanTask {
   round             Int?
   // Why this is an extra (top-up-80, exemption-review, ...), null for base work.
   extraReason       String?
+  // Step 1 resource type this task covers (lecture, eocq, seminar); null for a whole-module read
+  part              String?
   mockRef           String?
   answerReviewDone  Boolean       @default(false)
   // Minutes spent reviewing answers, kept apart from actualMinutes so answering credit stays honest.
@@ -419,6 +423,8 @@ model StepDeclaration {
   confidence Int?
   answered   Int?
   correct    Int?
+  // Step 1 only: the resource types stated as done (lecture, eocq, seminar); empty means all of step 1
+  parts      String[]  @default([])
   // The day the work was done, UTC midnight like PlanTask.date. Defaults to the plan's first day.
   date       DateTime
   createdAt  DateTime  @default(now())
@@ -643,6 +649,39 @@ model EmailSend {
   // must not silence the other, and sending one must not suppress the other.
   @@unique([planId, localDate, slot, channel])
   @@index([planId, localDate])
+}
+
+// One composed coach message, written before it is sent. The ledger the
+// fragment selector reads: what was said today (no fragment or fact twice a
+// day) and in the last 30 days (recency penalties, textHash block). A retry
+// re-renders fragmentIds, so email, push and every retry carry the same text.
+// The sweep prunes rows older than 45 days.
+model CoachUtterance {
+  id          String    @id @default(cuid())
+  planId      String
+  // Local YYYY-MM-DD, same convention as EmailSend.localDate.
+  localDate   String
+  slot        String
+  sendIndex   Int
+  dialogueKey String
+  shape       String
+  fragmentIds String[]
+  mentions    String[]
+  textHash    String
+  bankVersion String
+  createdAt   DateTime  @default(now())
+  plan        StudyPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  @@unique([planId, localDate, slot])
+  @@index([planId, localDate])
+}
+
+// A milestone fragment fires once per plan; this row is that once.
+model CoachMilestone {
+  planId     String
+  fragmentId String
+  localDate  String
+  plan       StudyPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  @@id([planId, fragmentId])
 }
 
 // One day's weather for one place, cached so the coach makes at most a single

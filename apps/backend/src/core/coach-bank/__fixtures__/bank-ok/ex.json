@@ -1,0 +1,1141 @@
+{
+ "slice": "ex",
+ "fragments": [
+  {
+   "id": "ex.subj.001",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The desk is expecting you"
+  },
+  {
+   "id": "ex.subj.002",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "A modest proposal for this afternoon"
+  },
+  {
+   "id": "ex.subj.003",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Notes from the touchline"
+  },
+  {
+   "id": "ex.subj.004",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Small print, large consequences"
+  },
+  {
+   "id": "ex.subj.005",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Your list has opinions"
+  },
+  {
+   "id": "ex.subj.006",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Report from the reading room"
+  },
+  {
+   "id": "ex.subj.007",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "On the matter of the kettle"
+  },
+  {
+   "id": "ex.subj.008",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Dispatch from your future self"
+  },
+  {
+   "id": "ex.subj.009",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The plan, briefly"
+  },
+  {
+   "id": "ex.subj.010",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Something for the commute"
+  },
+  {
+   "id": "ex.subj.011",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Quiet news from the syllabus"
+  },
+  {
+   "id": "ex.subj.012",
+   "role": "subject",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Concerning the next hour"
+  },
+  {
+   "id": "ex.open.001",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "I have looked at the day and it looks back."
+  },
+  {
+   "id": "ex.open.002",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Right then. The list is short and the kettle is on."
+  },
+  {
+   "id": "ex.open.003",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "I counted the pages so you would not have to."
+  },
+  {
+   "id": "ex.open.004",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Good news first: nothing here is beyond you."
+  },
+  {
+   "id": "ex.open.005",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "I rearranged nothing, which is my finest work yet."
+  },
+  {
+   "id": "ex.open.006",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Here is the thing about today: it is mostly chairs and pages."
+  },
+  {
+   "id": "ex.open.007",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The syllabus has not moved overnight. I checked."
+  },
+  {
+   "id": "ex.open.008",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Somewhere a calculator is warming up for you."
+  },
+  {
+   "id": "ex.open-q.001",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Shall we make the list shorter before lunch?",
+   "form": "question"
+  },
+  {
+   "id": "ex.open-q.002",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Which chapter gets the honour of going first?",
+   "form": "question"
+  },
+  {
+   "id": "ex.open-q.003",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Is the desk clear enough to see the wood?",
+   "form": "question"
+  },
+  {
+   "id": "ex.open-quote.001",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "To read, or not to read: that was never the question.",
+   "form": "quote"
+  },
+  {
+   "id": "ex.open-quote.002",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "It was the best of times, it was the revision of times.",
+   "form": "quote"
+  },
+  {
+   "id": "ex.open-quote.003",
+   "role": "opener",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Ask not what the curriculum can do for you.",
+   "form": "quote"
+  },
+  {
+   "id": "ex.obs.001",
+   "role": "observation",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "It is a weekday, which is what desks were invented for."
+  },
+  {
+   "id": "ex.obs.002",
+   "role": "observation",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Outside, the world is busy being ordinary."
+  },
+  {
+   "id": "ex.obs.003",
+   "role": "observation",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The light is doing its usual thing, and so can we."
+  },
+  {
+   "id": "ex.obs.004",
+   "role": "observation",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Somewhere a pigeon is also working through a backlog."
+  },
+  {
+   "id": "ex.obs-city.001",
+   "role": "observation",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "contextual",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [
+    {
+     "fact": "hasCity",
+     "op": "eq",
+     "value": true
+    }
+   ],
+   "mentions": [
+    "hasCity"
+   ],
+   "text": "It is a fine day in {city} for sitting very still with a book."
+  },
+  {
+   "id": "ex.ack.001",
+   "role": "workAck",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The work so far is on the record, and the record is kind."
+  },
+  {
+   "id": "ex.ack.002",
+   "role": "workAck",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Every tick on that list was earned the slow way."
+  },
+  {
+   "id": "ex.ack.003",
+   "role": "workAck",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "What is done is done, in the best sense."
+  },
+  {
+   "id": "ex.ack.004",
+   "role": "workAck",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The pages behind you are not going anywhere."
+  },
+  {
+   "id": "ex.ins.001",
+   "role": "insight",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Steady beats spectacular over a long plan."
+  },
+  {
+   "id": "ex.ins.002",
+   "role": "insight",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "The plan bends; it does not break."
+  },
+  {
+   "id": "ex.ins.003",
+   "role": "insight",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Consistency is a quieter word for winning."
+  },
+  {
+   "id": "ex.ins.004",
+   "role": "insight",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "A plain day, finished, outranks a brilliant one abandoned."
+  },
+  {
+   "id": "ex.sug.001",
+   "role": "suggestion",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "One section, then tea"
+  },
+  {
+   "id": "ex.sug.002",
+   "role": "suggestion",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Ten questions, no more"
+  },
+  {
+   "id": "ex.sug.003",
+   "role": "suggestion",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Open the next chapter"
+  },
+  {
+   "id": "ex.sug.004",
+   "role": "suggestion",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Review one answer"
+  },
+  {
+   "id": "ex.close.001",
+   "role": "closer",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Onwards"
+  },
+  {
+   "id": "ex.close.002",
+   "role": "closer",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Desk, list, kettle"
+  },
+  {
+   "id": "ex.close.003",
+   "role": "closer",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Back to it"
+  },
+  {
+   "id": "ex.close.004",
+   "role": "closer",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Page one awaits"
+  },
+  {
+   "id": "ex.close.005",
+   "role": "closer",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Carry on"
+  },
+  {
+   "id": "ex.cb.001",
+   "role": "callback",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [
+    {
+     "fact": "saidShape.question",
+     "op": "gte",
+     "value": "0"
+    },
+    {
+     "fact": "sendIndex",
+     "op": "gte",
+     "value": "1"
+    }
+   ],
+   "mentions": [],
+   "text": "Earlier I asked you a question. The answer is still the list."
+  },
+  {
+   "id": "ex.cb.002",
+   "role": "callback",
+   "family": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "warm",
+    "gentle"
+   ],
+   "criteria": [
+    {
+     "fact": "saidShape.question",
+     "op": "gte",
+     "value": "0"
+    },
+    {
+     "fact": "sendIndex",
+     "op": "gte",
+     "value": "1"
+    }
+   ],
+   "mentions": [],
+   "text": "I said something this morning, and I stand by every word."
+  }
+ ]
+}

@@ -1,0 +1,8333 @@
+{
+  "slice": "s08",
+  "fragments": [
+    {
+      "id": "s08.obs.city.001",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is awake, the plan is awake, and I am the only one here thrilled about it."
+    },
+    {
+      "id": "s08.obs.city.002",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Good morning, {city}. Your plan is open, and I have far too much energy for both of us."
+    },
+    {
+      "id": "s08.obs.city.003",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} has benches in abundance. One of them is waiting for you, and so is an unbroken hour."
+    },
+    {
+      "id": "s08.obs.city.004",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Still in {city}, and the stay has been long enough to count as commitment. The view is free."
+    },
+    {
+      "id": "s08.obs.city.005",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} does not care how the day went, which I find restful. I care, slightly, and loudly."
+    },
+    {
+      "id": "s08.obs.city.006",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Somewhere in {city} a library is open. Good odds that it has a desk with your name on it."
+    },
+    {
+      "id": "s08.obs.city.007",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} took the day in its stride, and so did you. I was watching the whole time, with a clipboard."
+    },
+    {
+      "id": "s08.obs.city.008",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is on the page, the kettle is on, and the first question is waiting on the desk."
+    },
+    {
+      "id": "s08.obs.city.009",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is quiet in my imagination and noisy in reality. The study session lives in between."
+    },
+    {
+      "id": "s08.obs.city.010",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "I have {city} on the map and the Practice Questions in my hand. I intend to use both, theatrically."
+    },
+    {
+      "id": "s08.obs.city.011",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Whatever is happening outside in {city}, the study room is a fact."
+    },
+    {
+      "id": "s08.obs.city.012",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Your desk is in {city}, and the pencil is in my hand. Between us we have an arrangement."
+    },
+    {
+      "id": "s08.obs.city.013",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is waking up slowly, the way I like it. Take the first task at its own pace."
+    },
+    {
+      "id": "s08.obs.city.014",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city}, again. I have grown fond of it. It has never once asked me to stop."
+    },
+    {
+      "id": "s08.obs.city.015",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Still in {city}, with the work waiting in front of you. The window is taking notes."
+    },
+    {
+      "id": "s08.obs.city.016",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} stayed exactly where it was all day, and so did the tally. Steady on both counts."
+    },
+    {
+      "id": "s08.obs.city.017",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Something made in {city} has a certain charm. The evidence is the window, and I have studied it."
+    },
+    {
+      "id": "s08.obs.city.018",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "In {city} the window makes a fine backdrop, but the desk does the work."
+    },
+    {
+      "id": "s08.obs.city.019",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} will still be there tomorrow, and so will the next step. Tomorrow is a fine day to rejoin it."
+    },
+    {
+      "id": "s08.obs.city.020",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "The bench in {city} has been waiting for you. Benches are patient, and so, I hope, are you."
+    },
+    {
+      "id": "s08.obs.dawn.021",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Before the day has properly woken up, the plan and I are the only two awake."
+    },
+    {
+      "id": "s08.obs.dawn.022",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is barely light, and the plan is ready for you. I have written this down for the record."
+    },
+    {
+      "id": "s08.obs.morning.023",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The morning is young, and so is the first task. Neither of them has any idea what is coming."
+    },
+    {
+      "id": "s08.obs.morning.024",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Mornings are where good intentions turn into actual minutes. I am watching them do it."
+    },
+    {
+      "id": "s08.obs.midday.025",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday, and the page is still standing. It has more stamina than I do, which is saying something."
+    },
+    {
+      "id": "s08.obs.midday.026",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday is the halfway house of the day. Take a breath, then take the next question."
+    },
+    {
+      "id": "s08.obs.afternoon.027",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is long, and the list is longer. I have looked, and I would not change a line of it."
+    },
+    {
+      "id": "s08.obs.afternoon.028",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is when a study plan stops being a sketch. Everything before this was rehearsal."
+    },
+    {
+      "id": "s08.obs.evening.029",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening, and the day is ready to be counted. I shall do the counting with the glee of a bookmaker."
+    },
+    {
+      "id": "s08.obs.evening.030",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening is the hour for totting things up, and my pencil is sharpened for the occasion."
+    },
+    {
+      "id": "s08.obs.late.031",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is late, and the day is nearly finished. Whatever happened in it has already happened, which is restful."
+    },
+    {
+      "id": "s08.obs.late.032",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The room has gone soft at the edges, and so has my resolve to be stern. Tidying up is allowed at this hour."
+    },
+    {
+      "id": "s08.obs.evening.033",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "By evening the questions have had a long day too. Keep the next one short."
+    },
+    {
+      "id": "s08.obs.dawn.034",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Early in the day the page is still pristine, and nobody has touched it yet."
+    },
+    {
+      "id": "s08.obs.midday.035",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "midday",
+            "afternoon"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Between midday and the end of the afternoon most of the real work happens. Ask anyone who has done it."
+    },
+    {
+      "id": "s08.obs.late.036",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Late in the day the list asks for nothing except a pause. I am well practised at pauses, and I offer them freely."
+    },
+    {
+      "id": "s08.obs.morning.037",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The morning has come round again, and so have you. I count that as a fine start, which is my job."
+    },
+    {
+      "id": "s08.obs.dawn.038",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Dawn is a difficult hour for the bold. You are bold, so I shall keep the first line short."
+    },
+    {
+      "id": "s08.obs.afternoon.039",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is still on the table, looking hopeful, and so am I."
+    },
+    {
+      "id": "s08.obs.evening.040",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening light is a poor study partner, but a good reason to close the blinds and open the notes."
+    },
+    {
+      "id": "s08.obs.city.041",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Dear {city}, everything is ready when you are. I will not hurry you, though I am pacing."
+    },
+    {
+      "id": "s08.obs.city.042",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is full of cafes with tables, and any one of them will do for an hour."
+    },
+    {
+      "id": "s08.obs.city.043",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "The results are in from {city}, and they are the kind I enjoy reading aloud."
+    },
+    {
+      "id": "s08.obs.city.044",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "A short day in {city}. I will not dress it up. I will not stop being delighted by the attempt either."
+    },
+    {
+      "id": "s08.obs.city.045",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is the setting, the desk is the stage, and I am the audience with a programme."
+    },
+    {
+      "id": "s08.obs.city.046",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Whatever the weather over {city}, the desk is the same desk. I checked, and it has not moved."
+    },
+    {
+      "id": "s08.obs.city.047",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} thinks it is the centre of the world. It is not. The LOS is, briefly."
+    },
+    {
+      "id": "s08.obs.city.048",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is reliably there in the evening, whatever the day has been. You can count on that much."
+    },
+    {
+      "id": "s08.obs.city.049",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Morning in {city} and a plan with a tidy first line. I have admired both before breakfast."
+    },
+    {
+      "id": "s08.obs.city.050",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "I have {city} written across the top of the day in my best hand. It looks very theatrical."
+    },
+    {
+      "id": "s08.obs.city.051",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Wherever {city} is in your head, I am glad to be in the room with it."
+    },
+    {
+      "id": "s08.obs.city.052",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "A full day from {city} is a rare thing. I have sent the news up to the balcony."
+    },
+    {
+      "id": "s08.obs.city.053",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Still {city} outside. Still the same plan inside. Nothing is quite as steady as that."
+    },
+    {
+      "id": "s08.obs.city.054",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Rest your eyes on the window over {city} for a second, then back to the question."
+    },
+    {
+      "id": "s08.obs.city.055",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is the backdrop, and the work is the show. Take a bow when the tally is in."
+    },
+    {
+      "id": "s08.obs.city.056",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} will go to bed soon, and so will the tally. Both are very reliable."
+    },
+    {
+      "id": "s08.obs.city.057",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "A whole city called {city} is waiting outside, and it has the manners to wait quietly."
+    },
+    {
+      "id": "s08.obs.city.058",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is busy with its own day, and the plan is busy with ours. There is room for both."
+    },
+    {
+      "id": "s08.obs.city.059",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is a sound place to start a study day. I say that as a coach who has never once left the flat."
+    },
+    {
+      "id": "s08.obs.city.060",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "You took {city} seriously today, and the tally took you seriously in return. Good manners all round."
+    },
+    {
+      "id": "s08.obs.weekday.061",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday, the favourite day for making promises. I am keeping a close eye on which ones get kept."
+    },
+    {
+      "id": "s08.obs.weekday.062",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "tue"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Tuesday is the quiet day of the week, which suits a coach who likes to hear the pencil."
+    },
+    {
+      "id": "s08.obs.weekday.063",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "wed"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Midweek, and the work has settled into its stride. Stride is the word I would use."
+    },
+    {
+      "id": "s08.obs.weekday.064",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "thu"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Thursday has a certain stubborn quality, and the list has caught it. Both are still standing."
+    },
+    {
+      "id": "s08.obs.weekday.065",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday, and the week has a finish line. I can see it from here, and I am waving."
+    },
+    {
+      "id": "s08.obs.weekday.066",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sat"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Saturday, which nobody invented but the calendar has very kindly kept open for you."
+    },
+    {
+      "id": "s08.obs.weekday.067",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday is a day for a slower kind of study, and I do not mind a slow coach at all."
+    },
+    {
+      "id": "s08.obs.weekday.068",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "A weekend morning with a page on the table. Bold, and I shall say so twice."
+    },
+    {
+      "id": "s08.obs.weekday.069",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "It is the weekend, and the study session is still in the room. Commitment and tea, in equal measure."
+    },
+    {
+      "id": "s08.obs.weekday.070",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "A weekday, so the list is in its work boots. Let us see how far it walks today."
+    },
+    {
+      "id": "s08.obs.weekday.071",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "On a weekday the list is practical, and so am I. Between us, we have a very sensible morning."
+    },
+    {
+      "id": "s08.obs.weekday.072",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "wed"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Wednesday morning. A good start remembers that it has company, and so do you."
+    },
+    {
+      "id": "s08.obs.weekday.073",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday evening is when the week stops pretending, and so does the to-do list."
+    },
+    {
+      "id": "s08.obs.weekday.074",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday is where the week goes to be counted, and I have brought the abacus."
+    },
+    {
+      "id": "s08.obs.weekday.075",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday again, and the study has come back for another round. So have I, with better posture."
+    },
+    {
+      "id": "s08.obs.weekday.076",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "tue"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Tuesday, and the list has already started its speech. I am ready to hear the whole thing."
+    },
+    {
+      "id": "s08.obs.weekday.077",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "thu"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Thursday ends the day the way it started, with a list and a quiet hope. I am charmed."
+    },
+    {
+      "id": "s08.obs.weekday.078",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sat"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Saturday is when the list looks most determined. I shall try to be unimpressed."
+    },
+    {
+      "id": "s08.obs.weekday.079",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday, and the morning has nothing to prove. Neither have you, which is a relief for us both."
+    },
+    {
+      "id": "s08.obs.weekday.080",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "A weekend recovery is still a recovery. I shall be the coach who does not mind what day it is."
+    },
+    {
+      "id": "s08.obs.dawn.081",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Dawn has the decency to be quiet. I am returning the favour with a short introduction."
+    },
+    {
+      "id": "s08.obs.dawn.082",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Before anything else has happened, the plan has already opened its folder. Impressive for the hour."
+    },
+    {
+      "id": "s08.obs.dawn.083",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The day is still in its dressing gown. Let it wake at its own speed, and start with the easy one."
+    },
+    {
+      "id": "s08.obs.dawn.084",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Early, early, and the kettle has not even considered it. I approve of your optimism on principle."
+    },
+    {
+      "id": "s08.obs.dawn.085",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Soft light, a quiet room and a plan that asks very little of the first minute. That is a good deal."
+    },
+    {
+      "id": "s08.obs.morning.086",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Morning, and the first task has its shoes on already. Let us see whether the rest of you agrees."
+    },
+    {
+      "id": "s08.obs.morning.087",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The morning is full of promise and short on biscuits. I have been told to keep my paws off the tin."
+    },
+    {
+      "id": "s08.obs.morning.088",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Mornings take a moment to start. The first task is light on purpose, and so is my tone."
+    },
+    {
+      "id": "s08.obs.morning.089",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The morning has a clean sheet, a clear head and a plan with a point. Use all three before lunch."
+    },
+    {
+      "id": "s08.obs.morning.090",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Morning light is honest about the state of the desk. I have seen worse, and I have seen better."
+    },
+    {
+      "id": "s08.obs.morning.091",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Mornings are kind to the prepared, and this one has a list. A good start by any measure."
+    },
+    {
+      "id": "s08.obs.midday.092",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday is the calm before the afternoon's bustle. A short break here will pay for itself by teatime."
+    },
+    {
+      "id": "s08.obs.midday.093",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday, and I am forced to admit the page is still upright. Miraculous, in a study plan."
+    },
+    {
+      "id": "s08.obs.midday.094",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The clock has reached the middle of the day, and so has the work. Neither has fallen over yet."
+    },
+    {
+      "id": "s08.obs.midday.095",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The middle of the day is a fine place to stop and look at what has been done so far."
+    },
+    {
+      "id": "s08.obs.midday.096",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is lunchtime somewhere, and here it is the hour for a steady next step. Eat something first."
+    },
+    {
+      "id": "s08.obs.afternoon.097",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon brings a dip in the light, and the desk brings patience. A fair exchange, I think."
+    },
+    {
+      "id": "s08.obs.afternoon.098",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is where ambition meets its first cup of tea. Pour the cup and carry on."
+    },
+    {
+      "id": "s08.obs.afternoon.099",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is the stretch where progress gets noticed, by me, and I notice everything."
+    },
+    {
+      "id": "s08.obs.afternoon.100",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Afternoon light makes the page look kinder than it is. The page is fine. Keep going."
+    },
+    {
+      "id": "s08.obs.afternoon.101",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon is still open, which is the one thing it has going for it. I shall not say more."
+    },
+    {
+      "id": "s08.obs.afternoon.102",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Afternoon work has a rhythm of its own, slower and steadier. I can hear it from here."
+    },
+    {
+      "id": "s08.obs.evening.103",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The evening is when the day finally sits down. I am sitting down with it, figuratively, pencil in hand."
+    },
+    {
+      "id": "s08.obs.evening.104",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening is the hour for gentle sums. Count what is there, and leave the rest for tomorrow."
+    },
+    {
+      "id": "s08.obs.evening.105",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The evening has arrived with its hands in its pockets. Let us see what it is carrying."
+    },
+    {
+      "id": "s08.obs.evening.106",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "By evening even the keenest student is ready for a biscuit. I shall spare you the lecture on that."
+    },
+    {
+      "id": "s08.obs.late.107",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is late, and the room is full of quiet. Quiet is a fine reward, and I would know."
+    },
+    {
+      "id": "s08.obs.late.108",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "A late evening suits a short review and a long rest. Pick whichever you can manage tonight."
+    },
+    {
+      "id": "s08.obs.late.109",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is late, and the day is still standing up straight. Let it sit down soon, and so should you."
+    },
+    {
+      "id": "s08.obs.late.110",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The clock is past the hour where sensible plans go to sleep. Keep tonight short, then rest."
+    },
+    {
+      "id": "s08.obs.season.111",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter mornings are dark and cold, which suits a desk with a lamp on it. The light is for later."
+    },
+    {
+      "id": "s08.obs.season.112",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter is the season of lamps and long chapters. Switch the lamp on and the rest follows."
+    },
+    {
+      "id": "s08.obs.season.113",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring is trying very hard out there. The desk is trying harder, and I am cheering from the sill."
+    },
+    {
+      "id": "s08.obs.season.114",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring makes everybody want to be outside. Patience is the sensible response, and I am practising it."
+    },
+    {
+      "id": "s08.obs.season.115",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer light arrives early and stays late, which the desk has never once minded."
+    },
+    {
+      "id": "s08.obs.season.116",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer evenings are lovely and very distracting. I have decided to be a rival to the garden."
+    },
+    {
+      "id": "s08.obs.season.117",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn is the season of sharpened pencils and lighter coats. The pencils are the better half."
+    },
+    {
+      "id": "s08.obs.season.118",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn has a way of making long projects feel sensible. I shall not argue with the weather for once."
+    },
+    {
+      "id": "s08.obs.season.119",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "A short winter day is still a day. Even the short bits went into the tally."
+    },
+    {
+      "id": "s08.obs.season.120",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer on the calendar and a clean page on the desk. That is a good trade."
+    },
+    {
+      "id": "s08.obs.weekday.121",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday afternoon has a stubborn way of feeling like Monday. It does not mind, and nor do I."
+    },
+    {
+      "id": "s08.obs.weekday.122",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday evening, and the week is still warming its hands. Start small and let the rest come to you."
+    },
+    {
+      "id": "s08.obs.weekday.123",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Mondays are for openings and resolutions. I am the one holding the door, with a clipboard."
+    },
+    {
+      "id": "s08.obs.weekday.124",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday morning, and the list has its gloves on. Start with the thing that is already warm."
+    },
+    {
+      "id": "s08.obs.weekday.125",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "tue"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Tuesday morning brings a second wind. Hand it over to the first task, then see what happens."
+    },
+    {
+      "id": "s08.obs.weekday.126",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "tue"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Tuesday evening, and the week has a rhythm now. I can hear the metronome from here."
+    },
+    {
+      "id": "s08.obs.weekday.127",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "wed"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Wednesday, the hump of the week. The plan has a shoulder ready for you to lean on."
+    },
+    {
+      "id": "s08.obs.weekday.128",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "wed"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Midweek, and the tally is short. I shall count what happened and keep my opinions brief."
+    },
+    {
+      "id": "s08.obs.weekday.129",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "wed"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Wednesday afternoon, and the week is still refusing to hurry. Neither will I, and neither will you."
+    },
+    {
+      "id": "s08.obs.weekday.130",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "thu"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Thursday morning, and a list that has done this before. Start where it left off, with the same pencil."
+    },
+    {
+      "id": "s08.obs.weekday.131",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "thu"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Thursday afternoon is a long, quiet hallway. Walk down it one door at a time."
+    },
+    {
+      "id": "s08.obs.weekday.132",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "thu"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Thursday evening is for the honest bits of the week. I have been keeping a list of them."
+    },
+    {
+      "id": "s08.obs.weekday.133",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday morning, and the week is nearly a memory. One more good push before the weekend, please."
+    },
+    {
+      "id": "s08.obs.weekday.134",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday afternoon is the last stretch of the week. Keep the pace, and I shall keep the applause."
+    },
+    {
+      "id": "s08.obs.weekday.135",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday evening is when the week shrugs and goes home. Shrugging is allowed tonight."
+    },
+    {
+      "id": "s08.obs.weekday.136",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sat"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Saturday morning, and nobody is in a hurry. That is a rare thing for a coach, and I am enjoying it."
+    },
+    {
+      "id": "s08.obs.weekday.137",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sat"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Saturday evening, and the appetite has not gone anywhere. Neither, I notice, has the week."
+    },
+    {
+      "id": "s08.obs.weekday.138",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sat"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Saturday afternoon, and the work is quietly still going. Keep it gentle, and keep going."
+    },
+    {
+      "id": "s08.obs.weekday.139",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday morning is a quiet sort of start. Nothing is in a rush, and the coach is in a good mood for once."
+    },
+    {
+      "id": "s08.obs.weekday.140",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday afternoon is the soft middle of the weekend. A slow session suits it beautifully."
+    },
+    {
+      "id": "s08.obs.weekday.141",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday, and the week has been counted. What is left of the day is a gentle bonus."
+    },
+    {
+      "id": "s08.obs.season.142",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter starts are slow, and the desk waits for them patiently. Bring the good lamp."
+    },
+    {
+      "id": "s08.obs.season.143",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "The winter morning is cold on the window and warm on the page. Keep both as they are."
+    },
+    {
+      "id": "s08.obs.season.144",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "In winter the light thins before the afternoon is over. Be quick with the easy ones."
+    },
+    {
+      "id": "s08.obs.season.145",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter has been trying to end the day early. The tally has refused to go along with it."
+    },
+    {
+      "id": "s08.obs.season.146",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter light leaves early, but the lamp does not mind. Neither do I."
+    },
+    {
+      "id": "s08.obs.season.147",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring mornings are the best of both worlds: light enough to see, cool enough to focus."
+    },
+    {
+      "id": "s08.obs.season.148",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring has crept in while nobody was looking, and the first task has crept in with it."
+    },
+    {
+      "id": "s08.obs.season.149",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "The spring afternoon is long and lovely and full of birdsong. Keep one ear on the question."
+    },
+    {
+      "id": "s08.obs.season.150",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring is the season of new shoots, and the tally has a few of its own. I can see them growing."
+    },
+    {
+      "id": "s08.obs.season.151",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring evenings tempt people outdoors. The desk has very politely stayed inside with you."
+    },
+    {
+      "id": "s08.obs.season.152",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer mornings start early and cheerfully, and the first task has caught the mood. Suspicious, really."
+    },
+    {
+      "id": "s08.obs.season.153",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer is very bright at this hour. Borrow some of it for the first task."
+    },
+    {
+      "id": "s08.obs.season.154",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer afternoons are slow and gold. A steady question suits the heat, and so does a glass of water."
+    },
+    {
+      "id": "s08.obs.season.155",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "The summer light has stayed for the debrief, which is sporting of it. Let us count the day in it."
+    },
+    {
+      "id": "s08.obs.season.156",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer evenings are very kind to a short day. The light is still on, so we can still look."
+    },
+    {
+      "id": "s08.obs.season.157",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn mornings are crisp, and so is the first question. A sharp edge suits the start."
+    },
+    {
+      "id": "s08.obs.season.158",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn has a gentle start to it. The leaves are falling, and the list is still standing."
+    },
+    {
+      "id": "s08.obs.season.159",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn afternoons arrive with golden dust and a lot of quiet. The desk has the decency to be quiet too."
+    },
+    {
+      "id": "s08.obs.season.160",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "The autumn evening has come in with the leaves, and the day has gathered itself nicely for you."
+    },
+    {
+      "id": "s08.obs.season.161",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn short days tell the truth quickly. Fine. The truth is still delightful."
+    },
+    {
+      "id": "s08.obs.daylight.162",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Short days ask for a bright lamp and a short first task. Both are on the desk, and both are yours."
+    },
+    {
+      "id": "s08.obs.daylight.163",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Only {daylightHours} hours of light today, and the day is packed neatly, like a lunchbox."
+    },
+    {
+      "id": "s08.obs.daylight.164",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The light is short today and the morning has not got its boots on yet. Be kind to the first line."
+    },
+    {
+      "id": "s08.obs.daylight.165",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Short daylight means the window will not last. Keep your eyes on the page instead."
+    },
+    {
+      "id": "s08.obs.daylight.166",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "A short day of light and a full day of work. That is a good ratio, and I checked it twice."
+    },
+    {
+      "id": "s08.obs.daylight.167",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Short light, short day. I am not going to make a speech about the length."
+    },
+    {
+      "id": "s08.obs.daylight.168",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The lamps came on before the evening had properly started. I did not take it personally."
+    },
+    {
+      "id": "s08.obs.daylight.169",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "Dark outside, lamps on, and the tally still standing in the lamplight. Very handsome of it."
+    },
+    {
+      "id": "s08.obs.daylight.170",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The light is short, but your slot still has some in it. Use the grey hours wisely."
+    },
+    {
+      "id": "s08.obs.daylight.171",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "Little daylight is left, but the window still has a view. The desk does not need more than that."
+    },
+    {
+      "id": "s08.obs.daylight.172",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of light is a short window, so I am keeping my praise short too."
+    },
+    {
+      "id": "s08.obs.daylight.173",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "Night has come early and the day has not quite finished. A small review will close it nicely."
+    },
+    {
+      "id": "s08.obs.daylight.174",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "A middling amount of daylight, which suits a middling sort of morning. Neither of us is in a hurry."
+    },
+    {
+      "id": "s08.obs.daylight.175",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The day has a fair amount of light in it. Enough for the desk, not enough to be smug about."
+    },
+    {
+      "id": "s08.obs.daylight.176",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of light, a fair share. Spend it on the question that needs the most."
+    },
+    {
+      "id": "s08.obs.daylight.177",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Mid-length days are the honest sort. The light arrives, does its job, and leaves at a reasonable hour."
+    },
+    {
+      "id": "s08.obs.daylight.178",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "A mid-length day, a steady record, and nothing dramatic to report."
+    },
+    {
+      "id": "s08.obs.daylight.179",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The light was about average, and so were the hours. Average, in this plan, is a respectable place to be."
+    },
+    {
+      "id": "s08.obs.daylight.180",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The sun is still up, and so is the first question. Their company is very agreeable."
+    },
+    {
+      "id": "s08.obs.daylight.181",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Middling light is good for slow starts. Let the window do the warming and you do the thinking."
+    },
+    {
+      "id": "s08.obs.daylight.182",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The sun went down a while ago, and the tally stayed up. Lovely of it."
+    },
+    {
+      "id": "s08.obs.daylight.183",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Mid daylight is the least dramatic kind, which suits a session with no fuss in it."
+    },
+    {
+      "id": "s08.obs.daylight.184",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Roughly {daylightHours} hours of light, and a list that never asked for more. Fair enough."
+    },
+    {
+      "id": "s08.obs.daylight.185",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Long days of light make for patience. I intend to be patient, and so should you."
+    },
+    {
+      "id": "s08.obs.daylight.186",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The daylight is long, and the morning has all the time in the world. So, for once, do you."
+    },
+    {
+      "id": "s08.obs.daylight.187",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of light, which is a generous amount of window for a study plan."
+    },
+    {
+      "id": "s08.obs.daylight.188",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "midday",
+            "afternoon"
+          ]
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Long light is a gift to the afternoon. Unwrap it carefully, then do the hard question."
+    },
+    {
+      "id": "s08.obs.daylight.189",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The daylight stayed long, and so did the work. A balanced sort of day, on paper and on the tally."
+    },
+    {
+      "id": "s08.obs.daylight.190",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The light is long and the debrief is ready when you are. Plenty of time, and none of it wasted."
+    },
+    {
+      "id": "s08.obs.daylight.191",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Long daylight and a short day. Very unfair, and the light has no idea it is making a point."
+    },
+    {
+      "id": "s08.obs.daylight.192",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The evening is late and the light was long. The day is allowed to stop here, with the tally done."
+    },
+    {
+      "id": "s08.obs.daylight.193",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "midday",
+            "afternoon"
+          ]
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The light has the decency to stay put. Use the long afternoon, which the window has kindly offered."
+    },
+    {
+      "id": "s08.obs.daylight.194",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Long days are very forgiving to a study session. I shall be forgiving too, and a little impressed."
+    },
+    {
+      "id": "s08.obs.daylight.195",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The light stays until late, and the tally follows it there. Good lighting is half of any decent evening."
+    },
+    {
+      "id": "s08.obs.daylight.196",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "daylight",
+        "afterDark"
+      ],
+      "text": "The lamps are on at last, and the long day has finally been allowed to rest. Well earned, I think."
+    },
+    {
+      "id": "s08.obs.season.197",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter afternoons turn to dusk before the coffee goes cold. A quick win, then the long one."
+    },
+    {
+      "id": "s08.obs.season.198",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring has opened the window, and the notebook has been opened too. Both are fresh."
+    },
+    {
+      "id": "s08.obs.season.199",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer has been generous with the light, and the tally has been generous back."
+    },
+    {
+      "id": "s08.obs.season.200",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "The autumn afternoon wants a thermos and a quiet corner. Both are waiting for you."
+    },
+    {
+      "id": "s08.obs.season.201",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter nights are made for cocoa, and the debrief is an excellent reason to pour one."
+    },
+    {
+      "id": "s08.obs.weather.202",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain on the window, a page on the desk, and a very good reason to stay where you are."
+    },
+    {
+      "id": "s08.obs.weather.203",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The rain is loud enough to cover the kettle. Good. Less to distract you from the question."
+    },
+    {
+      "id": "s08.obs.weather.204",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain today and the tally still came in. Very cosy of the day."
+    },
+    {
+      "id": "s08.obs.weather.205",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Grey rain outside is a fine companion for a slow start. Use the quiet, and leave the noise to the pigeons."
+    },
+    {
+      "id": "s08.obs.weather.206",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain takes the drama out of the evening and leaves the sums. I shall do the sums."
+    },
+    {
+      "id": "s08.obs.weather.207",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The rain has settled in, and so has the first question. Neither is going anywhere."
+    },
+    {
+      "id": "s08.obs.weather.208",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain is about out there. Tuck the umbrella away and keep the pencil moving."
+    },
+    {
+      "id": "s08.obs.weather.209",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "in",
+          "value": [
+            "rain",
+            "storm"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Wet weather in the forecast, and a dry desk in here. I shall stand under the same awning."
+    },
+    {
+      "id": "s08.obs.weather.210",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow on the sill, and the desk is still on the job. A sensible pairing, and very photogenic."
+    },
+    {
+      "id": "s08.obs.weather.211",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow has made the street look theatrical. The study room looks like it means business."
+    },
+    {
+      "id": "s08.obs.weather.212",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow outside means nobody is going anywhere. Including the question, which you can finish now."
+    },
+    {
+      "id": "s08.obs.weather.213",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow outside and a debrief inside. The windows have seen the tally."
+    },
+    {
+      "id": "s08.obs.weather.214",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow has made the short day look like a postcard. I have kept the tally for it."
+    },
+    {
+      "id": "s08.obs.weather.215",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The storm is rattling the windows, and the desk is rattling nothing. Impressive, frankly."
+    },
+    {
+      "id": "s08.obs.weather.216",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Storm outside, a steady question inside. Keep the next one for when the thunder stops."
+    },
+    {
+      "id": "s08.obs.weather.217",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A storm is about out there. The morning can ease in gently while the sky makes up its mind."
+    },
+    {
+      "id": "s08.obs.weather.218",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The storm kept the streets empty and the desk full. A fine trade, and I was watching."
+    },
+    {
+      "id": "s08.obs.weather.219",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Storm weather makes short days shorter and dramatic days very dramatic. Stay inside and count what you have."
+    },
+    {
+      "id": "s08.obs.weather.220",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The heat is up early, and so is the first question. Neither of them has any intention of melting."
+    },
+    {
+      "id": "s08.obs.weather.221",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "midday",
+            "afternoon"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A hot afternoon calls for a cool glass, a shaded chair and the next question. In that order."
+    },
+    {
+      "id": "s08.obs.weather.222",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The heat has made the room slow and the coffee faster. The plan is somewhere in between."
+    },
+    {
+      "id": "s08.obs.weather.223",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A hot day, a tally still going, and a fan I have borrowed for the occasion."
+    },
+    {
+      "id": "s08.obs.weather.224",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Heat makes the short day feel shorter still. I shall keep the speeches under the fan."
+    },
+    {
+      "id": "s08.obs.weather.225",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Hot air already, at this hour. Start slowly, with water nearby and the easiest task first."
+    },
+    {
+      "id": "s08.obs.weather.226",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The heat has come in early and I have noticed it. Work in the shade and let the first task do the rest."
+    },
+    {
+      "id": "s08.obs.weather.227",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A cold start makes the first chair very inviting. Sit in it and let the plan warm you slowly."
+    },
+    {
+      "id": "s08.obs.weather.228",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It is cold outside and the desk is sensible. I have seen this before, and it always ends well."
+    },
+    {
+      "id": "s08.obs.weather.229",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The cold will keep you in the room, which is exactly where the questions live."
+    },
+    {
+      "id": "s08.obs.weather.230",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Cold outside and a debrief on the table. You earned the warm chair and I earned the smug look."
+    },
+    {
+      "id": "s08.obs.weather.231",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A cold short day, and the tally still went in. Warm the hands, then the mind."
+    },
+    {
+      "id": "s08.obs.weather.232",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear and warm out there, which suits a desk by a window. Keep the blind half open."
+    },
+    {
+      "id": "s08.obs.weather.233",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The sky is clear and warm, a fine backdrop for a question I know you will enjoy."
+    },
+    {
+      "id": "s08.obs.weather.234",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear weather, warm air, and a counted day. I am sending the good news to the window."
+    },
+    {
+      "id": "s08.obs.weather.235",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The sky is clear and the morning is warm. Open the window, then open the first task."
+    },
+    {
+      "id": "s08.obs.weather.236",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear and warm even at the end of a short day. I find that generous, and I say so with sunshine."
+    },
+    {
+      "id": "s08.obs.weather.237",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It went dark early, which is the window's idea and not ours. The desk stays exactly where it was."
+    },
+    {
+      "id": "s08.obs.weather.238",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The dark came early and the lamp came on. A good time to close the day properly."
+    },
+    {
+      "id": "s08.obs.weather.239",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Short light, a warm room and a counted day. Very cosy conditions for a debrief."
+    },
+    {
+      "id": "s08.obs.weather.240",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The light is short today and the desk is wide awake. Good. One of us should be."
+    },
+    {
+      "id": "s08.obs.weather.241",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The light is short today, which makes the desk feel like a stage. Take your mark."
+    },
+    {
+      "id": "s08.obs.weather.242",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain again, and the desk is happy to share the view with it. Good manners on both sides."
+    },
+    {
+      "id": "s08.obs.weather.243",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain on the glass and the day still counted. A cosy sort of debrief."
+    },
+    {
+      "id": "s08.obs.weather.244",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain at the end of a short day. Let it drum, and let the last few minutes be quiet."
+    },
+    {
+      "id": "s08.obs.weather.245",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow has settled on the morning like a cover. The first task has the good sense to stay underneath."
+    },
+    {
+      "id": "s08.obs.weather.246",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow on the glass, and the tally is in. A tidy way to close the day."
+    },
+    {
+      "id": "s08.obs.weather.247",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The storm is still going, so the question can take the full hour without interruption."
+    },
+    {
+      "id": "s08.obs.weather.248",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A storm at the end of the day is very theatrical. Let us bow to the weather and call it a day."
+    },
+    {
+      "id": "s08.obs.weather.249",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A hot day, a cold drink and a debrief that did not wilt. Triumphant, and the drink agrees."
+    },
+    {
+      "id": "s08.obs.weather.250",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The heat has softened the room. Be gentle with yourself and with the next question."
+    },
+    {
+      "id": "s08.obs.weather.251",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Hot start, and the morning has already found the shade. Follow it with the first task."
+    },
+    {
+      "id": "s08.obs.weather.252",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Cold weather and warm pages. The window is the only one feeling it."
+    },
+    {
+      "id": "s08.obs.weather.253",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        },
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The cold is out there and the desk is in here, which is exactly the arrangement I like."
+    },
+    {
+      "id": "s08.obs.weather.254",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A clear morning with a bit of warmth. The nearest windowsill approves, and so do I."
+    },
+    {
+      "id": "s08.obs.weather.255",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear, warm and counted. A very pleasant combination, and I was quite fond of it."
+    },
+    {
+      "id": "s08.obs.weather.256",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        },
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Dark outside, and the debrief is already lit up. The lamps and the tally are on time."
+    },
+    {
+      "id": "s08.obs.temp.257",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Freezing overnight, and the first chair is still the warmest place in the flat. Sit in it."
+    },
+    {
+      "id": "s08.obs.temp.258",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Freezing out there, and the desk is a respectable place to be. Keep the coat on for the first task."
+    },
+    {
+      "id": "s08.obs.temp.259",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "At or below freezing outside, and the questions are the only heat in the room. Use them."
+    },
+    {
+      "id": "s08.obs.temp.260",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Frost on the glass and a tally on the desk. I am pleased with that arrangement."
+    },
+    {
+      "id": "s08.obs.temp.261",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Freezing weather and a short day. Wrap up, sit down, and let the first minutes be slow."
+    },
+    {
+      "id": "s08.obs.temp.262",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "A cold morning, a sharp kettle and a first task that wants a hat. Bring the hat."
+    },
+    {
+      "id": "s08.obs.temp.263",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "It is cold enough to see your breath. Let the plan come in quietly and stay in the warm."
+    },
+    {
+      "id": "s08.obs.temp.264",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "The high today is {tempC} degrees. Cold enough to stay indoors, warm enough to be grateful."
+    },
+    {
+      "id": "s08.obs.temp.265",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Cold outside, a finished tally inside. The desk won that argument, fairly."
+    },
+    {
+      "id": "s08.obs.temp.266",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Cold out there, and the day is wrapped up warm. I shall keep the speeches tight."
+    },
+    {
+      "id": "s08.obs.temp.267",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Mild at {tempC} degrees, the temperature nobody argues with."
+    },
+    {
+      "id": "s08.obs.temp.268",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "A mild morning is a generous start. Take the first task slowly and leave the window open a crack."
+    },
+    {
+      "id": "s08.obs.temp.269",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Mild out there, mild in here. Nobody is going to be dramatic about the weather today."
+    },
+    {
+      "id": "s08.obs.temp.270",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Mild weather and a day well counted. I could not have arranged it better if I had tried."
+    },
+    {
+      "id": "s08.obs.temp.271",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "A mild end to a short day is still an end. I shall say goodnight on the tally's behalf."
+    },
+    {
+      "id": "s08.obs.temp.272",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Warm already, and the first question has not even put its jacket on. Show-off."
+    },
+    {
+      "id": "s08.obs.temp.273",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Warm air at this hour is a kindness. Take the first task in the sun and go gently."
+    },
+    {
+      "id": "s08.obs.temp.274",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Warm enough for the window to be open and the question to be shut. Choose your battles."
+    },
+    {
+      "id": "s08.obs.temp.275",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "A warm day has been counted, one hour at a time. I kept the tally, and the sun kept the rest."
+    },
+    {
+      "id": "s08.obs.temp.276",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "The warm evening is the kind people write songs about. I shall write a note instead."
+    },
+    {
+      "id": "s08.obs.temp.277",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Hot already, and the first task is still in the shade. Bold, and I am rather proud of it."
+    },
+    {
+      "id": "s08.obs.temp.278",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Hot air and a slow start. Water first, then the easy task, then a brave look at the rest."
+    },
+    {
+      "id": "s08.obs.temp.279",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "Hot day, hot tea. Drink the water, then keep the pencil in your hand."
+    },
+    {
+      "id": "s08.obs.temp.280",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "A hot day and a full tally. The heat has been noted, and then politely ignored."
+    },
+    {
+      "id": "s08.obs.temp.281",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp",
+        "weather"
+      ],
+      "text": "A hot short day is a very short day indeed. Hydrate, rest, and review the small things."
+    },
+    {
+      "id": "s08.obs.plain.282",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Outside, the world is doing its thing. Inside, the desk is doing its own, and I have a front-row seat."
+    },
+    {
+      "id": "s08.obs.plain.283",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever the sky is up to, the desk is the same desk. That is a steadying thing to know."
+    },
+    {
+      "id": "s08.obs.plain.284",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 1,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The outside world has its own schedule. Mine is printed, laminated and slightly theatrical."
+    },
+    {
+      "id": "s08.obs.plain.285",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever time it is out there, the first task is the same size it was yesterday."
+    },
+    {
+      "id": "s08.obs.plain.286",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The room has been here all along, patiently holding the desk and the pencil. Good room."
+    },
+    {
+      "id": "s08.obs.plain.287",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every room has a window, and every window has an opinion about the day. This one is mostly generous."
+    },
+    {
+      "id": "s08.obs.plain.288",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The clock keeps its own counsel and so do I. We agree on the importance of the next minute."
+    },
+    {
+      "id": "s08.obs.plain.289",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I do not own the weather, the sun or the buses. I do own a clipboard, and I am not afraid to use it."
+    },
+    {
+      "id": "s08.obs.plain.290",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Some days come with sunshine and some with drizzle. The page is indifferent, which is restful."
+    },
+    {
+      "id": "s08.obs.plain.291",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "There is always a little light somewhere, even in the dullest corner of the day. Look for it."
+    },
+    {
+      "id": "s08.obs.plain.292",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 1,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The forecast may change its mind. The timetable has kept its word so far."
+    },
+    {
+      "id": "s08.obs.plain.293",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Morning arrives whether or not anybody has finished the coffee. Good of it, really."
+    },
+    {
+      "id": "s08.obs.plain.294",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A study room is a state of mind with a table in it. Yours has a table, which is a start."
+    },
+    {
+      "id": "s08.obs.plain.295",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The hours are where they are, and the work was done in them. A very good arrangement."
+    },
+    {
+      "id": "s08.obs.plain.296",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Wherever you are sitting, the question is still the question. I am glad it is the same one for everyone."
+    },
+    {
+      "id": "s08.obs.plain.297",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day goes on either way. I have chosen to say something about it anyway."
+    },
+    {
+      "id": "s08.obs.plain.298",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The world is slow to get going this morning. That suits a first step that likes to start small."
+    },
+    {
+      "id": "s08.obs.plain.299",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I keep a close eye on the clock, the window and the plan. Only two of those are allowed to be surprising."
+    },
+    {
+      "id": "s08.obs.plain.300",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has its own weather, and the desk has its own. Between them, we manage quite well."
+    },
+    {
+      "id": "s08.obs.plain.301",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A quiet room, a full tally and a coach in fine voice. I could not ask for a better day."
+    },
+    {
+      "id": "s08.obs.plain.302",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has begun whether we are ready or not. I prefer the version where we are ready."
+    },
+    {
+      "id": "s08.obs.plain.303",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A new day arrives without asking. Quicker off the mark than most visitors. Shall we?"
+    },
+    {
+      "id": "s08.obs.plain.304",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The room is quiet, the page is clean and nobody is shouting. A study session in its natural state."
+    },
+    {
+      "id": "s08.obs.plain.305",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The window has seen all of it, and it has said nothing. A model of discretion for a window."
+    },
+    {
+      "id": "s08.obs.plain.306",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Somewhere the sun is still deciding what to do. Here, the first question has made its mind up."
+    },
+    {
+      "id": "s08.obs.plain.307",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Short days are a matter of perspective. Mine is that they are exactly the right length for a first step."
+    },
+    {
+      "id": "s08.obs.plain.308",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The clock has been moving all along, and so has the work. Let us move with them, at a decent pace."
+    },
+    {
+      "id": "s08.obs.plain.309",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The window is an honest critic, and the page is an honest friend. Between them, there is nothing to hide."
+    },
+    {
+      "id": "s08.obs.plain.310",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "All of it is on the desk now, the good and the slow. I can see every piece of it from here."
+    },
+    {
+      "id": "s08.obs.plain.311",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has done what it could. What is left is a small handful of sensible choices, and I am here for those."
+    },
+    {
+      "id": "s08.obs.plain.312",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The world outside keeps its own calendar. Inside, the desk keeps a tidier one, and I hold the pen."
+    },
+    {
+      "id": "s08.obs.plain.313",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Nothing outside this room is quite as predictable as the next question. That is what I like about it."
+    },
+    {
+      "id": "s08.obs.plain.314",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Time is moving at its usual pace. The first task, with a little help, is keeping up."
+    },
+    {
+      "id": "s08.obs.plain.315",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever the day was like, it is now on the record. I keep very good records, and very sharp ones."
+    },
+    {
+      "id": "s08.obs.plain.316",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A little tidying of the mind is allowed. Put the day in order, then pick the next thing up."
+    },
+    {
+      "id": "s08.obs.plain.317",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every study room has a clock and a window. Yours has a coach, which makes it a better room."
+    },
+    {
+      "id": "s08.obs.plain.318",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The morning is the one part of the day nobody has spoiled yet. Let us keep it that way."
+    },
+    {
+      "id": "s08.obs.plain.319",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Some hours feel longer than they are. I am told this is a feature of the brain, not of the window."
+    },
+    {
+      "id": "s08.obs.plain.320",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is slowly getting the attention it deserves. So, I hope, are you."
+    },
+    {
+      "id": "s08.obs.plain.321",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A day in the books is worth two in the imagination. I have read both and I prefer the books."
+    },
+    {
+      "id": "s08.obs.plain.322",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 1,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The clock is an honest machine. It never pretends to be earlier than it is."
+    },
+    {
+      "id": "s08.obs.plain.323",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is finishing without any drama from us. I will take that as a tidy result."
+    },
+    {
+      "id": "s08.obs.plain.324",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Early light, early start, early coffee. I am comfortable with the early side of things."
+    },
+    {
+      "id": "s08.obs.plain.325",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The morning is still soft at the edges. Keep the first step small and the room will catch up."
+    },
+    {
+      "id": "s08.obs.plain.326",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Study days are rarely glamorous. This one has a good chance of being useful, and I shall applaud it."
+    },
+    {
+      "id": "s08.obs.plain.327",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "There is something lovely about a day that has been counted. The counting is my favourite part."
+    },
+    {
+      "id": "s08.obs.plain.328",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A short day gets the same careful tally as a long one. Nothing about it is a footnote."
+    },
+    {
+      "id": "s08.obs.plain.329",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Outside, the light does its own thing. Inside, the plan is quite happy to do the same."
+    },
+    {
+      "id": "s08.obs.plain.330",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Mornings are for beginnings, and this is a fine one. The rest of the day can make its own arrangements."
+    },
+    {
+      "id": "s08.obs.plain.331",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Between the window and the question sits the desk. It is the quietest partner in the room."
+    },
+    {
+      "id": "s08.obs.plain.332",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is in a steady rhythm now. I can hear it, and it sounds a lot like progress."
+    },
+    {
+      "id": "s08.obs.plain.333",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day was counted in the open, and nobody fudged the sums. Clean books are a pleasure."
+    },
+    {
+      "id": "s08.obs.plain.334",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The short end of the day is still a chance to tidy the desk. Start there if you like."
+    },
+    {
+      "id": "s08.obs.plain.335",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The light will keep changing, and so will the day. I am the constant, and rather pleased about it."
+    },
+    {
+      "id": "s08.obs.plain.336",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is starting quietly. A quiet start is still a start, and I have seen plenty of worse ones."
+    },
+    {
+      "id": "s08.obs.plain.337",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Somewhere along the way, the work becomes a habit. Watching that happen is my favourite job."
+    },
+    {
+      "id": "s08.obs.plain.338",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A day is only as long as the record you keep of it. Mine is generous."
+    },
+    {
+      "id": "s08.obs.plain.339",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day moves at its own pace and the work keeps step. I am the one hurrying to keep up."
+    },
+    {
+      "id": "s08.obs.plain.340",
+      "role": "observation",
+      "family": [
+        "F2",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever the calendar says, the work is on its usual form. I am very pleased with the form."
+    },
+    {
+      "id": "s08.obs.plain.341",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Nothing outside this room asks for your attention more than the next minute does. It is a quiet demand."
+    },
+    {
+      "id": "s08.obs.plain.342",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I am watching the clock, the light and the plan in equal measure. It is my favourite trio."
+    },
+    {
+      "id": "s08.obs.plain.343",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "You are at the end of the day with a full tally and an unbothered window. Very neat."
+    },
+    {
+      "id": "s08.obs.plain.344",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A small day is not a small achievement. I shall be saying that loudly for the rest of the evening."
+    },
+    {
+      "id": "s08.obs.plain.345",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The room is exactly as bright as it needs to be. I sometimes think the room does this on purpose."
+    },
+    {
+      "id": "s08.obs.plain.346",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The room is waking, the desk is waking, and I am only just finishing my first cup of pleasure."
+    },
+    {
+      "id": "s08.obs.plain.347",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A study desk does not need much. A table, a lamp, a list, and a coach who cannot keep quiet."
+    },
+    {
+      "id": "s08.obs.plain.348",
+      "role": "observation",
+      "family": [
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has been measured in full. I have taken the measurements personally, and with a flourish."
+    },
+    {
+      "id": "s08.obs.plain.349",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The sun, the clock and the list all agree on one thing today. It is time to begin, or to continue."
+    },
+    {
+      "id": "s08.obs.plain.350",
+      "role": "observation",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The morning opens its doors and invites you in. I hold the door and make a small bow. Very theatrical before breakfast."
+    },
+    {
+      "id": "s08.obs.plain.351",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The short day is over, more or less. Let us settle the last few minutes gently and call it done."
+    },
+    {
+      "id": "s08.obs.plain.352",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has a way of taking itself seriously. Let us take it seriously in return, with a pencil."
+    },
+    {
+      "id": "s08.obs.plain.353",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The morning has a soft voice today. I am happy to speak quietly with it while you warm up."
+    },
+    {
+      "id": "s08.obs.plain.354",
+      "role": "observation",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day sits in the tally, and the tally sits in my notebook, where it looks most dignified."
+    },
+    {
+      "id": "s08.obs.plain.355",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every plan is only as big as its next step. Keep it that size."
+    },
+    {
+      "id": "s08.obs.plain.356",
+      "role": "observation",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A quiet ending is still an ending. I am rather fond of the quiet ones, having no ears for shouting."
+    },
+    {
+      "id": "s08.obs.plain.357",
+      "role": "observation",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The question is patient, the window is patient, and so am I. Let us begin at the usual speed."
+    },
+    {
+      "id": "s08.obs.plain.358",
+      "role": "observation",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A tidy desk and a steady plan make a fine pair. Neither has ever asked for a holiday."
+    },
+    {
+      "id": "s08.obs.plain.359",
+      "role": "observation",
+      "family": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every day is a small stage. Today the desk is lit and the script is short."
+    },
+    {
+      "id": "s08.obs.plain.360",
+      "role": "observation",
+      "family": [
+        "F3",
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A day can be full without being loud. Today has managed both, and I am grateful for the quiet part."
+    }
+  ]
+}

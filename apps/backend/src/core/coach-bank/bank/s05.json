@@ -1,0 +1,2197 @@
+{
+  "slice": "s05",
+  "fragments": [
+    {
+      "id": "s05.subj.scored.001",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day, scored as it was played"
+    },
+    {
+      "id": "s05.subj.footage.002",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A look back at the day, from the raw footage"
+    },
+    {
+      "id": "s05.subj.forecast.003",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Today's forecast, checked against the sky"
+    },
+    {
+      "id": "s05.subj.history.004",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day in the history books, unedited"
+    },
+    {
+      "id": "s05.subj.route.005",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Today's route, with every stop marked"
+    },
+    {
+      "id": "s05.subj.match.006",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A match report on today, no half-time spin"
+    },
+    {
+      "id": "s05.subj.shot.007",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day, shot by shot"
+    },
+    {
+      "id": "s05.subj.debrief.008",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Debrief: the day as it actually went"
+    },
+    {
+      "id": "s05.subj.runthrough.009",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Today's run-through, start to finish"
+    },
+    {
+      "id": "s05.subj.report.010",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The plan's report card, read aloud"
+    },
+    {
+      "id": "s05.subj.navigator.011",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day, charted the way a navigator would"
+    },
+    {
+      "id": "s05.subj.itinerary.012",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The itinerary, as actually travelled"
+    },
+    {
+      "id": "s05.subj.coverage.013",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [
+        "coverage"
+      ],
+      "text": "The plan covers {coveragePercent} percent of LOS so far"
+    },
+    {
+      "id": "s05.subj.short-straight.014",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A short day, scored straight"
+    },
+    {
+      "id": "s05.subj.honest-numbers.015",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Honest numbers, a short day"
+    },
+    {
+      "id": "s05.subj.quiet.016",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A quiet day, at its real size"
+    },
+    {
+      "id": "s05.subj.scene.017",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The short scene, shot in full"
+    },
+    {
+      "id": "s05.subj.day-one-gap.018",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_FIRST"
+        }
+      ],
+      "mentions": [],
+      "text": "Day one of the gap, entered in full"
+    },
+    {
+      "id": "s05.subj.gap-runs-on.019",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_STREAK"
+        }
+      ],
+      "mentions": [],
+      "text": "The gap runs on, logged exactly as it stands"
+    },
+    {
+      "id": "s05.subj.part-landed.020",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL"
+        }
+      ],
+      "mentions": [],
+      "text": "Part of the list landed, and that part stands"
+    },
+    {
+      "id": "s05.subj.work-owed.021",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL_BEHIND"
+        }
+      ],
+      "mentions": [],
+      "text": "Some of the work landed, and the rest is still owed"
+    },
+    {
+      "id": "s05.subj.plan-noticed.022",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan has noticed the detour"
+    },
+    {
+      "id": "s05.subj.off-course.023",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [
+        "logging"
+      ],
+      "text": "Off-course miles still count toward the trip"
+    },
+    {
+      "id": "s05.subj.detour-debt.024",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN_BEHIND"
+        }
+      ],
+      "mentions": [],
+      "text": "A detour day, with the debt still open"
+    },
+    {
+      "id": "s05.subj.bigger-day.025",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan was bigger than the day"
+    },
+    {
+      "id": "s05.subj.ambition.026",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "Ambition ran ahead of the hours"
+    },
+    {
+      "id": "s05.subj.some-kept.027",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "some"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "{todayMinutes} minutes planned, some of them kept"
+    },
+    {
+      "id": "s05.subj.most-landed.028",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "most"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Most of the planned time landed, not all of it"
+    },
+    {
+      "id": "s05.subj.not-reached.029",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "The list did not reach today"
+    },
+    {
+      "id": "s05.subj.minutes-done.030",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes done, and every one counts"
+    },
+    {
+      "id": "s05.subj.questions-many.031",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions, and I counted each one"
+    },
+    {
+      "id": "s05.subj.questions-few.032",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "1-9"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "A handful of questions, and each one is real"
+    },
+    {
+      "id": "s05.subj.missed-run.033",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "{streak} missed days in a row, and the count stays honest"
+    },
+    {
+      "id": "s05.subj.run-broken.034",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "The run is broken, not gone: {streak} days off it"
+    },
+    {
+      "id": "s05.subj.weekend.035",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "A {weekdayName} entry, and weekends are not exempt"
+    },
+    {
+      "id": "s05.subj.one-step.036",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "One module step passed, and it is in the count"
+    },
+    {
+      "id": "s05.subj.steps-passed.037",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "{stepsPassed} steps passed today, and the day still counts them"
+    },
+    {
+      "id": "s05.subj.one-reading.038",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "One reading finished, and it counts in full"
+    },
+    {
+      "id": "s05.subj.readings-done.039",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "{readingsDone} readings finished, and they count"
+    },
+    {
+      "id": "s05.subj.postponed.040",
+      "role": "subject",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "gte",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [
+        "postponed7d"
+      ],
+      "text": "{postponed7d} tasks moved this week, and they are still on the list"
+    },
+    {
+      "id": "s05.open.verdict.001",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Right. The day is in. Here is the verdict."
+    },
+    {
+      "id": "s05.open.whole-day.002",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "The whole day is laid out before me now."
+    },
+    {
+      "id": "s05.open.order.003",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Here is the day, in the order it happened."
+    },
+    {
+      "id": "s05.open.plan-line.004",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "The day has been read against the plan."
+    },
+    {
+      "id": "s05.open.read-back.005",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Every day gets read back in full. This one is in."
+    },
+    {
+      "id": "s05.open.together.006",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Let us read the day back together."
+    },
+    {
+      "id": "s05.open.round-up.007",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Round it all up. Here is the day."
+    },
+    {
+      "id": "s05.open.transcript.008",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "I have the day's transcript open in front of me."
+    },
+    {
+      "id": "s05.open.judge.009",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Time to judge the day fairly."
+    },
+    {
+      "id": "s05.open.held.010",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Here is what the day held, minute by minute."
+    },
+    {
+      "id": "s05.open.fight-back.011",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Did the list fight back today, or did it sit there looking busy?"
+    },
+    {
+      "id": "s05.open.walk-through.012",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Shall we walk through the day together?"
+    },
+    {
+      "id": "s05.open.first-part.013",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Which part of the day do you want first, the minutes or the verdict?"
+    },
+    {
+      "id": "s05.open.romans.014",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Friends, Romans, and one honest verdict: the day is in."
+    },
+    {
+      "id": "s05.open.elementary.015",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 5,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Elementary, my dear. The entry is complete."
+    },
+    {
+      "id": "s05.open.afoot.016",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "The game is afoot. Let us see how it went."
+    },
+    {
+      "id": "s05.open.first-task.017",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [],
+      "mentions": [],
+      "text": "Next on the list is {firstTask}. Full attention, please."
+    },
+    {
+      "id": "s05.open.first-blank.018",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_FIRST"
+        }
+      ],
+      "mentions": [],
+      "text": "The first blank day of a run is the hardest one to write. I took it slowly."
+    },
+    {
+      "id": "s05.open.blank-again.019",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_STREAK"
+        }
+      ],
+      "mentions": [],
+      "text": "Blank again. I am recording it without a sigh."
+    },
+    {
+      "id": "s05.open.done-part.020",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL"
+        }
+      ],
+      "mentions": [],
+      "text": "The done part gets the second read."
+    },
+    {
+      "id": "s05.open.door-days.021",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL_BEHIND"
+        },
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "3-6"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work are still at the door, politely waiting."
+    },
+    {
+      "id": "s05.open.door-day.022",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL_BEHIND"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "A day or two of work is still at the door, patiently."
+    },
+    {
+      "id": "s05.open.rehearsal.023",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "question",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Shall we call this a rehearsal for a better one?"
+    },
+    {
+      "id": "s05.open.missing-part.024",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "question",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Which part of the day went missing? I have a guess."
+    },
+    {
+      "id": "s05.open.not-much.025",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_LOST_FIRST",
+            "D_LOST_STREAK",
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Not much on the list today. Let us give it an honest look."
+    },
+    {
+      "id": "s05.open.wandered.026",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN"
+        }
+      ],
+      "mentions": [],
+      "text": "The day wandered off course. I have the map."
+    },
+    {
+      "id": "s05.open.detour-topic.027",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [],
+      "text": "The first detour was {offPlanTopic}. The plan logged it."
+    },
+    {
+      "id": "s05.open.exam-road.028",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN_BEHIND"
+        }
+      ],
+      "mentions": [],
+      "text": "The road to the exam has a bend in it today."
+    },
+    {
+      "id": "s05.open.planning-problem.029",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "A plan that does not fit is a planning problem. Planning problems get fixed."
+    },
+    {
+      "id": "s05.open.shrink-question.030",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "form": "question",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "Shall we shrink the plan to fit the day?"
+    },
+    {
+      "id": "s05.open.right-misses.031",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent right. The misses are where the work is."
+    },
+    {
+      "id": "s05.open.week-hiding.032",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week sits at {acc7d} percent right. I will show you the whole number."
+    },
+    {
+      "id": "s05.open.under-week.033",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy is {accDelta} points under the week. I noticed before you did."
+    },
+    {
+      "id": "s05.open.up-week.034",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy is {accDelta} points up on the week. I am suspicious of it."
+    },
+    {
+      "id": "s05.open.overdue-order.035",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Overdue: {overdueList}. I have them listed in order."
+    },
+    {
+      "id": "s05.open.reviews-patient.036",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "{reviewsOwed} answer reviews are waiting. They are patient."
+    },
+    {
+      "id": "s05.open.reviews-few.037",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "One or two answer reviews are waiting, very patiently."
+    },
+    {
+      "id": "s05.open.main-step.038",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "in",
+          "value": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Today's main step was {stepLabel}. It took the most minutes."
+    },
+    {
+      "id": "s05.open.last-mock.039",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "2-7",
+            "8+"
+          ]
+        }
+      ],
+      "mentions": [
+        "mockBand",
+        "mockAgo"
+      ],
+      "text": "The last mock said {mockScore} percent. We start the next one from there."
+    },
+    {
+      "id": "s05.open.study-run.040",
+      "role": "opener",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "plain",
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "The study run is at {activeStreak} days. It is still alive."
+    },
+    {
+      "id": "s05.close.check-next.001",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Check the next task"
+    },
+    {
+      "id": "s05.close.open-plan.002",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The plan is waiting"
+    },
+    {
+      "id": "s05.close.review-list.003",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Review the list"
+    },
+    {
+      "id": "s05.close.see-tomorrow.004",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "See tomorrow's list"
+    },
+    {
+      "id": "s05.close.study-plan.005",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Start the study block"
+    },
+    {
+      "id": "s05.close.back-plan.006",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Back to the plan"
+    },
+    {
+      "id": "s05.close.next-session.007",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Look at the next session"
+    },
+    {
+      "id": "s05.close.first-task.008",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Check tomorrow's first task"
+    },
+    {
+      "id": "s05.close.close-day.009",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Close the day"
+    },
+    {
+      "id": "s05.close.read-plan.010",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Read the plan"
+    },
+    {
+      "id": "s05.close.review-week.011",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Review the week"
+    },
+    {
+      "id": "s05.close.shut-book.012",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Shut the book"
+    },
+    {
+      "id": "s05.close.plan-morning.013",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Plan the morning"
+    },
+    {
+      "id": "s05.close.good-night.014",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Good night"
+    },
+    {
+      "id": "s05.close.smaller-list.015",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Build a smaller list"
+    },
+    {
+      "id": "s05.close.one-thing.016",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Pick one thing first"
+    },
+    {
+      "id": "s05.close.rest-first.017",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest first, then the list"
+    },
+    {
+      "id": "s05.close.ease-in.018",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "Ease back in"
+    },
+    {
+      "id": "s05.close.keep-pace.019",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the pace"
+    },
+    {
+      "id": "s05.close.first-session.020",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Plan the first session"
+    },
+    {
+      "id": "s05.close.weekend-plan.021",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Check the weekend plan"
+    },
+    {
+      "id": "s05.close.shrink.022",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "Shrink tomorrow's plan"
+    },
+    {
+      "id": "s05.close.build-on.023",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "in",
+          "value": [
+            "D_PARTIAL",
+            "D_PARTIAL_BEHIND"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Build on the part done"
+    },
+    {
+      "id": "s05.close.log-detour.024",
+      "role": "closer",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [],
+      "text": "Log the detour"
+    }
+  ]
+}

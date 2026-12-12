@@ -1,0 +1,67 @@
+{
+  "slice": "ex",
+  "fragments": [
+    {
+      "id": "ex.subj.plain-day.001",
+      "role": "subject",
+      "family": ["F1"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A list, a desk, and absolutely no surprises"
+    },
+    {
+      "id": "ex.open.question.001",
+      "role": "opener",
+      "family": ["F1"],
+      "tier": "filler",
+      "weight": 4,
+      "tone": ["dry", "warm"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Do you know what today is? It is the day the list gets shorter, and I get to watch."
+    },
+    {
+      "id": "ex.obs.city-rain.001",
+      "role": "observation",
+      "family": ["F1", "F2"],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "hasCity", "op": "eq", "value": true },
+        { "fact": "weather", "op": "eq", "value": "rain" }
+      ],
+      "mentions": ["hasCity", "weather"],
+      "text": "It is raining in {city}, which makes the desk the driest seat in town."
+    },
+    {
+      "id": "ex.ack.q-accuracy.001",
+      "role": "workAck",
+      "family": ["F4"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["dry", "warm"],
+      "criteria": [
+        { "fact": "qToday", "op": "gte", "value": "10-29" },
+        { "fact": "accToday", "op": "gte", "value": "70-80" }
+      ],
+      "mentions": ["qToday", "accToday"],
+      "text": "{qToday} questions at {accToday}%. I checked the arithmetic twice. It holds."
+    },
+    {
+      "id": "ex.close.kettle.001",
+      "role": "closer",
+      "family": ["F1"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Desk, list, kettle. In that order."
+    }
+  ]
+}

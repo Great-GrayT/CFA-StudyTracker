@@ -18,6 +18,9 @@ import type { PushPayload } from "./FUNC-push";
 
 export type MailTask = { title: string; minutes: number; done: boolean };
 
+/** The four fields, already rendered (by the fragment bank composer). */
+export type ComposedDialogue = { subject: string; opening: string; pressure: string | null; close: string };
+
 export type MailData = {
   tasks: MailTask[];
   coveragePercent: number;
@@ -263,12 +266,12 @@ export function renderCoachMail(
   localDate?: string,
   context?: LineContext,
   pushTag?: string,
+  composed?: ComposedDialogue,
 ): { subject: string; html: string; text: string; push: PushPayload } {
-  // localDate is what rotates the variant. Passing it through is the whole
-  // reason the candidate does not read the same joke every day for nine months.
-  const dialogue = localDate === undefined
-    ? renderDialogue(key, vars)
-    : renderDialogue(key, vars, localDate, context);
+  // A line composed from the fragment bank wins; the dialogue key then only
+  // labels the send. Without one, localDate rotates the old line pool.
+  const dialogue = composed
+    ?? (localDate === undefined ? renderDialogue(key, vars) : renderDialogue(key, vars, localDate, context));
 
   // The bar and the numeric caption read off `vars`, not `data`, because
   // the dialogue copy itself was already substituted from `vars` - a reader

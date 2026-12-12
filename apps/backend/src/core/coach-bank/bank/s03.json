@@ -1,0 +1,1812 @@
+{
+  "slice": "s03",
+  "fragments": [
+    {
+      "id": "s03.subj.desk-waiting.001",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Begin with the topic you like least. Easy wins can wait."
+    },
+    {
+      "id": "s03.subj.still-open.002",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Study hours vanish like socks in a dryer"
+    },
+    {
+      "id": "s03.subj.midday-hello.003",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "midday" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "A brief hello from the middle of the day"
+    },
+    {
+      "id": "s03.subj.empty-page.004",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "An empty page and a coach with a pen"
+    },
+    {
+      "id": "s03.subj.clock-check.005",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The clock has a cheerful tick for you"
+    },
+    {
+      "id": "s03.subj.hours-left.006",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "in", "value": ["dawn", "morning", "midday", "afternoon", "evening"] }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Some hours are still left. Spend a few of them."
+    },
+    {
+      "id": "s03.subj.not-nagging.007",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 4,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A small note, delivered with great affection"
+    },
+    {
+      "id": "s03.subj.curtain-up.008",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Curtain up on the afternoon. Your cue."
+    },
+    {
+      "id": "s03.subj.blank-log.009",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A small door is open, and the desk is behind it"
+    },
+    {
+      "id": "s03.subj.sun-moves.010",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The sun is moving, and so, I hope, are you"
+    },
+    {
+      "id": "s03.subj.lunch-report.011",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Lunch is over, and the afternoon is unspent"
+    },
+    {
+      "id": "s03.subj.still-counting.012",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Still here, still counting, still hopeful"
+    },
+    {
+      "id": "s03.subj.large-occasion.013",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A small ask, and a large sense of occasion"
+    },
+    {
+      "id": "s03.subj.record-keeper.014",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The record keeper is awake and taking notes"
+    },
+    {
+      "id": "s03.subj.dramatic-pause.015",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A dramatic pause, and then the list"
+    },
+    {
+      "id": "s03.subj.scene-two.016",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Scene two, act one: a desk, a lamp, a suspicious clock"
+    },
+    {
+      "id": "s03.subj.morning-quiet.017",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["gentle", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A good start is worth building on, so let us build"
+    },
+    {
+      "id": "s03.subj.pen-ready.018",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The pen is uncapped and I am ready"
+    },
+    {
+      "id": "s03.subj.slow-start.019",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["gentle", "warm"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "A slow start is still a start, and it counts"
+    },
+    {
+      "id": "s03.subj.word-about-day.020",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The coach has a small idea about the day"
+    },
+    {
+      "id": "s03.subj.one-tick.021",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "One small tick box, and a very good chance"
+    },
+    {
+      "id": "s03.subj.afternoon-cue.022",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Afternoon cue: a clean hour and a fresh pen"
+    },
+    {
+      "id": "s03.subj.evening-minutes.023",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "timeBand", "op": "in", "value": ["evening", "late"] },
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": ["timeBand", "minutesDone"],
+      "text": "Evening, and the minutes have not shown up yet"
+    },
+    {
+      "id": "s03.subj.empty-chair.024",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Your study chair has had a long rest, and it is ready"
+    },
+    {
+      "id": "s03.subj.nothing-yet.025",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm", "gentle"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": ["minutesDone"],
+      "text": "Zero is a fine starting point, and so is one page"
+    },
+    {
+      "id": "s03.subj.quiet-hours.026",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A quiet stretch on the page, and a clear chance"
+    },
+    {
+      "id": "s03.subj.eye-on-log.027",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The plan is short, sweet and ready for a first move"
+    },
+    {
+      "id": "s03.subj.fresh-air.028",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Fresh air is lovely. So is a logged task."
+    },
+    {
+      "id": "s03.subj.kettle-patience.029",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The kettle has boiled, and I have a fresh idea"
+    },
+    {
+      "id": "s03.subj.calendar-page.030",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The calendar turns a page, and a fresh one is here"
+    },
+    {
+      "id": "s03.subj.halfway-day.031",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "midday" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Roughly halfway through the day, and plenty to play with"
+    },
+    {
+      "id": "s03.subj.ledger-lonely.032",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A fresh ledger page, and plenty of room to write"
+    },
+    {
+      "id": "s03.subj.bell-rung.033",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A bell has rung somewhere. It was for you."
+    },
+    {
+      "id": "s03.subj.textbook-shelf.034",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The textbook is on the shelf, quietly confident"
+    },
+    {
+      "id": "s03.subj.spreadsheet-sigh.035",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A coach who enjoys a well-kept spreadsheet"
+    },
+    {
+      "id": "s03.subj.plain-question.036",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["gentle", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A plain question, asked in good faith"
+    },
+    {
+      "id": "s03.subj.light-touch.037",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A light touch on the shoulder, from a distance"
+    },
+    {
+      "id": "s03.subj.spotlight-on.038",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "mockAgo", "op": "in", "value": ["2-7", "8+"] }
+      ],
+      "mentions": [],
+      "text": "A mock is a fine excuse to practise questions under time"
+    },
+    {
+      "id": "s03.subj.last-check.039",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "timeBand", "op": "in", "value": ["evening", "late"] }
+      ],
+      "mentions": ["timeBand"],
+      "text": "One last check before the clock turns over"
+    },
+    {
+      "id": "s03.subj.fresh-tab.040",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A fresh tab, a topic, and an open mind"
+    },
+    {
+      "id": "s03.subj.minutes-waiting.041",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": [],
+      "text": "{todayMinutes} minutes, and a plan that actually fits them"
+    },
+    {
+      "id": "s03.subj.mock-midday.042",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "M_MIDDAY_MOCK" }
+      ],
+      "mentions": [],
+      "text": "Midday check, with the mock window open"
+    },
+    {
+      "id": "s03.subj.still-no-log.043",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_FIRST" },
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": ["minutesDone"],
+      "text": "No log yet, and still no judgement."
+    },
+    {
+      "id": "s03.subj.off-plan-noted.044",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_OFF_PLAN" }
+      ],
+      "mentions": [],
+      "text": "Off-plan study, noted with interest"
+    },
+    {
+      "id": "s03.subj.no-slack.045",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "X_BELOW_PASS" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "A plan with no slack, so every hour has a job"
+    },
+    {
+      "id": "s03.subj.week-behind.046",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "X_BEHIND_7" },
+        { "fact": "behind", "op": "eq", "value": "7+" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "A full week behind, and a plan that can still be rescued"
+    },
+    {
+      "id": "s03.subj.crisis-state.047",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["gentle", "warm"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_CRISIS" }
+      ],
+      "mentions": [],
+      "text": "A hard stretch can still take one small step"
+    },
+    {
+      "id": "s03.subj.serious-steps.048",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["gentle", "warm"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_SERIOUS" }
+      ],
+      "mentions": [],
+      "text": "Heavier stretches still move in small steps"
+    },
+    {
+      "id": "s03.subj.drift-fixable.049",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_DRIFT" }
+      ],
+      "mentions": [],
+      "text": "A small drift is easy to steer back, one task at a time"
+    },
+    {
+      "id": "s03.subj.slip-not-habit.050",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_SLIP" }
+      ],
+      "mentions": [],
+      "text": "A slip is not a habit yet"
+    },
+    {
+      "id": "s03.subj.few-days-gap.051",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "X_BEHIND_3" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "A few days of gap, and an easy route back"
+    },
+    {
+      "id": "s03.subj.overdue-filed.052",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "behind", "op": "in", "value": ["1-2", "3-6", "7+"] }
+      ],
+      "mentions": [],
+      "text": "Overdue work is a queue, and queues do move"
+    },
+    {
+      "id": "s03.subj.mock-score.053",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "mockAgo", "op": "in", "value": ["0", "1", "2-7", "8+"] }
+      ],
+      "mentions": ["mockBand"],
+      "text": "Mock score on the table: {mockScore} percent"
+    },
+    {
+      "id": "s03.subj.mock-days.054",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "mockAgo", "op": "in", "value": ["2-7", "8+"] }
+      ],
+      "mentions": ["mockAgo"],
+      "text": "{mockDaysAgo} days since the last mock"
+    },
+    {
+      "id": "s03.subj.exam-days.055",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "horizon", "op": "lte", "value": "imminent" }
+      ],
+      "mentions": ["horizon"],
+      "text": "{daysToExam} days to the exam, counted daily"
+    },
+    {
+      "id": "s03.subj.city-sky.056",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "hasCity", "op": "eq", "value": true }
+      ],
+      "mentions": ["hasCity"],
+      "text": "Whatever the sky is doing in {city}"
+    },
+    {
+      "id": "s03.subj.weekday-note.057",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": ["weekday"],
+      "text": "A {weekdayName} note from the coach"
+    },
+    {
+      "id": "s03.subj.streak-count.058",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "activeStreak", "op": "gte", "value": "3-4" }
+      ],
+      "mentions": ["activeStreak"],
+      "text": "{activeStreak} days in a row, and counting"
+    },
+    {
+      "id": "s03.subj.questions-logged.059",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "qToday", "op": "gte", "value": "1-9" }
+      ],
+      "mentions": ["qToday"],
+      "text": "Questions so far today: {qToday}, and a few more to come"
+    },
+    {
+      "id": "s03.subj.review-owed.060",
+      "role": "subject",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "reviewsOwed", "op": "in", "value": ["1-2", "3+"] }
+      ],
+      "mentions": ["reviewsOwed"],
+      "text": "Reviews owed: {reviewsOwed}. Small piles clear fast."
+    },
+    {
+      "id": "s03.open.desk-clock.001",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Clocks never argue. They just keep moving, which is the whole lesson."
+    },
+    {
+      "id": "s03.open.quiet-log.002",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "One topic has been quietly avoiding you. Give it a small shove."
+    },
+    {
+      "id": "s03.open.lunch-gone.003",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Lunch is behind us, and the afternoon is a clean sheet."
+    },
+    {
+      "id": "s03.open.afternoon-young.004",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "The afternoon is still young enough to be useful, which I find encouraging."
+    },
+    {
+      "id": "s03.open.not-here-scold.005",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 4,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "I am not here to scold. I am here to point at the clock."
+    },
+    {
+      "id": "s03.open.every-hour.006",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every hour is a fresh chance, and this one has just arrived."
+    },
+    {
+      "id": "s03.open.short-block.007",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The study session does not have to be long. It has to exist."
+    },
+    {
+      "id": "s03.open.checkin.008",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A quick check-in from the coach, who has nothing better to do and knows it."
+    },
+    {
+      "id": "s03.open.half-gone.009",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "timeBand", "op": "in", "value": ["dawn", "morning", "midday"] }
+      ],
+      "mentions": ["timeBand"],
+      "text": "There is more day left than you might think, and it is generous with it."
+    },
+    {
+      "id": "s03.open.shelf-watching.010",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The shelf of unread notes is in no hurry, and it can wait for a good hour."
+    },
+    {
+      "id": "s03.open.short-beats-long.012",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A short block now is worth more than a long plan later."
+    },
+    {
+      "id": "s03.open.plan-blank.013",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Every good plan starts with one topic and one stubborn question."
+    },
+    {
+      "id": "s03.open.mock-coming.014",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "M_MIDDAY_MOCK" }
+      ],
+      "mentions": [],
+      "text": "The mock is coming, and the questions will not answer themselves."
+    },
+    {
+      "id": "s03.open.few-minutes.015",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "A few minutes at the desk is the difference between a plan and a wish."
+    },
+    {
+      "id": "s03.open.loyal-list.016",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "weekday", "op": "eq", "value": "mon" }
+      ],
+      "mentions": ["weekday"],
+      "text": "Monday is the best day to be ambitious, and this one is yours."
+    },
+    {
+      "id": "s03.open.coach-reviewed.017",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "I have studied the day in great detail, and it still looks promising."
+    },
+    {
+      "id": "s03.open.status-report.018",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Breaking news from the study desk: the chair is still exactly where you left it."
+    },
+    {
+      "id": "s03.open.streak-pattern.019",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "streak", "op": "in", "value": ["drifting", "serious", "crisis"] },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": ["streak"],
+      "text": "A run of missed days is a pattern, and patterns can be broken today."
+    },
+    {
+      "id": "s03.open.checked-thrice.020",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": [],
+      "text": "Nothing logged yet, and I have been pacing with real dignity."
+    },
+    {
+      "id": "s03.open.counted-open.021",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "activeStreak", "op": "gte", "value": "3-4" }
+      ],
+      "mentions": ["activeStreak"],
+      "text": "Yesterday's effort is still on the record, and that is a solid place to stand."
+    },
+    {
+      "id": "s03.open.schedule-wall.022",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The schedule is pinned to the wall, and it is in a cheerful mood today."
+    },
+    {
+      "id": "s03.open.hours-fridge.023",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Study hours do not keep in the fridge. They need you at the desk."
+    },
+    {
+      "id": "s03.open.qtoday-climb.024",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "qToday", "op": "gte", "value": "1-9" }
+      ],
+      "mentions": ["qToday"],
+      "text": "Questions done are the honest measure, so climb one more step."
+    },
+    {
+      "id": "s03.open.mood-follow.025",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["gentle", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The exam will not wait for the mood to arrive. The mood can follow."
+    },
+    {
+      "id": "s03.open.main-step.026",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "stepToday", "op": "in", "value": ["s1", "s2", "s3", "s4", "s5"] }
+      ],
+      "mentions": ["stepToday"],
+      "text": "Today's main step is {stepLabel}, and it has the best chance of getting you going."
+    },
+    {
+      "id": "s03.open.quiet-afternoon.027",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Afternoons are where good intentions either become tasks or evaporate."
+    },
+    {
+      "id": "s03.open.elbow.028",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Consider this a gentle elbow in the ribs from the person with the list."
+    },
+    {
+      "id": "s03.open.arithmetic-favour.029",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Study arithmetic is charming: one tick makes the whole day look a little shorter."
+    },
+    {
+      "id": "s03.open.first-tick.031",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The first tick is the hardest, and the next one is cheaper."
+    },
+    {
+      "id": "s03.open.reviews-wait.032",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "reviewsOwed", "op": "in", "value": ["1-2", "3+"] }
+      ],
+      "mentions": [],
+      "text": "Answer reviews take less time than they look, so clear a few first."
+    },
+    {
+      "id": "s03.open.afternoon-slip.034",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "form": "question",
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "What would make the next hour of this afternoon feel like a small win?"
+    },
+    {
+      "id": "s03.open.kettle-cold.035",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Shall we start the first task before the kettle goes cold?"
+    },
+    {
+      "id": "s03.open.block-left.036",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Is there a block of time left in you, or has the day taken it?"
+    },
+    {
+      "id": "s03.open.first-tick-look.037",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["gentle"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "What would the first tick look like, and when will it happen?"
+    },
+    {
+      "id": "s03.open.list-surprise.038",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Which topic would you like to meet first, the easy one or the scary one?"
+    },
+    {
+      "id": "s03.open.coffee-desk.039",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Is the desk occupied, or is it only holding your coffee?"
+    },
+    {
+      "id": "s03.open.study-gone.040",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "What shall the next hour of study look like, do you think?"
+    },
+    {
+      "id": "s03.open.exam-rumour.041",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Does the exam know you are thinking about it, or is it still a rumour?"
+    },
+    {
+      "id": "s03.open.fdr-bent.042",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["sharp"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "The only thing we have to fear is fear itself, so the first task should be small."
+    },
+    {
+      "id": "s03.open.hamlet-bent.043",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "To log or not to log is the question, and the clock is asking it too."
+    },
+    {
+      "id": "s03.open.holmes-bent.044",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Elementary, my dear reader. The hardest topic is the one you keep circling."
+    },
+    {
+      "id": "s03.open.veni-bent.045",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["sharp"],
+      "form": "quote",
+      "criteria": [
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "Veni, vidi, vici. The vici starts with one tick, so let us begin."
+    },
+    {
+      "id": "s03.open.houston-bent.046",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Houston, we have a topic and a pen, and the desk is ready when you are."
+    },
+    {
+      "id": "s03.open.ask-not-bent.047",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "form": "quote",
+      "criteria": [
+        { "fact": "afterDark", "op": "eq", "value": false }
+      ],
+      "mentions": ["afterDark"],
+      "text": "Ask not what the plan can do for you. Ask what you can finish before dark."
+    },
+    {
+      "id": "s03.open.glitter-bent.048",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "All that glitters is not gold, but all that is logged is counted."
+    },
+    {
+      "id": "s03.open.show-must-bent.049",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "The show must go on, and the log must follow, slightly behind."
+    },
+    {
+      "id": "s03.open.mins-untouched.050",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": [],
+      "text": "Nothing logged yet, and the first session is the only hard part."
+    },
+    {
+      "id": "s03.open.tasks-unticked.051",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "minutesDone", "op": "eq", "value": "0" }
+      ],
+      "mentions": [],
+      "text": "The task list is ready, and any one of them will do."
+    },
+    {
+      "id": "s03.open.exam-count.052",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Exam season rewards small wins, and this one is cheap to collect."
+    },
+    {
+      "id": "s03.open.weekday-start.053",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": ["weekday"],
+      "text": "It is {weekdayName}, and the day is not finished with you yet."
+    },
+    {
+      "id": "s03.open.city-indoors.054",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "The forecast cannot reach the desk, which is indoors and comfortable."
+    },
+    {
+      "id": "s03.open.week-percent.055",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["gentle"],
+      "criteria": [
+        { "fact": "weekRatio", "op": "in", "value": ["<0.5", "0.5-0.9"] }
+      ],
+      "mentions": ["weekRatio"],
+      "text": "The week is at {weekPercent} percent of plan, and one good session moves that."
+    },
+    {
+      "id": "s03.open.coverage-moves.056",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "coverage", "op": "lte", "value": "75-90" }
+      ],
+      "mentions": ["coverage"],
+      "text": "The exam plan is {coveragePercent} percent covered, and that number moves with you."
+    },
+    {
+      "id": "s03.open.behind-gap.057",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "behind", "op": "in", "value": ["3-6", "7+"] },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": ["behind"],
+      "text": "The gap is {daysBehind} days wide, and it closes one session at a time."
+    },
+    {
+      "id": "s03.open.overdue-shrink.058",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "behind", "op": "in", "value": ["1-2", "3-6", "7+"] },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": ["behind"],
+      "text": "Still open: {overdueList}. One session on it clears more than you think."
+    },
+    {
+      "id": "s03.open.mock-score-echo.059",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "mockAgo", "op": "in", "value": ["0", "1", "2-7", "8+"] }
+      ],
+      "mentions": [],
+      "text": "The last mock is the score to beat, and beating it is a clear target."
+    },
+    {
+      "id": "s03.open.mock-age.060",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "mockAgo", "op": "in", "value": ["2-7", "8+"] }
+      ],
+      "mentions": [],
+      "text": "The gap since the last mock is a good place to practise."
+    },
+    {
+      "id": "s03.open.temp-desk.061",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "temp", "op": "lte", "value": "cold" }
+      ],
+      "mentions": ["temp"],
+      "text": "It is {tempC} degrees outside, so the desk is the warmer option."
+    },
+    {
+      "id": "s03.open.daylight-hours.062",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "daylight", "op": "gte", "value": "short" }
+      ],
+      "mentions": ["daylight"],
+      "text": "There are {daylightHours} hours of daylight, and an hour of study fits inside them."
+    },
+    {
+      "id": "s03.open.active-run.063",
+      "role": "opener",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "activeStreak", "op": "gte", "value": "3-4" }
+      ],
+      "mentions": ["activeStreak"],
+      "text": "A run this long is worth protecting, and it is still yours to keep."
+    },
+    {
+      "id": "s03.close.log-one.001",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Log one task now."
+    },
+    {
+      "id": "s03.close.start-block.002",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Start the next block."
+    },
+    {
+      "id": "s03.close.tick-report.003",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Set a timer, then go."
+    },
+    {
+      "id": "s03.close.one-then-kettle.004",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "One task. Then the kettle."
+    },
+    {
+      "id": "s03.close.pick-one.005",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Open the list and pick one."
+    },
+    {
+      "id": "s03.close.easiest.006",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Begin with the easiest one."
+    },
+    {
+      "id": "s03.close.desk-waiting.007",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Go on, the desk is waiting."
+    },
+    {
+      "id": "s03.close.first-minute.008",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Open the notes to the first page."
+    },
+    {
+      "id": "s03.close.single-tick.009",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["gentle", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Stand up, stretch, then sit back down."
+    },
+    {
+      "id": "s03.close.shortest.010",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Pick the shortest task and start."
+    },
+    {
+      "id": "s03.close.dullest.011",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Find the dullest task and do it."
+    },
+    {
+      "id": "s03.close.ten-minutes.012",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["gentle", "warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Ten minutes is enough to begin."
+    },
+    {
+      "id": "s03.close.read-page.013",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Read one page, then ask one question."
+    },
+    {
+      "id": "s03.close.phone-room.014",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Put the phone in another room."
+    },
+    {
+      "id": "s03.close.first-question.015",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Do the first question, not the tenth."
+    },
+    {
+      "id": "s03.close.return-desk.016",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Back at the desk, meet question one."
+    },
+    {
+      "id": "s03.close.tea-tick.017",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Make the tea after question one."
+    },
+    {
+      "id": "s03.close.small-finish.018",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["gentle"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Start small. Finish something."
+    },
+    {
+      "id": "s03.close.attack-page.019",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Attack the first page, then rest."
+    },
+    {
+      "id": "s03.close.avoided.020",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Trim the least exciting task first."
+    },
+    {
+      "id": "s03.close.streak-alive.021",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [
+        { "fact": "activeStreak", "op": "gte", "value": "1-2" }
+      ],
+      "mentions": ["activeStreak"],
+      "text": "A short block keeps the streak alive."
+    },
+    {
+      "id": "s03.close.report-back.022",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Name the first topic you will tackle."
+    },
+    {
+      "id": "s03.close.earn-tick.023",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "timeBand", "op": "eq", "value": "afternoon" }
+      ],
+      "mentions": ["timeBand"],
+      "text": "Let the afternoon earn one good hour."
+    },
+    {
+      "id": "s03.close.hour-turns.024",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "timeBand", "op": "in", "value": ["evening", "late"] }
+      ],
+      "mentions": ["timeBand"],
+      "text": "One more question, then the evening."
+    },
+    {
+      "id": "s03.close.desk-warm.025",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "filler",
+      "weight": 2,
+      "tone": ["warm"],
+      "criteria": [],
+      "mentions": [],
+      "text": "Keep the desk warm. Begin."
+    },
+    {
+      "id": "s03.close.mock-window.026",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "M_MIDDAY_MOCK" }
+      ],
+      "mentions": [],
+      "text": "Mock window. Use the next hour well."
+    },
+    {
+      "id": "s03.close.crisis-steps.027",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["gentle"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_CRISIS" }
+      ],
+      "mentions": [],
+      "text": "Small steps count. Take the smallest."
+    },
+    {
+      "id": "s03.close.no-slack.028",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["sharp"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "X_BELOW_PASS" },
+        { "fact": "mind", "op": "in", "value": ["recovery", "drifting", "flow", "momentum", "steady"] }
+      ],
+      "mentions": [],
+      "text": "No slack here. Do the next task."
+    },
+    {
+      "id": "s03.close.clear-one.029",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "X_BEHIND_1" },
+        { "fact": "behind", "op": "in", "value": ["1-2", "3-6", "7+"] }
+      ],
+      "mentions": [],
+      "text": "Clear one overdue task today."
+    },
+    {
+      "id": "s03.close.off-plan-log.030",
+      "role": "closer",
+      "family": ["F3"],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": ["dry"],
+      "criteria": [
+        { "fact": "key", "op": "eq", "value": "N_OFF_PLAN" }
+      ],
+      "mentions": [],
+      "text": "Log the off-plan session as it stands."
+    }
+  ]
+}

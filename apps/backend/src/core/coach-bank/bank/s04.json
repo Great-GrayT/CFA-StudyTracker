@@ -1,0 +1,2192 @@
+{
+  "slice": "s04",
+  "fragments": [
+    {
+      "id": "s04.subj.plain.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Debrief: today, entered on the record"
+    },
+    {
+      "id": "s04.subj.plain.002",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Rain or shine, the day held its ground"
+    },
+    {
+      "id": "s04.subj.plain.003",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Full time, and the scoreboard agrees with you"
+    },
+    {
+      "id": "s04.subj.plain.004",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A day worth writing down, so I did"
+    },
+    {
+      "id": "s04.subj.plain.005",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Stopwatch down, and the lap was a fine one"
+    },
+    {
+      "id": "s04.subj.plain.006",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The ledger is up to date, mostly in your favour"
+    },
+    {
+      "id": "s04.subj.plain.007",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Dull paperwork, lively day, tidy result"
+    },
+    {
+      "id": "s04.subj.plain.008",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Curtain down on a day with nerve to spare"
+    },
+    {
+      "id": "s04.subj.plain.009",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Drawer shut, receipts squared off, lid on tight"
+    },
+    {
+      "id": "s04.subj.plain.010",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Your day, reconciled and signed off with a flourish"
+    },
+    {
+      "id": "s04.subj.plain.011",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "An honest day, honestly recorded"
+    },
+    {
+      "id": "s04.subj.plain.012",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Notes from the sunny side of the table"
+    },
+    {
+      "id": "s04.subj.plain.013",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The kettle sang, and so did the work"
+    },
+    {
+      "id": "s04.subj.plain.014",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Clock stopped, and the day is in the bag"
+    },
+    {
+      "id": "s04.subj.plain.015",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A clean page, filed with care"
+    },
+    {
+      "id": "s04.subj.plain.016",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The welcome kind of paperwork"
+    },
+    {
+      "id": "s04.subj.plain.017",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The applause is landing, and it is for you"
+    },
+    {
+      "id": "s04.subj.plain.018",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Today's file, closed with a small bow"
+    },
+    {
+      "id": "s04.subj.done.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Complete day, with nothing left over"
+    },
+    {
+      "id": "s04.subj.done.002",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Every task done, and a clean finish"
+    },
+    {
+      "id": "s04.subj.comeback.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "The comeback is on the record, in full"
+    },
+    {
+      "id": "s04.subj.comeback.002",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Back in the chair, and the day came with you"
+    },
+    {
+      "id": "s04.subj.over.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Encore time, and the house is still standing"
+    },
+    {
+      "id": "s04.subj.over.002",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Over the line, and the umpire agrees"
+    },
+    {
+      "id": "s04.subj.rest.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "A rest day, quietly worked anyway"
+    },
+    {
+      "id": "s04.subj.rest.002",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "The day off that was not off"
+    },
+    {
+      "id": "s04.subj.minutes.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "full"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "in",
+          "value": [
+            "120-239",
+            "240+"
+          ]
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "The plan, met in full"
+    },
+    {
+      "id": "s04.subj.questions.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions, logged in full"
+    },
+    {
+      "id": "s04.subj.accuracy.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "gte",
+          "value": "70-80"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent right, and the tally agrees"
+    },
+    {
+      "id": "s04.subj.streak.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days running, no gaps"
+    },
+    {
+      "id": "s04.subj.best.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "A personal best run, now on the books"
+    },
+    {
+      "id": "s04.subj.postponed.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "postponed7d",
+          "op": "in",
+          "value": [
+            "3-4",
+            "5+"
+          ]
+        }
+      ],
+      "mentions": [
+        "postponedToday",
+        "postponed7d"
+      ],
+      "text": "Nothing slid today, after a rough week"
+    },
+    {
+      "id": "s04.subj.late.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "A late finish, filed without a fuss"
+    },
+    {
+      "id": "s04.subj.flow.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "flow",
+            "momentum"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The momentum is on the page now"
+    },
+    {
+      "id": "s04.subj.conf.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        }
+      ],
+      "mentions": [
+        "confToday"
+      ],
+      "text": "Confidence ratings ran high today"
+    },
+    {
+      "id": "s04.subj.reviews.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Answer reviews done, and the cards are back in the box"
+    },
+    {
+      "id": "s04.subj.steps.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "{stepsPassed} module steps passed today"
+    },
+    {
+      "id": "s04.subj.reading.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "Reading finished, and the bookmark has moved on"
+    },
+    {
+      "id": "s04.subj.weekend.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "A weekend, worked, and the receipts filed"
+    },
+    {
+      "id": "s04.subj.heavy.001",
+      "role": "subject",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "A heavy day, carried to the end"
+    },
+    {
+      "id": "s04.open.plain.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is in, and I am insufferably pleased about it."
+    },
+    {
+      "id": "s04.open.plain.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever the weather did out there, the day held up."
+    },
+    {
+      "id": "s04.open.plain.003",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I have been waiting all day to say this, so here it is."
+    },
+    {
+      "id": "s04.open.plain.004",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Your numbers are in, and I am writing them down before anyone argues."
+    },
+    {
+      "id": "s04.open.plain.005",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The clock, the sums and the stopwatch have all reported in."
+    },
+    {
+      "id": "s04.open.plain.006",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Whatever was asked of you today, you turned up for it."
+    },
+    {
+      "id": "s04.open.plain.007",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I read the whole page, slowly, for effect."
+    },
+    {
+      "id": "s04.open.plain.008",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A proper day, in a proper order, from the first bell to the last."
+    },
+    {
+      "id": "s04.open.plain.009",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Filed, stamped, and sent down to the archive."
+    },
+    {
+      "id": "s04.open.plain.010",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The final whistle went, and the referee had nothing to add."
+    },
+    {
+      "id": "s04.open.plain.011",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "One whole day, and the stage manager has run out of notes."
+    },
+    {
+      "id": "s04.open.q-plain.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Did you clock how the day went? I did, and I have been taking notes."
+    },
+    {
+      "id": "s04.open.q-plain.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Shall we pretend that was a normal day? No, it had a bit of shine."
+    },
+    {
+      "id": "s04.open.q-plain.003",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Can you hear the crowd? Some of that noise is for you."
+    },
+    {
+      "id": "s04.open.q-plain.004",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "question",
+      "criteria": [],
+      "mentions": [],
+      "text": "Did the day stay on the rails? Mostly, and I am suspicious."
+    },
+    {
+      "id": "s04.open.quote.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Veni, vidi, vici. I came, I saw, and the stopwatch concurred."
+    },
+    {
+      "id": "s04.open.quote.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Elementary, my dear candidate. The clues were all in plain sight."
+    },
+    {
+      "id": "s04.open.quote.003",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Houston, we have no problem. Nobody needed rescuing."
+    },
+    {
+      "id": "s04.open.quote.004",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "form": "quote",
+      "criteria": [],
+      "mentions": [],
+      "text": "Carpe diem. You seized it, and then you filed the receipt."
+    },
+    {
+      "id": "s04.open.done.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Complete, and the ink is still wet."
+    },
+    {
+      "id": "s04.open.done-q.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "form": "question",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Is that the whole job done? It is, and the last lap is behind you."
+    },
+    {
+      "id": "s04.open.comeback.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Back from the brink, and the day has it in writing."
+    },
+    {
+      "id": "s04.open.comeback.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "The equaliser went in late, and the streak is back in the game."
+    },
+    {
+      "id": "s04.open.comeback-q.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "form": "question",
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Did I just watch a comeback? I did, and I will be replaying it."
+    },
+    {
+      "id": "s04.open.over.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "You went well past the plan. I am drafting a warning and a medal."
+    },
+    {
+      "id": "s04.open.over.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Overshooting the plan is a sport, and you have just won it."
+    },
+    {
+      "id": "s04.open.rest.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "The day was meant to be a rest, and you did work on it anyway."
+    },
+    {
+      "id": "s04.open.rest.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "Your day off had work in it. I noticed, and I have opinions."
+    },
+    {
+      "id": "s04.open.minutes.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "full"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "in",
+          "value": [
+            "120-239",
+            "240+"
+          ]
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "The minutes covered the plan in full, and I am moved."
+    },
+    {
+      "id": "s04.open.minutes.002",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "over"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "The minutes covered the plan, and then some."
+    },
+    {
+      "id": "s04.open.postponed.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "postponed7d",
+          "op": "in",
+          "value": [
+            "3-4",
+            "5+"
+          ]
+        }
+      ],
+      "mentions": [
+        "postponedToday",
+        "postponed7d"
+      ],
+      "text": "After a slippy week, nothing slid over to tomorrow."
+    },
+    {
+      "id": "s04.open.late.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Past nine, and still going. I am impressed and mildly concerned."
+    },
+    {
+      "id": "s04.open.momentum.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        }
+      ],
+      "mentions": [],
+      "text": "Momentum, the thing I was promised, has turned up."
+    },
+    {
+      "id": "s04.open.conf.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        }
+      ],
+      "mentions": [
+        "confToday"
+      ],
+      "text": "Your confidence ratings ran high today, and I have no quarrel with them."
+    },
+    {
+      "id": "s04.open.reviews.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Answer reviews done, and the forgetting curve lost one."
+    },
+    {
+      "id": "s04.open.steps.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "A module step passed, and the stamp is already dry."
+    },
+    {
+      "id": "s04.open.reading.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "The reading is finished, and I watched the pages turn from here."
+    },
+    {
+      "id": "s04.open.weekend.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend hours, worked on purpose. Interesting choice, and a bold one."
+    },
+    {
+      "id": "s04.open.heavy.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "A heavy day, and you did not flinch once. I was watching for it."
+    },
+    {
+      "id": "s04.open.late-entry.001",
+      "role": "opener",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "lateSession"
+      ],
+      "text": "You started late, and the work counts exactly the same as the rest."
+    },
+    {
+      "id": "s04.close.plain.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Shut the laptop. Well done."
+    },
+    {
+      "id": "s04.close.plain.002",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Bank it, then sleep."
+    },
+    {
+      "id": "s04.close.plain.003",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Log off. Everything keeps till morning."
+    },
+    {
+      "id": "s04.close.plain.004",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Close the book. It was a cracker."
+    },
+    {
+      "id": "s04.close.plain.005",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Go and enjoy what is left of it."
+    },
+    {
+      "id": "s04.close.plain.006",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Lights off, and no peeking."
+    },
+    {
+      "id": "s04.close.plain.007",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Sleep well, you have earned it."
+    },
+    {
+      "id": "s04.close.plain.008",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "That will do. Goodnight."
+    },
+    {
+      "id": "s04.close.done.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Same trick again tomorrow, then."
+    },
+    {
+      "id": "s04.close.done.002",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        }
+      ],
+      "mentions": [],
+      "text": "Repeat it tomorrow, if you can bear it."
+    },
+    {
+      "id": "s04.close.comeback.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Do it again and I will be suspicious."
+    },
+    {
+      "id": "s04.close.comeback.002",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep it going, one day at a time."
+    },
+    {
+      "id": "s04.close.over.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow stays as scheduled. Rest."
+    },
+    {
+      "id": "s04.close.over.002",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest properly. The plan can wait."
+    },
+    {
+      "id": "s04.close.rest.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "Banked. Rest tomorrow if it says rest."
+    },
+    {
+      "id": "s04.close.rest.002",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "Logged. Let the rest day be a rest."
+    },
+    {
+      "id": "s04.close.minutes.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE"
+        },
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "full"
+        },
+        {
+          "fact": "minutesDone",
+          "op": "in",
+          "value": [
+            "120-239",
+            "240+"
+          ]
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Clock and plan agree. Lights down."
+    },
+    {
+      "id": "s04.close.postponed.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "0"
+        },
+        {
+          "fact": "postponed7d",
+          "op": "in",
+          "value": [
+            "3-4",
+            "5+"
+          ]
+        }
+      ],
+      "mentions": [
+        "postponedToday",
+        "postponed7d"
+      ],
+      "text": "Nothing to carry. Close the file."
+    },
+    {
+      "id": "s04.close.late.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is late. Go to bed, candidate."
+    },
+    {
+      "id": "s04.close.conf.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        }
+      ],
+      "mentions": [
+        "confToday"
+      ],
+      "text": "Trust the ratings. Go and sleep."
+    },
+    {
+      "id": "s04.close.weekend.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend rules apply. Off you go."
+    },
+    {
+      "id": "s04.close.momentum.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep the momentum, then sleep on it."
+    },
+    {
+      "id": "s04.close.reviews.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Answer reviews done. The rest is yours."
+    },
+    {
+      "id": "s04.close.heavy.001",
+      "role": "closer",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "Heavy day filed. Rest your eyes."
+    }
+  ]
+}

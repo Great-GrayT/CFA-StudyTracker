@@ -1,0 +1,6505 @@
+{
+  "slice": "s07",
+  "fragments": [
+    {
+      "id": "s07.subj.fill.001",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A note from the coach, with the kettle still warm"
+    },
+    {
+      "id": "s07.subj.fill.002",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A pencil, a clock, and you"
+    },
+    {
+      "id": "s07.subj.fill.003",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The coach has a few words for you"
+    },
+    {
+      "id": "s07.subj.fill.004",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Something small, from someone very pleased"
+    },
+    {
+      "id": "s07.subj.fill.005",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The final stretch, seen from the front row"
+    },
+    {
+      "id": "s07.subj.fill.006",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "One more message from the front row"
+    },
+    {
+      "id": "s07.subj.fill.007",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Read this with a cup of tea"
+    },
+    {
+      "id": "s07.subj.fill.008",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A short word before the rest of the day"
+    },
+    {
+      "id": "s07.subj.fill.009",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Notes from the last leg of the course"
+    },
+    {
+      "id": "s07.subj.fill.010",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Good day, from the best seat in the house"
+    },
+    {
+      "id": "s07.subj.fw.011",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "{daysToExam} days out, and I am counting aloud"
+    },
+    {
+      "id": "s07.subj.fw.012",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The final week has arrived in a good coat"
+    },
+    {
+      "id": "s07.subj.fw.013",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week. Hands warm, plan intact."
+    },
+    {
+      "id": "s07.subj.fw.014",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The last week, and it looks well dressed"
+    },
+    {
+      "id": "s07.subj.fw.015",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "A week for the good pencils and a calm desk"
+    },
+    {
+      "id": "s07.subj.fw.016",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week, and the good pencils are out"
+    },
+    {
+      "id": "s07.subj.fw.017",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The countdown has a proper audience now"
+    },
+    {
+      "id": "s07.subj.fw.018",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week: the sharpening stage"
+    },
+    {
+      "id": "s07.subj.eve.019",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "milestone",
+      "weight": 9,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tonight is the eve, and I am unbearably pleased"
+    },
+    {
+      "id": "s07.subj.eve.020",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The eve of the exam, from the front row"
+    },
+    {
+      "id": "s07.subj.eve.021",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam eve. Admission letter in the bag?"
+    },
+    {
+      "id": "s07.subj.eve.022",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tonight, the only study is the gentle kind"
+    },
+    {
+      "id": "s07.subj.eve.023",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The eve, served with a lot of tea"
+    },
+    {
+      "id": "s07.subj.eve.024",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Before tomorrow, a short note from me"
+    },
+    {
+      "id": "s07.subj.day.025",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Today is the day, and I have a seat for you"
+    },
+    {
+      "id": "s07.subj.day.026",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam day. I have the good chair ready."
+    },
+    {
+      "id": "s07.subj.day.027",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Today, the paper is the only thing that matters"
+    },
+    {
+      "id": "s07.subj.day.028",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam day, and the pencils are sharp"
+    },
+    {
+      "id": "s07.subj.past.029",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "It is over, and the coach is very proud"
+    },
+    {
+      "id": "s07.subj.past.030",
+      "role": "subject",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "After the exam, the calm part begins"
+    },
+    {
+      "id": "s07.open.fw.001",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week. I have cleared the diary of everything that is not this."
+    },
+    {
+      "id": "s07.open.fw.002",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "{daysToExam} days out, and I have the good pencils on the desk."
+    },
+    {
+      "id": "s07.open.fw.003",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The final week arrives with a flourish, and I am here to applaud."
+    },
+    {
+      "id": "s07.open.fw.004",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "I have been looking forward to this week all year. Quietly, obviously."
+    },
+    {
+      "id": "s07.open.fw.005",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "This is the week where small things count, so I am counting small things."
+    },
+    {
+      "id": "s07.open.fw.006",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week. I have brought the spare biro, the good one, and a plan."
+    },
+    {
+      "id": "s07.open.fw.007",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The calendar has gone quiet, and the desk has never looked more hopeful."
+    },
+    {
+      "id": "s07.open.fw.008",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Right. Final week. Sit down, I have arranged the chairs."
+    },
+    {
+      "id": "s07.open.fw.009",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Have you packed the admission letter yet? Asking for my own peace of mind.",
+      "form": "question",
+      "shapes": [
+        "question"
+      ]
+    },
+    {
+      "id": "s07.open.fw.010",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Friends, the home straight, and one sharpened pencil.",
+      "form": "quote",
+      "shapes": [
+        "quote-riff"
+      ]
+    },
+    {
+      "id": "s07.open.eve.011",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tonight is the eve, and I have set the table with tea and a calm chair."
+    },
+    {
+      "id": "s07.open.eve.012",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The paper is tomorrow, and I am unreasonably cheerful about it."
+    },
+    {
+      "id": "s07.open.eve.013",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tonight the books close slowly, one at a time, with a small ceremony."
+    },
+    {
+      "id": "s07.open.eve.014",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The eve is the best part of any exam. Nobody tells you that. I am telling you."
+    },
+    {
+      "id": "s07.open.eve.015",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tonight the practice is finished, and the sleep is the next exercise."
+    },
+    {
+      "id": "s07.open.eve.016",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "I have laid out the admission letter, the passport and the good pen. Look at them."
+    },
+    {
+      "id": "s07.open.eve.017",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Eve of the exam. I have rearranged the furniture for the occasion."
+    },
+    {
+      "id": "s07.open.eve.018",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Do you have the admission letter and the passport in one pocket? Good. Sit down.",
+      "form": "question",
+      "shapes": [
+        "question"
+      ]
+    },
+    {
+      "id": "s07.open.eve.019",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "To revise, or to rest. The answer was never in doubt, and I approve.",
+      "form": "quote",
+      "shapes": [
+        "quote-riff"
+      ]
+    },
+    {
+      "id": "s07.open.day.020",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "milestone",
+      "weight": 9,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam day has arrived, and I have been practising my cheer for weeks."
+    },
+    {
+      "id": "s07.open.day.021",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Good morning, candidate. The pencils are sharp and I am insufferably calm."
+    },
+    {
+      "id": "s07.open.day.022",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Today the paper does the talking. I am only the one who ran the drills."
+    },
+    {
+      "id": "s07.open.day.023",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "The room is waiting, the clock is ticking, and I am waving from the back row."
+    },
+    {
+      "id": "s07.open.day.024",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam day. Pens in the left pocket, letter in the right. I checked twice."
+    },
+    {
+      "id": "s07.open.day.025",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Everything that could be done has been done. The rest is a quiet walk to the door."
+    },
+    {
+      "id": "s07.open.day.026",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Go on then. The pencil has been sharpened in your honour."
+    },
+    {
+      "id": "s07.open.day.027",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Some are born great, some achieve greatness, and some sit the exam.",
+      "form": "quote",
+      "shapes": [
+        "quote-riff"
+      ]
+    },
+    {
+      "id": "s07.open.past.028",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "The exam is over, and I have already filed today under finished."
+    },
+    {
+      "id": "s07.open.past.029",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "It is over. You sat it, the paper is behind you, and I am applauding quietly."
+    },
+    {
+      "id": "s07.open.past.030",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "The sitting is done, so the coach is free to be unbearably proud."
+    },
+    {
+      "id": "s07.open.past.031",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "After the exam, the pencils can rest. I have put mine in a drawer, lovingly."
+    },
+    {
+      "id": "s07.open.past.032",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "The exam happened. I was there in spirit, which is the cheapest seat in the room."
+    },
+    {
+      "id": "s07.open.past.033",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Now comes the quiet part, the one where nothing is due and the tea is hot."
+    },
+    {
+      "id": "s07.open.past.034",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Did the paper go the way you hoped? I want every detail, theatrically.",
+      "form": "question",
+      "shapes": [
+        "question"
+      ]
+    },
+    {
+      "id": "s07.open.past.035",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "We few, we happy few, we band of formula sheets, and the paper is done.",
+      "form": "quote",
+      "shapes": [
+        "quote-riff"
+      ]
+    },
+    {
+      "id": "s07.open.fill.036",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Welcome back to the good seat. I have kept it warm for you."
+    },
+    {
+      "id": "s07.open.fill.037",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I have been pacing the hallway, which is not a strategy but it is mine."
+    },
+    {
+      "id": "s07.open.fill.038",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Fresh tea, a clean table, and a coach who has been looking forward to this."
+    },
+    {
+      "id": "s07.open.fill.039",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Who is the best coach in the room? Me. I am also the only coach in the room.",
+      "form": "question",
+      "shapes": [
+        "question"
+      ]
+    },
+    {
+      "id": "s07.open.fill.040",
+      "role": "opener",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "All the world's a stage, and this is the last act, so sit up.",
+      "form": "quote",
+      "shapes": [
+        "quote-riff"
+      ]
+    },
+    {
+      "id": "s07.obs.city.001",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is out there doing its own thing. I prefer the desk."
+    },
+    {
+      "id": "s07.obs.city.002",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Somewhere in {city} someone is boiling a kettle and getting on with it. I have one too."
+    },
+    {
+      "id": "s07.obs.city.003",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "The sky over {city} is making the usual promises. I have not bought them."
+    },
+    {
+      "id": "s07.obs.city.004",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} can wait outside the window while the work gets its moment."
+    },
+    {
+      "id": "s07.obs.city.005",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Here in {city} the trains are running, the bakery is open, and the desk is ready."
+    },
+    {
+      "id": "s07.obs.city.006",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} at this hour is quiet, which suits a desk perfectly."
+    },
+    {
+      "id": "s07.obs.city.007",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "Nobody in {city} is keeping score, which is restful."
+    },
+    {
+      "id": "s07.obs.city.008",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "From where I sit, {city} looks calm, and so does the desk."
+    },
+    {
+      "id": "s07.obs.wkd.009",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is {weekdayName}. The week is looking well turned out, and so am I."
+    },
+    {
+      "id": "s07.obs.wkd.010",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "{weekdayName}, and the week has the calm air of a library."
+    },
+    {
+      "id": "s07.obs.wkd.011",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is {weekdayName}, a good day for tidying the notes and resting the mind."
+    },
+    {
+      "id": "s07.obs.wkd.012",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "This {weekdayName} is the sort of day that counts down quietly."
+    },
+    {
+      "id": "s07.obs.wkd.013",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "{weekdayName}, and the best kind of ordinary."
+    },
+    {
+      "id": "s07.obs.wkd.014",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "A {weekdayName} at the desk, which I have decided is a genre of its own."
+    },
+    {
+      "id": "s07.obs.band.015",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is still dark outside, which is when the best things get started."
+    },
+    {
+      "id": "s07.obs.band.016",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Morning light on the desk, the kettle ticking, and nobody needing anything yet."
+    },
+    {
+      "id": "s07.obs.band.017",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday, and the sun is in the window, which is a fine place for the day to be."
+    },
+    {
+      "id": "s07.obs.band.018",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The afternoon has settled in, and it is a good hour for the hard questions while the head is fresh."
+    },
+    {
+      "id": "s07.obs.band.019",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening now, and the light outside is going. A good time to stop starting new things."
+    },
+    {
+      "id": "s07.obs.band.020",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is late. Whatever you have done today counts, and the rest can keep until morning."
+    },
+    {
+      "id": "s07.obs.band.021",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Late, but the notes will still be there in the morning."
+    },
+    {
+      "id": "s07.obs.band.022",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "The light has gone outside, and nothing needs solving before bed."
+    },
+    {
+      "id": "s07.obs.rain.023",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It is raining, which makes staying in an easy call today."
+    },
+    {
+      "id": "s07.obs.snow.024",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow outside, and the room has gone soft and white at the edges."
+    },
+    {
+      "id": "s07.obs.storm.025",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The storm is rattling the window. Inside, nothing needs to move."
+    },
+    {
+      "id": "s07.obs.heat.026",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "The heat has made the room slow, so we will be slow with it, deliberately."
+    },
+    {
+      "id": "s07.obs.cold.027",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Cold outside. Indoors is the sensible place to be, and it is also where the work is."
+    },
+    {
+      "id": "s07.obs.clear.028",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear and warm out there, so a walk later on is worth taking."
+    },
+    {
+      "id": "s07.obs.dark.029",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It went dark early, and the evening has less daylight to spare."
+    },
+    {
+      "id": "s07.obs.none.030",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "I do not have today's weather to hand, so the plan stands on its own."
+    },
+    {
+      "id": "s07.obs.season.031",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter is in the air, and the early dark is the main news."
+    },
+    {
+      "id": "s07.obs.season.032",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring has come up the path, quietly, like the best sort of visitor."
+    },
+    {
+      "id": "s07.obs.season.033",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer light is still up at this hour, which feels like cheating."
+    },
+    {
+      "id": "s07.obs.season.034",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn is settling in, and the mornings have a proper edge to them."
+    },
+    {
+      "id": "s07.obs.light.035",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of daylight, so the evening comes early."
+    },
+    {
+      "id": "s07.obs.light.036",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of daylight today. Enough for a proper walk and a proper sit."
+    },
+    {
+      "id": "s07.obs.light.037",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "{daylightHours} hours of daylight. The days are stretching like an actor after a nap."
+    },
+    {
+      "id": "s07.obs.temp.038",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "It is {tempC} degrees out there. Stay in, stay warm, stay with the notes."
+    },
+    {
+      "id": "s07.obs.temp.039",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "{tempC} degrees and the windows are fogging up. Open one for a minute."
+    },
+    {
+      "id": "s07.obs.temp.040",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "mild"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "{tempC} degrees, which is the sort of mild I can work with."
+    },
+    {
+      "id": "s07.obs.temp.041",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "warm"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "{tempC} degrees out there, warm enough to have the window open an inch."
+    },
+    {
+      "id": "s07.obs.temp.042",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "{tempC} degrees, so keep the blinds half down and the room cool."
+    },
+    {
+      "id": "s07.obs.dark.043",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "afterDark"
+      ],
+      "text": "It is dark already, which makes the evening feel shorter than it is."
+    },
+    {
+      "id": "s07.obs.dark.044",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "afterDark"
+      ],
+      "text": "Dark outside, and nothing needs doing tonight that cannot wait for morning."
+    },
+    {
+      "id": "s07.obs.wknd.045",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "A weekend, and the calendar is being generous, so take it."
+    },
+    {
+      "id": "s07.obs.wknd.046",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "It is the weekend, and the books are quiet in the way they only are at weekends."
+    },
+    {
+      "id": "s07.obs.slot.047",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "It is {slotTime}. Two minutes spent choosing the first question now saves a scramble later."
+    },
+    {
+      "id": "s07.obs.slot.048",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "At {slotTime}, the first hard set is still the best use of a fresh head."
+    },
+    {
+      "id": "s07.obs.slot.049",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "It is {slotTime}. Look at the list once, then pick the one thing that matters most."
+    },
+    {
+      "id": "s07.obs.slot.050",
+      "role": "observation",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "{slotTime}, and the rest of the day is still yours to shape, one block at a time."
+    },
+    {
+      "id": "s07.ack.min.001",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes logged today, and the record is up to date."
+    },
+    {
+      "id": "s07.ack.min.002",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes of real study, and every one of them counted."
+    },
+    {
+      "id": "s07.ack.min.003",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "Today's total is {minutesDone} minutes, and I have filed it with pride."
+    },
+    {
+      "id": "s07.ack.min.004",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes today, which is enough to keep the week moving."
+    },
+    {
+      "id": "s07.ack.min.005",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "60-119"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes today, enough for one timed set and a proper review of the misses."
+    },
+    {
+      "id": "s07.ack.min.006",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "60-119"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes, long enough to finish a full set without rushing."
+    },
+    {
+      "id": "s07.ack.min.007",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "120-239"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes today, long enough for one full timed section."
+    },
+    {
+      "id": "s07.ack.min.008",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "240+"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes in one day, so tonight the review can be short and the sleep long."
+    },
+    {
+      "id": "s07.ack.min.009",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes today, which keeps the week on track."
+    },
+    {
+      "id": "s07.ack.q.010",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions answered today. The misses are the list to revisit first."
+    },
+    {
+      "id": "s07.ack.q.011",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions, and I checked the arithmetic on every one."
+    },
+    {
+      "id": "s07.ack.q.012",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions today, which is good practice without any new material."
+    },
+    {
+      "id": "s07.ack.q.013",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions today, timed wherever you could manage it."
+    },
+    {
+      "id": "s07.ack.q.014",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "30-59"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "So far, {qToday} questions. Any that went wrong are worth a second look."
+    },
+    {
+      "id": "s07.ack.q.015",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "60+"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions today, a full set of practice for one day."
+    },
+    {
+      "id": "s07.ack.acc.016",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70",
+            "70-80"
+          ]
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent right today. The misses are the most useful part of the page."
+    },
+    {
+      "id": "s07.ack.acc.017",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70",
+            "70-80"
+          ]
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent correct. Sort the misses by topic before the next set."
+    },
+    {
+      "id": "s07.ack.acc.018",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70"
+          ]
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent today. Take each miss apart: what was the question asking, and where did the working go wrong?"
+    },
+    {
+      "id": "s07.ack.acc.019",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "gte",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "{accToday} percent today. The careful reading has been paying off."
+    },
+    {
+      "id": "s07.ack.acc7.020",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70",
+            "70-80"
+          ]
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "Over the week the accuracy sits at {acc7d} percent. The weakest topics are the place to spend the next session."
+    },
+    {
+      "id": "s07.ack.acc7.021",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70",
+            "70-80"
+          ]
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "This week's accuracy is {acc7d} percent. Go back over the topics that drag it down."
+    },
+    {
+      "id": "s07.ack.acc7.022",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "gte",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "Across the week the accuracy is {acc7d} percent. Quietly excellent."
+    },
+    {
+      "id": "s07.ack.trend.023",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Up {accDelta} points against the week so far. Whatever you did differently today, keep doing it."
+    },
+    {
+      "id": "s07.ack.trend.024",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Up {accDelta} points against the week so far, and I am a touch smug about it."
+    },
+    {
+      "id": "s07.ack.trend.025",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "A lift of {accDelta} points against the week so far. Worth noting which topics drove it."
+    },
+    {
+      "id": "s07.ack.trend.026",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Today sits {accDelta} points under the week so far. A gentle review of the misses is the next step."
+    },
+    {
+      "id": "s07.ack.rev.027",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Answer reviews done today: {reviewsDone}. Each one closes a gap before it can cost marks."
+    },
+    {
+      "id": "s07.ack.rev.028",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Reviews finished today: {reviewsDone}, so the wrong answers are already on the list."
+    },
+    {
+      "id": "s07.ack.rev.029",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "gte",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Reviews done today: {reviewsDone}, which is a generous helping."
+    },
+    {
+      "id": "s07.ack.owed.030",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "gte",
+          "value": "1-2"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Reviews still waiting: {reviewsOwed}. Clear them before any new questions if the day allows."
+    },
+    {
+      "id": "s07.ack.owed.031",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Answer reviews waiting: {reviewsOwed}. Ten minutes on them now beats a scramble later."
+    },
+    {
+      "id": "s07.ack.owed.032",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "gte",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Answer reviews waiting: {reviewsOwed}. Start with the oldest, since they are the easiest to forget."
+    },
+    {
+      "id": "s07.ack.step.033",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "in",
+          "value": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Today's main step is {stepLabel}, and the coach is delighted to see it."
+    },
+    {
+      "id": "s07.ack.step.034",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "in",
+          "value": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "The main work today was {stepLabel}. Good, honest, unglamorous work."
+    },
+    {
+      "id": "s07.ack.step.035",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "in",
+          "value": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "The step for today is {stepLabel}, and it is where most of the minutes went."
+    },
+    {
+      "id": "s07.ack.passed.036",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "gte",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "{stepsPassed} module steps passed today. Each one a small ceremony."
+    },
+    {
+      "id": "s07.ack.passed.037",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "Steps passed today: {stepsPassed}. The next one is the one to plan for."
+    },
+    {
+      "id": "s07.ack.read.038",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "{readingsDone} readings ticked off. Say the key point of each out loud before moving on."
+    },
+    {
+      "id": "s07.ack.read.039",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "Reading count for today: {readingsDone}. One line of notes from each is enough."
+    },
+    {
+      "id": "s07.ack.read.040",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "gte",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "Readings today: {readingsDone}. Try to recall the main point of each without looking."
+    },
+    {
+      "id": "s07.ack.mock.041",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "2-7",
+            "8+"
+          ]
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The last mock was {mockDaysAgo} days ago, and I have not forgotten it."
+    },
+    {
+      "id": "s07.ack.mock.042",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "8+"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The last mock was {mockDaysAgo} days ago. A short timed set is a good way to see where things stand."
+    },
+    {
+      "id": "s07.ack.mock.043",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "lte",
+          "value": "8+"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "{mockScore} percent on the last mock. Look first at the topics it flagged, before any new material."
+    },
+    {
+      "id": "s07.ack.mock.044",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "60-70"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "lte",
+          "value": "8+"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The last mock said {mockScore} percent. The topics it marked weakest are the ones to revisit."
+    },
+    {
+      "id": "s07.ack.mock.045",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "lte",
+          "value": "8+"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "{mockScore} percent on the last mock. A strong score, and the habits behind it are worth keeping."
+    },
+    {
+      "id": "s07.ack.q.046",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "gte",
+          "value": "10-29"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "{qToday} questions so far. Mix the next set so the topics are not all the same."
+    },
+    {
+      "id": "s07.ack.plan.047",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks on today's list: {taskCount}. Start with the one you are most sure of."
+    },
+    {
+      "id": "s07.ack.plan.048",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "light"
+        }
+      ],
+      "mentions": [],
+      "text": "Planned for today: {todayMinutes} minutes, a light list for the day."
+    },
+    {
+      "id": "s07.ack.plan.049",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Next up is {firstTask}. Start there, and the rest can wait its turn."
+    },
+    {
+      "id": "s07.ack.plan.050",
+      "role": "workAck",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "30-59"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks ticked off today: {n}. Each tick is a small, satisfying click."
+    },
+    {
+      "id": "s07.ins.recovery.001",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back at the desk after a gap, which is how every good run begins."
+    },
+    {
+      "id": "s07.ins.recovery.002",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The notes are where you left them, and the first question back is always the slowest."
+    },
+    {
+      "id": "s07.ins.recovery.003",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A fresh start on the notes, with nothing held against you."
+    },
+    {
+      "id": "s07.ins.recovery.004",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Coming back is the bit most people skip, and you did not skip it."
+    },
+    {
+      "id": "s07.ins.fatigue.005",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "Today's first entry came late, so the desk would like an early night."
+    },
+    {
+      "id": "s07.ins.fatigue.006",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "240+"
+        }
+      ],
+      "mentions": [
+        "minutesDone"
+      ],
+      "text": "{minutesDone} minutes today is a long day, so tonight gets a gentler shape."
+    },
+    {
+      "id": "s07.ins.fatigue.007",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "minutesDone",
+          "op": "gte",
+          "value": "240+"
+        }
+      ],
+      "mentions": [],
+      "text": "A long day on the notes. The desk suggests stopping a little early."
+    },
+    {
+      "id": "s07.ins.fatigue.008",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "A late session today is fine once. Keep the next one earlier."
+    },
+    {
+      "id": "s07.ins.frustration.009",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Today ran {accDelta} points under the week. A hard patch looks exactly like this, so slow the next set down."
+    },
+    {
+      "id": "s07.ins.frustration.010",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The mock came in at {mockScore} percent. That is a list of topics to work through, not a verdict."
+    },
+    {
+      "id": "s07.ins.frustration.011",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "accToday",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The hard questions won today, but they only win the first round. A shorter next set is a fine plan."
+    },
+    {
+      "id": "s07.ins.frustration.012",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "accToday",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The hard ones are being difficult today. Good. Difficult is where the marks live."
+    },
+    {
+      "id": "s07.ins.overloaded.013",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The list is long at this stage, so I am only asking for the first line."
+    },
+    {
+      "id": "s07.ins.overloaded.014",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "There is a lot on the desk right now, so the coach is keeping the next step small."
+    },
+    {
+      "id": "s07.ins.overloaded.015",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Plenty to revise. Pick the page nearest you and start there."
+    },
+    {
+      "id": "s07.ins.overloaded.016",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The pile is tall, so the coach is choosing a single shelf for tonight."
+    },
+    {
+      "id": "s07.ins.drifting.017",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing logged yet today. The notes are still here, waiting kindly."
+    },
+    {
+      "id": "s07.ins.drifting.018",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The notes have been patient, and they will be just as patient with one more page."
+    },
+    {
+      "id": "s07.ins.drifting.019",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Whatever the calendar did, the notes are still exactly where you left them."
+    },
+    {
+      "id": "s07.ins.drifting.020",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Whatever the last few days held, the notes are still on the shelf, unbothered."
+    },
+    {
+      "id": "s07.ins.flow.021",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The last few days have settled into a rhythm, and the rhythm is excellent."
+    },
+    {
+      "id": "s07.ins.flow.022",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Question after question, and the wrong ones are getting rarer."
+    },
+    {
+      "id": "s07.ins.flow.023",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The work has found its groove, and the rhythm will carry the next set."
+    },
+    {
+      "id": "s07.ins.flow.024",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing dramatic has happened, which is exactly how a good run should look."
+    },
+    {
+      "id": "s07.ins.momentum.025",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "Study days are stacking up in a row now. The pattern is no accident, I have been watching."
+    },
+    {
+      "id": "s07.ins.momentum.026",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "A proper run of days on the notes, and the run is still going."
+    },
+    {
+      "id": "s07.ins.momentum.027",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "The habit is doing the starting now, so the first question costs less."
+    },
+    {
+      "id": "s07.ins.momentum.028",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [],
+      "text": "The week has been steady, and the steadiness shows in the work."
+    },
+    {
+      "id": "s07.ins.steady.029",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "steady"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Steady hands, steady notes, steady coach. Nothing dramatic, and that is the drama."
+    },
+    {
+      "id": "s07.ins.steady.030",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "steady"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Ordinary days on the notes, and ordinary is what this stretch needs."
+    },
+    {
+      "id": "s07.ins.steady.031",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing left to cram. The preparation is already in, and it goes into the room with you."
+    },
+    {
+      "id": "s07.ins.steady.032",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Whatever the paper asked of you, the thinking that went into it is still yours."
+    },
+    {
+      "id": "s07.ins.best.033",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "This is the longest run of study days on record, and I have the ledger to prove it."
+    },
+    {
+      "id": "s07.ins.best.034",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "The best run so far, written in the ledger in ink, which is a small thrill."
+    },
+    {
+      "id": "s07.ins.mock.035",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The mock was recent, and the report is still on the desk. I have read it twice."
+    },
+    {
+      "id": "s07.ins.mock.036",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "A mock in the last day or so. The report is the most interesting reading in the house."
+    },
+    {
+      "id": "s07.ins.mock.037",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The mock day is done, so the dramatic part has already happened."
+    },
+    {
+      "id": "s07.ins.conf.038",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Confidence ticks were mostly high today. I counted them with a grin."
+    },
+    {
+      "id": "s07.ins.conf.039",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "low"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The low-confidence ticks are worth a second look before the paper."
+    },
+    {
+      "id": "s07.ins.conf.040",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "mid"
+        },
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Middling confidence today, which is the honest middle and a fine place to learn."
+    },
+    {
+      "id": "s07.ins.fw.041",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The final week has a sound of its own, and it is mostly pages turning."
+    },
+    {
+      "id": "s07.ins.fw.042",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Final week means the notes are read at the speed of a favourite book."
+    },
+    {
+      "id": "s07.ins.fw.043",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "The last week is where familiar pages start to feel like old friends."
+    },
+    {
+      "id": "s07.ins.eve.044",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "On the eve the notes stop being new and start being yours."
+    },
+    {
+      "id": "s07.ins.eve.045",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The eve is the quiet part of the plan, and the plan is holding."
+    },
+    {
+      "id": "s07.ins.eve.046",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Everything you need is on the desk, and the desk is ready to be trusted."
+    },
+    {
+      "id": "s07.ins.day.047",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "The room will hold the rest. The desk has done its share."
+    },
+    {
+      "id": "s07.ins.day.048",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Exam day is the one day the notes have no say, and they know it."
+    },
+    {
+      "id": "s07.ins.past.049",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "The sitting is over, so the thinking can finally wander, and I am delighted for it."
+    },
+    {
+      "id": "s07.ins.past.050",
+      "role": "insight",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "The paper is behind you, and the notes can go back to being a hobby."
+    },
+    {
+      "id": "s07.sug.gen.001",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Read the formula sheet once, slowly"
+    },
+    {
+      "id": "s07.sug.gen.002",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Walk to the window and back"
+    },
+    {
+      "id": "s07.sug.gen.003",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Make the tea, then sit down"
+    },
+    {
+      "id": "s07.sug.gen.004",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Breathe out slowly, then begin"
+    },
+    {
+      "id": "s07.sug.gen.005",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Choose one question to solve well"
+    },
+    {
+      "id": "s07.sug.gen.006",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Name the topic you are sure of"
+    },
+    {
+      "id": "s07.sug.gen.007",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Tick off one small thing, and stop"
+    },
+    {
+      "id": "s07.sug.gen.008",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Eat something proper first"
+    },
+    {
+      "id": "s07.sug.fw.009",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Sharpen two pencils for the week"
+    },
+    {
+      "id": "s07.sug.fw.010",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Find the calculator and test it"
+    },
+    {
+      "id": "s07.sug.fw.011",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Write the three headings on one page"
+    },
+    {
+      "id": "s07.sug.fw.012",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Shuffle one practice question, not ten"
+    },
+    {
+      "id": "s07.sug.eve.013",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Pack the admission letter tonight"
+    },
+    {
+      "id": "s07.sug.eve.014",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Put the passport by the door"
+    },
+    {
+      "id": "s07.sug.eve.015",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Set out tomorrow's pens now"
+    },
+    {
+      "id": "s07.sug.eve.016",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Sleep first. The last page can wait."
+    },
+    {
+      "id": "s07.sug.day.017",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Drink some water before you leave"
+    },
+    {
+      "id": "s07.sug.day.018",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Take a slow walk before the room"
+    },
+    {
+      "id": "s07.sug.day.019",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Read the question twice, then answer"
+    },
+    {
+      "id": "s07.sug.day.020",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Breathe in, then open the paper"
+    },
+    {
+      "id": "s07.sug.past.021",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Put the notes in a drawer for now"
+    },
+    {
+      "id": "s07.sug.past.022",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Make a cup of the good tea"
+    },
+    {
+      "id": "s07.sug.fatigue.023",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "Eat something before the next set"
+    },
+    {
+      "id": "s07.sug.frustration.024",
+      "role": "suggestion",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Name the one thing that clicked today"
+    },
+    {
+      "id": "s07.close.fill.001",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Go on, the chair is warm."
+    },
+    {
+      "id": "s07.close.fill.002",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Tea first. Then the rest of you."
+    },
+    {
+      "id": "s07.close.fill.003",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "I will be here when you are back."
+    },
+    {
+      "id": "s07.close.fill.004",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Keep the pencil sharp, and breathe."
+    },
+    {
+      "id": "s07.close.fill.005",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "lte",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Sleep is on the timetable too."
+    },
+    {
+      "id": "s07.close.fill.006",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "exam-eve",
+            "exam-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Breathe in. Then go and be brilliant."
+    },
+    {
+      "id": "s07.close.fill.007",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The door is open, and so is the coach."
+    },
+    {
+      "id": "s07.close.fill.008",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, the room. Tonight, the tea."
+    },
+    {
+      "id": "s07.close.fill.009",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "exam-eve",
+            "exam-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The notes can take it from here."
+    },
+    {
+      "id": "s07.close.fill.010",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Two pencils, one kettle, all good."
+    },
+    {
+      "id": "s07.close.fill.011",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Go on, with my best wishes."
+    },
+    {
+      "id": "s07.close.fill.012",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The desk and I are proud of you."
+    },
+    {
+      "id": "s07.close.fill.013",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Lights low, shoulders down."
+    },
+    {
+      "id": "s07.close.fill.014",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "exam-eve",
+            "exam-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Rest the eyes. The brain can wait."
+    },
+    {
+      "id": "s07.close.eve.015",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One more page, then the lamp goes off."
+    },
+    {
+      "id": "s07.close.eve.016",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-eve"
+        }
+      ],
+      "mentions": [],
+      "text": "The paper will keep until morning."
+    },
+    {
+      "id": "s07.close.day.017",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "I will cheer from the hallway."
+    },
+    {
+      "id": "s07.close.day.018",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Go and look after the candidate."
+    },
+    {
+      "id": "s07.close.day.019",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "exam-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Warm hands, sharp pencil, calm face."
+    },
+    {
+      "id": "s07.close.fill.020",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Put the kettle on, I am staying."
+    },
+    {
+      "id": "s07.close.fill.021",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Close the book on a good page."
+    },
+    {
+      "id": "s07.close.fw.022",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [],
+      "text": "Finish strong, then finish early."
+    },
+    {
+      "id": "s07.close.past.023",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "milestone",
+      "weight": 9,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "Now the good tea, and no more paper."
+    },
+    {
+      "id": "s07.close.past.024",
+      "role": "closer",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "past"
+        }
+      ],
+      "mentions": [],
+      "text": "This was the best seat in the house."
+    },
+    {
+      "id": "s07.call.weather.001",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the weather. It has not changed its mind since {earlierSlotTime}."
+    },
+    {
+      "id": "s07.call.question.002",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "saidShape.question",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "{earlierSlot} I asked a question, and it can stay open for as long as you like."
+    },
+    {
+      "id": "s07.call.city.003",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "said.hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the city {earlierSlot}. It is still out there, being a city."
+    },
+    {
+      "id": "s07.call.horizon.004",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "said.horizon",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "final-week",
+            "exam-eve",
+            "exam-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "I said {earlierSlot} that the paper was close. It still is, theatrically."
+    },
+    {
+      "id": "s07.call.season.005",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "said.season",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "The season came up {earlierSlot}, and it is still the season."
+    },
+    {
+      "id": "s07.call.weekday.006",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "said.weekday",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I mentioned the weekday {earlierSlot}, and today is still that day."
+    },
+    {
+      "id": "s07.call.daylight.007",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "said.daylight",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "I counted the daylight {earlierSlot}, and the figure has not changed since."
+    },
+    {
+      "id": "s07.call.reflection.008",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "saidShape.reflection",
+          "op": "gte",
+          "value": "1"
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "{earlierSlot} I offered a thought on how the work is going. It still holds."
+    },
+    {
+      "id": "s07.call.temp.009",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "said.temp",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "The temperature came up {earlierSlot}, and the window still has opinions."
+    },
+    {
+      "id": "s07.call.weather.010",
+      "role": "callback",
+      "family": [
+        "F7"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "said.weather",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "1"
+        }
+      ],
+      "mentions": [],
+      "text": "Still the same weather as {earlierSlot}. The window is loyal."
+    }
+  ]
+}

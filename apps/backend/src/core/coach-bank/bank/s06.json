@@ -1,0 +1,6503 @@
+{
+  "slice": "s06",
+  "fragments": [
+    {
+      "id": "s06.subj.rest.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A rest day, properly kept"
+    },
+    {
+      "id": "s06.subj.rest.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Books closed, coach open"
+    },
+    {
+      "id": "s06.subj.rest.003",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A quiet page for a quiet day"
+    },
+    {
+      "id": "s06.subj.rest.004",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Today the syllabus sleeps"
+    },
+    {
+      "id": "s06.subj.rest.005",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The calendar has nothing to say"
+    },
+    {
+      "id": "s06.subj.rest.006",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Flashcards, put down gently"
+    },
+    {
+      "id": "s06.subj.rest.007",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A day with no homework in it"
+    },
+    {
+      "id": "s06.subj.rest.008",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest is on the timetable"
+    },
+    {
+      "id": "s06.subj.rest.009",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "No plan is also a plan"
+    },
+    {
+      "id": "s06.subj.rest.010",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest day, with a straight face"
+    },
+    {
+      "id": "s06.subj.break.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "Day {dayOfBlock} of the break, and the syllabus is elsewhere"
+    },
+    {
+      "id": "s06.subj.break.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "last-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Last day of the break, last call"
+    },
+    {
+      "id": "s06.subj.break.003",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The break is in full swing, and the list is asleep"
+    },
+    {
+      "id": "s06.subj.break.004",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "{restDays} days off, scheduled and signed for"
+    },
+    {
+      "id": "s06.subj.week.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A weekend with the books shut"
+    },
+    {
+      "id": "s06.subj.place.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "A day off in {city}"
+    },
+    {
+      "id": "s06.subj.behind.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Rest first, then {daysBehind} days of work"
+    },
+    {
+      "id": "s06.subj.work.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One short session, then the rest of the list"
+    },
+    {
+      "id": "s06.subj.work.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks on the list, and a short start first"
+    },
+    {
+      "id": "s06.subj.work.003",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Start small, then see what the list wants"
+    },
+    {
+      "id": "s06.subj.work.004",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A small step to begin, then the rest"
+    },
+    {
+      "id": "s06.subj.work.005",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks are waiting, politely"
+    },
+    {
+      "id": "s06.subj.work.006",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Scheduled work, and a gentle start"
+    },
+    {
+      "id": "s06.subj.work.007",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One item at a time, in the order written"
+    },
+    {
+      "id": "s06.subj.work.008",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A short session first, the rest later"
+    },
+    {
+      "id": "s06.subj.work.009",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The list is written and the desk is ready"
+    },
+    {
+      "id": "s06.subj.work.010",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Work is on the page, and so is the plan"
+    },
+    {
+      "id": "s06.subj.ahead.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The break starts tomorrow"
+    },
+    {
+      "id": "s06.subj.ahead.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow the books go on the shelf"
+    },
+    {
+      "id": "s06.subj.ahead.003",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "Starts tomorrow, {restDays} days, signed for"
+    },
+    {
+      "id": "s06.subj.ahead.004",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks today, and a break from tomorrow"
+    },
+    {
+      "id": "s06.subj.ahead.005",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The last working day before the break"
+    },
+    {
+      "id": "s06.subj.break.005",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The first break on this plan, now on the record"
+    },
+    {
+      "id": "s06.subj.back.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back at the desk on day one"
+    },
+    {
+      "id": "s06.subj.back.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Welcome back to the syllabus"
+    },
+    {
+      "id": "s06.subj.back.003",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "After {restDays} days off, back on the list"
+    },
+    {
+      "id": "s06.subj.back.004",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Day one back, and the first step is small"
+    },
+    {
+      "id": "s06.subj.back.005",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back in the chair, one step at a time"
+    },
+    {
+      "id": "s06.subj.weather.001",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain outside, and the desk is indoors"
+    },
+    {
+      "id": "s06.subj.weather.002",
+      "role": "subject",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow on the glass, and the desk is warm"
+    },
+    {
+      "id": "s06.open.rest.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Do you know what today is? It is a day off, and I am thrilled for both of us.",
+      "form": "question"
+    },
+    {
+      "id": "s06.open.rest.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "I have checked the calendar twice, and it is empty. Magnificent."
+    },
+    {
+      "id": "s06.open.rest.003",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing is due today, so I am free to be a little theatrical."
+    },
+    {
+      "id": "s06.open.rest.004",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest is a study skill, and today I am teaching it."
+    },
+    {
+      "id": "s06.open.rest.005",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "What would a rest day look like if nobody were watching? Like this.",
+      "form": "question"
+    },
+    {
+      "id": "s06.open.rest.006",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "To rest, or not to rest. Today that question is closed.",
+      "form": "quote"
+    },
+    {
+      "id": "s06.open.rest.007",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Ask not what the syllabus can do for you. Ask what the sofa can do.",
+      "form": "quote"
+    },
+    {
+      "id": "s06.open.rest.008",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Good morning. Nothing is scheduled, and that is the good news."
+    },
+    {
+      "id": "s06.open.rest.009",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Now is the season of our rest, and the sofa is winning.",
+      "form": "quote"
+    },
+    {
+      "id": "s06.open.rest.010",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Is that a textbook on the sofa? Lovely. Leave it there."
+    },
+    {
+      "id": "s06.open.work.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Good morning. The list is written, and I have read it twice."
+    },
+    {
+      "id": "s06.open.work.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The list is up, and my one request is that you start small."
+    },
+    {
+      "id": "s06.open.work.003",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The best list is the one you can start, so here is yours."
+    },
+    {
+      "id": "s06.open.work.004",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The timetable has a view on today, and it is a reasonable one."
+    },
+    {
+      "id": "s06.open.work.005",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The day has work in it, and the work is ready when you are."
+    },
+    {
+      "id": "s06.open.work.006",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Let us begin the way the timetable intends, with the first item."
+    },
+    {
+      "id": "s06.open.work.007",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Work first, with the sofa in sight."
+    },
+    {
+      "id": "s06.open.work.008",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Good morning, and the list is waiting politely."
+    },
+    {
+      "id": "s06.open.work.009",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks are on the desk, and the desk is ready for them."
+    },
+    {
+      "id": "s06.open.work.010",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Before the books, a short session and a clear head."
+    },
+    {
+      "id": "s06.open.ahead.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow the break begins, and I am already humming."
+    },
+    {
+      "id": "s06.open.ahead.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Ready to put the syllabus in a drawer for a while?",
+      "form": "question"
+    },
+    {
+      "id": "s06.open.ahead.003",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One working day stands between you and the break."
+    },
+    {
+      "id": "s06.open.ahead.004",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Today is the last working day before the break, and the list knows it."
+    },
+    {
+      "id": "s06.open.back.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back at the desk. The syllabus missed you in its own quiet way."
+    },
+    {
+      "id": "s06.open.back.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Did the break go to plan, or did the plan go on the break?",
+      "form": "question"
+    },
+    {
+      "id": "s06.open.back.003",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Day one back, and the first session is deliberately small."
+    },
+    {
+      "id": "s06.open.back.004",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The break is over, and I am pleased to see you at the desk."
+    },
+    {
+      "id": "s06.open.block.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Still on holiday, and the syllabus has not come looking."
+    },
+    {
+      "id": "s06.open.block.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "last-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Parting is such sweet sorrow, and today is the parting.",
+      "form": "quote"
+    },
+    {
+      "id": "s06.open.ctx.001",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It is raining outside, so the window has the best seat."
+    },
+    {
+      "id": "s06.open.ctx.002",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "I have looked out at {city}, and it is a good morning for it."
+    },
+    {
+      "id": "s06.open.ctx.003",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "It is the weekend, the stretch I leave unscheduled and unapologetic."
+    },
+    {
+      "id": "s06.open.ctx.004",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work are waiting, and they can wait politely today."
+    },
+    {
+      "id": "s06.open.ctx.005",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A short restart after a gap, and the rest day is part of the plan."
+    },
+    {
+      "id": "s06.open.ctx.006",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "A heavy run lately, so the coach is keeping the next asks modest."
+    },
+    {
+      "id": "s06.open.ctx.007",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "1-2"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, and today is the rest."
+    },
+    {
+      "id": "s06.open.ctx.008",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "The week asked for a great deal, so the coach is going easy on the list."
+    },
+    {
+      "id": "s06.open.ctx.009",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Momentum is lovely, but momentum also needs a day off, so here is one."
+    },
+    {
+      "id": "s06.open.ctx.010",
+      "role": "opener",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Only {daylightHours} hours of daylight, and I would like them outdoors."
+    },
+    {
+      "id": "s06.obs.filler.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is {weekdayName}, and the week has a shape to it."
+    },
+    {
+      "id": "s06.obs.filler.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The day is young, and so is the week."
+    },
+    {
+      "id": "s06.obs.filler.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The timetable is already written for today."
+    },
+    {
+      "id": "s06.obs.filler.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Yesterday is filed, and today is ready to be read."
+    },
+    {
+      "id": "s06.obs.filler.005",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A new day, with the same syllabus and a fresh page."
+    },
+    {
+      "id": "s06.obs.time.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "dawn"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Before seven, and the city is still finding its feet."
+    },
+    {
+      "id": "s06.obs.time.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is morning, and the good hours are still ahead."
+    },
+    {
+      "id": "s06.obs.time.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "midday"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Midday, and the day is past its first half."
+    },
+    {
+      "id": "s06.obs.time.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Afternoon, and the day has its shape by now."
+    },
+    {
+      "id": "s06.obs.time.005",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "hasCity",
+        "timeBand"
+      ],
+      "text": "{city} is waking up, and the morning is still fresh."
+    },
+    {
+      "id": "s06.obs.time.006",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "morning",
+            "midday",
+            "afternoon"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "It is {slotTime}, and the only decision on the table is lunch."
+    },
+    {
+      "id": "s06.obs.weather.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        },
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity",
+        "weather"
+      ],
+      "text": "Rain over {city}, and the streets are shining."
+    },
+    {
+      "id": "s06.obs.weather.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Rain on the glass, and the umbrella has a decision to make."
+    },
+    {
+      "id": "s06.obs.weather.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "storm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Storm weather today, and the wind has opinions."
+    },
+    {
+      "id": "s06.obs.weather.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "A hot day, and the shade is worth finding."
+    },
+    {
+      "id": "s06.obs.weather.005",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear and warm, and the window has the best view."
+    },
+    {
+      "id": "s06.obs.weather.006",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "dark-early"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Dark early, so the lamp is already on."
+    },
+    {
+      "id": "s06.obs.weather.007",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow on the ledge, and the city has gone quiet."
+    },
+    {
+      "id": "s06.obs.weather.008",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "No weather to report, so the window is a plain window."
+    },
+    {
+      "id": "s06.obs.weather.009",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        },
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity",
+        "weather"
+      ],
+      "text": "Clear and warm over {city}, and the window is open."
+    },
+    {
+      "id": "s06.obs.temp.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "freezing"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Below freezing outside, so the coat comes first."
+    },
+    {
+      "id": "s06.obs.temp.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "hot"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Hot enough to soften the pencils, and the room is warm."
+    },
+    {
+      "id": "s06.obs.temp.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "temp",
+          "op": "eq",
+          "value": "cold"
+        }
+      ],
+      "mentions": [
+        "temp"
+      ],
+      "text": "Cold out, and the scarf has been promoted."
+    },
+    {
+      "id": "s06.obs.season.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Winter light, low and early."
+    },
+    {
+      "id": "s06.obs.season.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "summer"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Summer light, and the days are long."
+    },
+    {
+      "id": "s06.obs.season.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "autumn"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Autumn leaves on the path, and the walk is the easy part."
+    },
+    {
+      "id": "s06.obs.season.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "spring"
+        }
+      ],
+      "mentions": [
+        "season"
+      ],
+      "text": "Spring is arriving, loud and unbothered."
+    },
+    {
+      "id": "s06.obs.daylight.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "short"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Only a short run of light today, so the light is precious."
+    },
+    {
+      "id": "s06.obs.daylight.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "The light lasts well past supper, and the evening has room."
+    },
+    {
+      "id": "s06.obs.weekday.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday, and the week has a pleasant edge."
+    },
+    {
+      "id": "s06.obs.weekday.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is Monday, and the week has started in earnest."
+    },
+    {
+      "id": "s06.obs.weekday.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "It is the weekend, and the calendar is quieter."
+    },
+    {
+      "id": "s06.obs.weekday.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "in",
+          "value": [
+            "tue",
+            "wed",
+            "thu"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is midweek, and the week is still settling in."
+    },
+    {
+      "id": "s06.obs.weekday.005",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "It is Friday, and the week is nearly counted."
+    },
+    {
+      "id": "s06.obs.rest.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The calendar is blank, and I found that refreshing to look at."
+    },
+    {
+      "id": "s06.obs.rest.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing is ringing or pinging, and the desk has finally rested."
+    },
+    {
+      "id": "s06.obs.rest.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The desk is quiet, and the desk is fine with that."
+    },
+    {
+      "id": "s06.obs.rest.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest day, and the window is the only news."
+    },
+    {
+      "id": "s06.obs.break.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "This is day {dayOfBlock} of the break, the sweet middle of it."
+    },
+    {
+      "id": "s06.obs.break.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "mid-break"
+        }
+      ],
+      "mentions": [],
+      "text": "Mid-break, so the timetable has nothing in it but open squares."
+    },
+    {
+      "id": "s06.obs.break.003",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "last-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Last day of the break, and tomorrow is a working day again."
+    },
+    {
+      "id": "s06.obs.break.004",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "{restDays} days of break in total, and the timetable has counted each one."
+    },
+    {
+      "id": "s06.obs.break.005",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The break begins tomorrow, and today has its tasks."
+    },
+    {
+      "id": "s06.obs.break.006",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One working day left before the break."
+    },
+    {
+      "id": "s06.obs.break.007",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The first day back, and the reading list has been waiting."
+    },
+    {
+      "id": "s06.obs.break.008",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The first day back, and the first session is short by design."
+    },
+    {
+      "id": "s06.obs.break.009",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "First day back since the plan began, and the reading list waits politely."
+    },
+    {
+      "id": "s06.obs.plan.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "gte",
+          "value": "0.5-0.9"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week stands at {weekPercent} percent of plan so far."
+    },
+    {
+      "id": "s06.obs.plan.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "far",
+            "mid"
+          ]
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "{daysToExam} days to the exam, and the plan has room in it."
+    },
+    {
+      "id": "s06.obs.city.001",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "hasCity"
+      ],
+      "text": "{city} is up and about, and the day has started."
+    },
+    {
+      "id": "s06.obs.city.002",
+      "role": "observation",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "hasCity",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "season",
+          "op": "eq",
+          "value": "winter"
+        }
+      ],
+      "mentions": [
+        "hasCity",
+        "season"
+      ],
+      "text": "{city} in winter, and the light is low."
+    },
+    {
+      "id": "s06.ack.filler.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The notebook is open, and the list is in order."
+    },
+    {
+      "id": "s06.ack.filler.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The week is on the sheet, and the sheet is patient."
+    },
+    {
+      "id": "s06.ack.filler.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The record is up to date, and nothing on it is a surprise."
+    },
+    {
+      "id": "s06.ack.filler.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "There is a record of the week, and it is worth a look."
+    },
+    {
+      "id": "s06.ack.filler.005",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The log is where the plan starts, and it is ready."
+    },
+    {
+      "id": "s06.ack.acc.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week's accuracy is {acc7d} percent, and the figure is worth working on."
+    },
+    {
+      "id": "s06.ack.acc.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "60-70"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week's accuracy sits at {acc7d} percent."
+    },
+    {
+      "id": "s06.ack.acc.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "70-80"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week's accuracy is {acc7d} percent, which is a solid base."
+    },
+    {
+      "id": "s06.ack.acc.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week's accuracy is {acc7d} percent, and the number is earning its place."
+    },
+    {
+      "id": "s06.ack.trend.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "The week's accuracy has slipped {accDelta} points, and the sheet has noted it."
+    },
+    {
+      "id": "s06.ack.trend.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "The week's accuracy is up {accDelta} points on the week before."
+    },
+    {
+      "id": "s06.ack.trend.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "flat"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "The week's accuracy has held steady."
+    },
+    {
+      "id": "s06.ack.run.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days running so far."
+    },
+    {
+      "id": "s06.ack.run.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, which is a real run."
+    },
+    {
+      "id": "s06.ack.run.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, and the plan notes each one."
+    },
+    {
+      "id": "s06.ack.run.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "10+"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, and the plan has counted every one."
+    },
+    {
+      "id": "s06.ack.best.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak",
+        "bestStreak"
+      ],
+      "text": "The run stands at {activeStreak} study days."
+    },
+    {
+      "id": "s06.ack.mock.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "never"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "No mock on record yet."
+    },
+    {
+      "id": "s06.ack.mock.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The mock was yesterday, and the number is still fresh."
+    },
+    {
+      "id": "s06.ack.mock.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "2-7"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The last mock was {mockDaysAgo} days ago, and the next one is the one to plan."
+    },
+    {
+      "id": "s06.ack.mock.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "8+"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The last mock is more than a week back."
+    },
+    {
+      "id": "s06.ack.mock.005",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The last mock scored {mockScore} percent, and there is room to lift it."
+    },
+    {
+      "id": "s06.ack.mock.006",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "60-70"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The last mock scored {mockScore} percent, close enough to build from."
+    },
+    {
+      "id": "s06.ack.mock.007",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The last mock scored {mockScore} percent, which is a good place to start from."
+    },
+    {
+      "id": "s06.ack.reviews.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "{reviewsOwed} answer reviews are pending, and they are on the list."
+    },
+    {
+      "id": "s06.ack.reviews.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "{reviewsOwed} answer reviews pending, and the list can take them in turn."
+    },
+    {
+      "id": "s06.ack.postponed.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "postponed7d"
+      ],
+      "text": "{postponed7d} items moved in the last week, and they are all still on the list."
+    },
+    {
+      "id": "s06.ack.postponed.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "eq",
+          "value": "5+"
+        }
+      ],
+      "mentions": [
+        "postponed7d"
+      ],
+      "text": "{postponed7d} items moved in the last week, and the plan is taking them in order."
+    },
+    {
+      "id": "s06.ack.behind.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work are outstanding, counted and filed."
+    },
+    {
+      "id": "s06.ack.week.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": "<0.5"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is at {weekPercent} percent of plan, with time left to close the gap."
+    },
+    {
+      "id": "s06.ack.week.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": "0.5-0.9"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week sits a little under plan, and one day will not change that much."
+    },
+    {
+      "id": "s06.ack.week.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": "0.9-1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is close to plan, and the pace is steady."
+    },
+    {
+      "id": "s06.ack.week.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is running ahead of plan, which gives the schedule some slack."
+    },
+    {
+      "id": "s06.ack.coverage.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "gte",
+          "value": "<25"
+        }
+      ],
+      "mentions": [
+        "coverage"
+      ],
+      "text": "{coveragePercent} percent of the syllabus is covered."
+    },
+    {
+      "id": "s06.ack.phase.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "build"
+        }
+      ],
+      "mentions": [
+        "phase"
+      ],
+      "text": "The plan is in its build phase, so the foundations are the work."
+    },
+    {
+      "id": "s06.ack.phase.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "consolidate"
+        }
+      ],
+      "mentions": [
+        "phase"
+      ],
+      "text": "The plan is consolidating, and the notes are starting to hold."
+    },
+    {
+      "id": "s06.ack.phase.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "sharpen"
+        }
+      ],
+      "mentions": [
+        "phase"
+      ],
+      "text": "The plan is sharpening, and the practice questions carry the week."
+    },
+    {
+      "id": "s06.ack.horizon.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "far",
+            "mid",
+            "near",
+            "imminent"
+          ]
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "{daysToExam} days to the exam, and the list is shaped around that."
+    },
+    {
+      "id": "s06.ack.horizon.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "final-week"
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "The final week is close, and the list is already shaped around it."
+    },
+    {
+      "id": "s06.ack.rest.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A rest day on the plan, and the plan took it without a murmur."
+    },
+    {
+      "id": "s06.ack.rest.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan has no tasks for today, and it marks the day as rest."
+    },
+    {
+      "id": "s06.ack.work.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Today's list is on the desk, and the first task is named."
+    },
+    {
+      "id": "s06.ack.work.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "{taskCount} tasks are on today's list."
+    },
+    {
+      "id": "s06.ack.work.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The day's list comes to {todayMinutes} minutes of work."
+    },
+    {
+      "id": "s06.ack.work.004",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        },
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work are outstanding, and the first one is short."
+    },
+    {
+      "id": "s06.ack.ahead.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tasks for today are on the list, and the break starts tomorrow."
+    },
+    {
+      "id": "s06.ack.ahead.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "{todayMinutes} minutes planned before the break."
+    },
+    {
+      "id": "s06.ack.back.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back on the list, with {taskCount} tasks ready."
+    },
+    {
+      "id": "s06.ack.back.002",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        },
+        {
+          "fact": "streak",
+          "op": "eq",
+          "value": "on-track"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "The streak is intact, so the list starts from a clean page."
+    },
+    {
+      "id": "s06.ack.back.003",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        },
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "slip"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "The streak has a gap in it, and the plan is working from here."
+    },
+    {
+      "id": "s06.ack.firstrest.001",
+      "role": "workAck",
+      "family": [
+        "F6"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The first rest day on this plan, and the calendar noticed."
+    },
+    {
+      "id": "s06.ins.filler.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Breaks are part of how this plan is built, not a gap in it."
+    },
+    {
+      "id": "s06.ins.filler.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Pauses do not erase the syllabus. They give it room to settle."
+    },
+    {
+      "id": "s06.ins.filler.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Breaks are scheduled because memory files better after them."
+    },
+    {
+      "id": "s06.ins.filler.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A short pause is cheaper than reading the same paragraph twice."
+    },
+    {
+      "id": "s06.ins.recovery.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "A run of one or two study days after a gap, and the restart is short by design."
+    },
+    {
+      "id": "s06.ins.recovery.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "The restart is short by design, and the plan keeps each step small."
+    },
+    {
+      "id": "s06.ins.recovery.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "A short run, a gap, and a restart. The method was built for exactly that."
+    },
+    {
+      "id": "s06.ins.recovery.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "The gap before this run was at least two days, and the restart is the point."
+    },
+    {
+      "id": "s06.ins.fatigue.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "The recent load is noted, and the coach is adjusting the pace."
+    },
+    {
+      "id": "s06.ins.fatigue.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "A heavy run lately, and the coach is taking note."
+    },
+    {
+      "id": "s06.ins.fatigue.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is running above plan, so the coach is keeping the pace in check."
+    },
+    {
+      "id": "s06.ins.fatigue.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy has dipped across a heavy run, so the next items are kept short."
+    },
+    {
+      "id": "s06.ins.overloaded.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan asked for a lot this week, and the timetable has noticed."
+    },
+    {
+      "id": "s06.ins.overloaded.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "The list has outgrown one desk, so the next steps are being sorted in order."
+    },
+    {
+      "id": "s06.ins.overloaded.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work to catch up on, and they can be taken in order."
+    },
+    {
+      "id": "s06.ins.overloaded.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Too much on the list, so the coach is cutting it into smaller pieces."
+    },
+    {
+      "id": "s06.ins.overloaded.005",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        },
+        {
+          "fact": "postponed7d",
+          "op": "eq",
+          "value": "5+"
+        }
+      ],
+      "mentions": [
+        "postponed7d"
+      ],
+      "text": "Several items have moved on, and the plan will take them in order."
+    },
+    {
+      "id": "s06.ins.drifting.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan restarts with one short session, not a catch-up."
+    },
+    {
+      "id": "s06.ins.drifting.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [],
+      "text": "A short session is the quickest way back into a rhythm."
+    },
+    {
+      "id": "s06.ins.drifting.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        }
+      ],
+      "mentions": [],
+      "text": "Back at the desk, and the first job is one short session."
+    },
+    {
+      "id": "s06.ins.drifting.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "postponed7d",
+          "op": "gte",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [
+        "postponed7d"
+      ],
+      "text": "Postponed items are on the list, and each one has a slot."
+    },
+    {
+      "id": "s06.ins.drifting.005",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        },
+        {
+          "fact": "streak",
+          "op": "gte",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "The streak has paused, and a fresh start is the simplest move."
+    },
+    {
+      "id": "s06.ins.flow.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        }
+      ],
+      "mentions": [],
+      "text": "The last few days flowed, so the coach will not break the run lightly."
+    },
+    {
+      "id": "s06.ins.flow.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        }
+      ],
+      "mentions": [],
+      "text": "The last few days ran clean, so the momentum is left to run."
+    },
+    {
+      "id": "s06.ins.flow.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy is up across the week, and the run is clean."
+    },
+    {
+      "id": "s06.ins.flow.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A clean run, and a clean run deserves a clean day off."
+    },
+    {
+      "id": "s06.ins.momentum.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        }
+      ],
+      "mentions": [],
+      "text": "Momentum is a lovely thing to have, and steady sessions keep it from going stale."
+    },
+    {
+      "id": "s06.ins.momentum.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "The streak is long, and the run is worth protecting one day at a time."
+    },
+    {
+      "id": "s06.ins.momentum.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "weekRatio",
+          "op": "gte",
+          "value": "0.9-1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is running well, and a steady pace is the investment that pays."
+    },
+    {
+      "id": "s06.ins.momentum.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "activeStreak",
+          "op": "gte",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "Momentum has been built over several days, and the plan can see it."
+    },
+    {
+      "id": "s06.ins.frustration.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Accuracy has dipped across the week, so the next items come in smaller steps."
+    },
+    {
+      "id": "s06.ins.frustration.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        },
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "The mock came in under sixty, so the next items will target the weak spots first."
+    },
+    {
+      "id": "s06.ins.frustration.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        },
+        {
+          "fact": "noteTone",
+          "op": "eq",
+          "value": "negative"
+        }
+      ],
+      "mentions": [],
+      "text": "The next items come one at a time, and the first one is the smallest."
+    },
+    {
+      "id": "s06.ins.steady.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The rhythm has been steady for a while, and steady is a good word to keep."
+    },
+    {
+      "id": "s06.ins.steady.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "steady"
+        }
+      ],
+      "mentions": [],
+      "text": "Nothing has shifted, and the pattern is as steady as the plan."
+    },
+    {
+      "id": "s06.ins.steady.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest is scheduled, and scheduled rest tends to stay restful."
+    },
+    {
+      "id": "s06.ins.holiday.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A rest day with nothing asked of it is what the plan was built to include."
+    },
+    {
+      "id": "s06.ins.holiday.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The middle of a break is where the notes quietly start to stick."
+    },
+    {
+      "id": "s06.ins.holiday.003",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow starts the break, and the plan has already priced it in."
+    },
+    {
+      "id": "s06.ins.holiday.004",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Back on day one, the first job is a short, clean session, not a sprint."
+    },
+    {
+      "id": "s06.ins.holiday.005",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "last-day"
+        }
+      ],
+      "mentions": [],
+      "text": "The last day of rest is the best day to write down what you want to keep."
+    },
+    {
+      "id": "s06.ins.behind.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "{daysBehind} days of work sit on the list, and the plan can take them back in order."
+    },
+    {
+      "id": "s06.ins.behind.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "gte",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "The overdue steps are queued, not lost, and they return in order."
+    },
+    {
+      "id": "s06.ins.best.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "bestStreak",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "bestStreak"
+      ],
+      "text": "The longest run on record, and it is still standing."
+    },
+    {
+      "id": "s06.ins.streak.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "5-9"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "{activeStreak} study days in a row, and a pause does not undo them."
+    },
+    {
+      "id": "s06.ins.ahead.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": ">1.1"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "Ahead of the plan this week, so the schedule has room to spare."
+    },
+    {
+      "id": "s06.ins.mock.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "60-70"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "A mock at {mockScore} percent is on the record, and the next one is worth planning."
+    },
+    {
+      "id": "s06.ins.mock.002",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "2-7"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "A mock sat in the diary {mockDaysAgo} days ago, and the next one is the thing to plan."
+    },
+    {
+      "id": "s06.ins.week.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "eq",
+          "value": "0.5-0.9"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "The week is a little short of plan, and one day will not widen the gap."
+    },
+    {
+      "id": "s06.ins.restdays.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [
+        "holiday"
+      ],
+      "text": "Starts tomorrow, {restDays} days, and the plan has counted every one."
+    },
+    {
+      "id": "s06.ins.firstbreak.001",
+      "role": "insight",
+      "family": [
+        "F6"
+      ],
+      "tier": "milestone",
+      "weight": 6,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The first full break the plan has allowed, and I am noting it."
+    },
+    {
+      "id": "s06.close.rest.001",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest well"
+    },
+    {
+      "id": "s06.close.rest.002",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "A lie-in is allowed"
+    },
+    {
+      "id": "s06.close.rest.003",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Tea, then nothing"
+    },
+    {
+      "id": "s06.close.rest.004",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Leave the pencil be"
+    },
+    {
+      "id": "s06.close.rest.005",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Close the laptop, kindly"
+    },
+    {
+      "id": "s06.close.rest.006",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "The sofa has the floor"
+    },
+    {
+      "id": "s06.close.rest.007",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Books stay shut"
+    },
+    {
+      "id": "s06.close.rest.008",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Enjoy the quiet"
+    },
+    {
+      "id": "s06.close.rest.009",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Syllabus off, for today"
+    },
+    {
+      "id": "s06.close.rest.010",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Off duty, properly"
+    },
+    {
+      "id": "s06.close.break.001",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "in",
+          "value": [
+            "mid-break",
+            "last-day"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Enjoy the break"
+    },
+    {
+      "id": "s06.close.break.002",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "last-day"
+        }
+      ],
+      "mentions": [],
+      "text": "Last page, closed"
+    },
+    {
+      "id": "s06.close.break.003",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm",
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "first-day-back"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Welcome back, desk"
+    },
+    {
+      "id": "s06.close.break.004",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "holiday",
+          "op": "eq",
+          "value": "starts-tomorrow"
+        },
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Break from tomorrow"
+    },
+    {
+      "id": "s06.close.week.001",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "rest"
+        }
+      ],
+      "mentions": [],
+      "text": "Shelve it until Monday"
+    },
+    {
+      "id": "s06.close.work.001",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Start with the easy one"
+    },
+    {
+      "id": "s06.close.work.002",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Short start, then onward"
+    },
+    {
+      "id": "s06.close.work.003",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "First step, then we see"
+    },
+    {
+      "id": "s06.close.work.004",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Begin where it is easiest"
+    },
+    {
+      "id": "s06.close.work.005",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "The list will wait"
+    },
+    {
+      "id": "s06.close.work.006",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "in",
+          "value": [
+            "light",
+            "normal",
+            "heavy",
+            "catch-up"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "One step at a time"
+    },
+    {
+      "id": "s06.close.filler.001",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Talk soon"
+    },
+    {
+      "id": "s06.close.filler.002",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Until the next send"
+    },
+    {
+      "id": "s06.close.filler.003",
+      "role": "closer",
+      "family": [
+        "F6"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry",
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Good luck with the day"
+    }
+  ]
+}

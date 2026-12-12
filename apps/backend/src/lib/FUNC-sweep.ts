@@ -93,6 +93,13 @@ export async function runSweep(): Promise<SweepResult> {
     await rebuildIfNewDay(plan, now);
   }
 
+  // The coach ledger only reads 30 days back; keep 45 so a late retry still finds its row.
+  try {
+    await db.coachUtterance.deleteMany({ where: { createdAt: { lt: new Date(now.getTime() - 45 * 86_400_000) } } });
+  } catch (err) {
+    console.error("cron/tick: pruning coach utterances failed", err);
+  }
+
   // The ad-hoc "You missed a study day" push that used to live here is gone.
   // The coach supersedes it completely: it covers the same event with the
   // streak bands, the revised plan and copy that escalates, and on the same

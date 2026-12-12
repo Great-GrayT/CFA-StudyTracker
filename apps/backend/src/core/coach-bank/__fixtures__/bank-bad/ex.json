@@ -1,0 +1,20 @@
+{
+ "slice": "ex",
+ "fragments": [
+  {
+   "id": "ex.bad.001",
+   "role": "subject",
+   "family": [
+    "F1"
+   ],
+   "tier": "filler",
+   "weight": 3,
+   "tone": [
+    "dry"
+   ],
+   "criteria": [],
+   "mentions": [],
+   "text": "Hello {name} — day 3"
+  }
+ ]
+}

@@ -1,0 +1,5247 @@
+{
+  "slice": "s11",
+  "fragments": [
+    {
+      "id": "s11.sug.f1.001",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Skim the headings. I am timing this."
+    },
+    {
+      "id": "s11.sug.f1.002",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Write a formula on a card for me."
+    },
+    {
+      "id": "s11.sug.f1.003",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Pick the shortest task. I will wait."
+    },
+    {
+      "id": "s11.sug.f1.004",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Set a timer for twenty minutes."
+    },
+    {
+      "id": "s11.sug.f1.005",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Answer a question before you peek."
+    },
+    {
+      "id": "s11.sug.f1.006",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Open the notes. Topic one, go."
+    },
+    {
+      "id": "s11.sug.f1.007",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Read a summary, then shut the book."
+    },
+    {
+      "id": "s11.sug.f1.008",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Name the topic you will cover first."
+    },
+    {
+      "id": "s11.sug.f1.009",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 4,
+      "tone": [
+        "dry",
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Book shut. Try a question from memory."
+    },
+    {
+      "id": "s11.sug.f1.010",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Jot three key terms. Quick, please."
+    },
+    {
+      "id": "s11.sug.f1.011",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The first page, then you decide."
+    },
+    {
+      "id": "s11.sug.f1.012",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Say the key rule out loud, once."
+    },
+    {
+      "id": "s11.sug.f1.013",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s1"
+        }
+      ],
+      "mentions": [],
+      "text": "Summary first, then any question."
+    },
+    {
+      "id": "s11.sug.f1.014",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "in",
+          "value": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Easy ones first in {stepLabel}."
+    },
+    {
+      "id": "s11.sug.f1.015",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [],
+      "text": "Before coffee, skim a summary."
+    },
+    {
+      "id": "s11.sug.f1.016",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [],
+      "text": "The lightest task goes first."
+    },
+    {
+      "id": "s11.sug.f1.017",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Name the one task that can slip today."
+    },
+    {
+      "id": "s11.sug.f1.018",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Something you already know, first."
+    },
+    {
+      "id": "s11.sug.f1.019",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "The first block stays short today."
+    },
+    {
+      "id": "s11.sug.f1.020",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "Easiest reading first. Warm up slowly."
+    },
+    {
+      "id": "s11.sug.f1.021",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        }
+      ],
+      "mentions": [],
+      "text": "Carry on with the next task in order."
+    },
+    {
+      "id": "s11.sug.f1.022",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        }
+      ],
+      "mentions": [],
+      "text": "Stay on the same topic through lunch."
+    },
+    {
+      "id": "s11.sug.f1.023",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [],
+      "text": "Task one, before anything else."
+    },
+    {
+      "id": "s11.sug.f1.024",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "steady"
+        }
+      ],
+      "mentions": [],
+      "text": "Work through the list in order."
+    },
+    {
+      "id": "s11.sug.f1.025",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "imminent"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Sit a timed question block today."
+    },
+    {
+      "id": "s11.sug.f1.026",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "far"
+        }
+      ],
+      "mentions": [],
+      "text": "Try a topic you have not touched."
+    },
+    {
+      "id": "s11.sug.f1.027",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "in",
+          "value": [
+            "1-2",
+            "3+"
+          ]
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Clear the owed answer reviews first."
+    },
+    {
+      "id": "s11.sug.f1.028",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday: a short reading. I see you."
+    },
+    {
+      "id": "s11.sug.f1.029",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday: finish with a single question."
+    },
+    {
+      "id": "s11.sug.f1.030",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend: a summary, then stop."
+    },
+    {
+      "id": "s11.sug.f1.031",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stage",
+          "op": "eq",
+          "value": "mock-window"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Sit a timed block before lunch."
+    },
+    {
+      "id": "s11.sug.f1.032",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stage",
+          "op": "eq",
+          "value": "steps-3-4"
+        }
+      ],
+      "mentions": [],
+      "text": "Check a review item in your notes."
+    },
+    {
+      "id": "s11.sug.f1.033",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "build"
+        }
+      ],
+      "mentions": [],
+      "text": "New topic in, then test it on me."
+    },
+    {
+      "id": "s11.sug.f1.034",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "sharpen"
+        }
+      ],
+      "mentions": [],
+      "text": "The weakest topic gets the drill."
+    },
+    {
+      "id": "s11.sug.f1.035",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "phase",
+          "op": "eq",
+          "value": "consolidate"
+        }
+      ],
+      "mentions": [],
+      "text": "Revisit a topic you finished last week."
+    },
+    {
+      "id": "s11.sug.f1.036",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "eq",
+          "value": "on-track"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "Yesterday's order still holds. Go."
+    },
+    {
+      "id": "s11.sug.f1.037",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "in",
+          "value": [
+            "5-9",
+            "10+"
+          ]
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "The run lives. Feed it a task."
+    },
+    {
+      "id": "s11.sug.f1.038",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "in",
+          "value": [
+            "1-2",
+            "3-6",
+            "7+"
+          ]
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "The topic that slipped goes first."
+    },
+    {
+      "id": "s11.sug.f1.039",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "lte",
+          "value": "25-50"
+        }
+      ],
+      "mentions": [],
+      "text": "Take the least covered topic first."
+    },
+    {
+      "id": "s11.sug.f1.040",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "light"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "Light day: a reading, then a question."
+    },
+    {
+      "id": "s11.sug.f1.041",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "normal"
+        }
+      ],
+      "mentions": [],
+      "text": "Two tasks, in order, then lunch."
+    },
+    {
+      "id": "s11.sug.f1.042",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "nothing"
+        }
+      ],
+      "mentions": [],
+      "text": "Log the first block as soon as it ends."
+    },
+    {
+      "id": "s11.sug.f1.043",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekRatio",
+          "op": "lte",
+          "value": "0.5-0.9"
+        }
+      ],
+      "mentions": [
+        "weekRatio"
+      ],
+      "text": "A small task keeps the week moving."
+    },
+    {
+      "id": "s11.sug.f1.044",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "8+",
+            "never"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "far",
+            "mid",
+            "near"
+          ]
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Pick a mock date this month."
+    },
+    {
+      "id": "s11.sug.f1.045",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Yesterday's mock: review the misses."
+    },
+    {
+      "id": "s11.sug.f1.046",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s2"
+        }
+      ],
+      "mentions": [],
+      "text": "Run a quiz, then mark it yourself."
+    },
+    {
+      "id": "s11.sug.f1.047",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s5"
+        }
+      ],
+      "mentions": [],
+      "text": "Book the next mock before anything else."
+    },
+    {
+      "id": "s11.sug.f1.048",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s3"
+        }
+      ],
+      "mentions": [],
+      "text": "Finish a review. Then note the gaps."
+    },
+    {
+      "id": "s11.sug.f1.049",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "slot",
+          "op": "eq",
+          "value": "prescription"
+        }
+      ],
+      "mentions": [],
+      "text": "At {slotTime}: task one. Go."
+    },
+    {
+      "id": "s11.sug.f1.050",
+      "role": "suggestion",
+      "family": [
+        "F1"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "slot",
+          "op": "eq",
+          "value": "prescription"
+        }
+      ],
+      "mentions": [],
+      "text": "Check what the plan dropped."
+    },
+    {
+      "id": "s11.sug.f2.001",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A single summary paragraph. That is all."
+    },
+    {
+      "id": "s11.sug.f2.002",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A question, then a break. Deal?"
+    },
+    {
+      "id": "s11.sug.f2.003",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Look at the first task. Only look."
+    },
+    {
+      "id": "s11.sug.f2.004",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Skim a page, then write a word."
+    },
+    {
+      "id": "s11.sug.f2.005",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "The easiest item, and only that."
+    },
+    {
+      "id": "s11.sug.f2.006",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Do the smallest task, then decide."
+    },
+    {
+      "id": "s11.sug.f2.007",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Flip a flashcard. That is the whole job."
+    },
+    {
+      "id": "s11.sug.f2.008",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Spend five minutes on a topic."
+    },
+    {
+      "id": "s11.sug.f2.009",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Say a definition out loud, slowly."
+    },
+    {
+      "id": "s11.sug.f2.010",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Glance at the next task, then rest."
+    },
+    {
+      "id": "s11.sug.f2.011",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Notes open. Add a line, then rest."
+    },
+    {
+      "id": "s11.sug.f2.012",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A first sentence is enough today."
+    },
+    {
+      "id": "s11.sug.f2.013",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "in",
+          "value": [
+            "slip",
+            "drifting"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Start small. No more than that."
+    },
+    {
+      "id": "s11.sug.f2.014",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "in",
+          "value": [
+            "serious",
+            "crisis"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Read a paragraph, gently. Nothing more."
+    },
+    {
+      "id": "s11.sug.f2.015",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "Begin with the reading you like best."
+    },
+    {
+      "id": "s11.sug.f2.016",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "recovery"
+        }
+      ],
+      "mentions": [],
+      "text": "A question, then a minute off."
+    },
+    {
+      "id": "s11.sug.f2.017",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "in",
+          "value": [
+            "0",
+            "1-2"
+          ]
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "A short session is a good restart."
+    },
+    {
+      "id": "s11.sug.f2.018",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Pick the oldest overdue step."
+    },
+    {
+      "id": "s11.sug.f2.019",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "in",
+          "value": [
+            "3-6",
+            "7+"
+          ]
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Overdue work only. Nothing new today."
+    },
+    {
+      "id": "s11.sug.f2.020",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Before the day gets loud, read a page."
+    },
+    {
+      "id": "s11.sug.f2.021",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "morning"
+        }
+      ],
+      "mentions": [],
+      "text": "Coffee first. Then a question, I insist."
+    },
+    {
+      "id": "s11.sug.f2.022",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "in",
+          "value": [
+            "sat",
+            "sun"
+          ]
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend pace: a summary, unhurried."
+    },
+    {
+      "id": "s11.sug.f2.023",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "mon"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Monday: a reading is plenty."
+    },
+    {
+      "id": "s11.sug.f2.024",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "snow"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Snow outside. Read at the table."
+    },
+    {
+      "id": "s11.sug.f2.025",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "heat"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Hot day. Read a page in the shade."
+    },
+    {
+      "id": "s11.sug.f2.026",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "rain"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "It is raining. Read a summary, dry."
+    },
+    {
+      "id": "s11.sug.f2.027",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weather",
+          "op": "eq",
+          "value": "clear-warm"
+        }
+      ],
+      "mentions": [
+        "weather"
+      ],
+      "text": "Clear and warm. Read outside?"
+    },
+    {
+      "id": "s11.sug.f2.028",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "postponedToday"
+      ],
+      "text": "Do the postponed task first, briefly."
+    },
+    {
+      "id": "s11.sug.f2.029",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "postponedToday"
+      ],
+      "text": "Take the postponed task. Shorten it."
+    },
+    {
+      "id": "s11.sug.f2.030",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "in",
+          "value": [
+            "3-4",
+            "5+"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Shrink a task until it fits a gap."
+    },
+    {
+      "id": "s11.sug.f2.031",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [],
+      "text": "Log {offPlanTopic} as a side note."
+    },
+    {
+      "id": "s11.sug.f2.032",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "partial"
+        }
+      ],
+      "mentions": [],
+      "text": "Finish the block you started, and rest."
+    },
+    {
+      "id": "s11.sug.f2.033",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "light"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "Light day. Gentle start: a question."
+    },
+    {
+      "id": "s11.sug.f2.034",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "catch-up"
+        }
+      ],
+      "mentions": [
+        "dayShape"
+      ],
+      "text": "Catch-up day: take the smallest first."
+    },
+    {
+      "id": "s11.sug.f2.035",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "dayShape",
+          "op": "eq",
+          "value": "heavy"
+        }
+      ],
+      "mentions": [],
+      "text": "Split the heavy task into two sittings."
+    },
+    {
+      "id": "s11.sug.f2.036",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [],
+      "text": "Name the first task, then start it."
+    },
+    {
+      "id": "s11.sug.f2.037",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "in",
+          "value": [
+            "8+",
+            "never"
+          ]
+        },
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "far",
+            "mid"
+          ]
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "The mock can wait. A question first."
+    },
+    {
+      "id": "s11.sug.f2.038",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s1"
+        }
+      ],
+      "mentions": [],
+      "text": "A reading is the gentlest start."
+    },
+    {
+      "id": "s11.sug.f2.039",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s2"
+        }
+      ],
+      "mentions": [],
+      "text": "Start with the easy questions today."
+    },
+    {
+      "id": "s11.sug.f2.040",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [],
+      "text": "A small topic will do for today."
+    },
+    {
+      "id": "s11.sug.f2.041",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "in",
+          "value": [
+            "1-2",
+            "3+"
+          ]
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Start with the short owed reviews."
+    },
+    {
+      "id": "s11.sug.f2.042",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Easy wins only. Nothing to prove today."
+    },
+    {
+      "id": "s11.sug.f2.043",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "Short block only. Stop when it drags."
+    },
+    {
+      "id": "s11.sug.f2.044",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Pick one task and drop the rest."
+    },
+    {
+      "id": "s11.sug.f2.045",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "noteTone",
+          "op": "eq",
+          "value": "negative"
+        }
+      ],
+      "mentions": [],
+      "text": "Skip the notes. Answer a question."
+    },
+    {
+      "id": "s11.sug.f2.046",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "low"
+        }
+      ],
+      "mentions": [],
+      "text": "Pick an item you can answer slowly."
+    },
+    {
+      "id": "s11.sug.f2.047",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [],
+      "text": "Go back to an item you got right."
+    },
+    {
+      "id": "s11.sug.f2.048",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "in",
+          "value": [
+            "<60",
+            "60-70"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Revisit a concept from a worked item."
+    },
+    {
+      "id": "s11.sug.f2.049",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "afterDark"
+      ],
+      "text": "Switch the lamp on and read a page."
+    },
+    {
+      "id": "s11.sug.f2.050",
+      "role": "suggestion",
+      "family": [
+        "F2"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "daylight",
+          "op": "eq",
+          "value": "long"
+        }
+      ],
+      "mentions": [
+        "daylight"
+      ],
+      "text": "Long light: a reading before lunch."
+    },
+    {
+      "id": "s11.sug.f3.001",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning",
+            "midday",
+            "afternoon"
+          ]
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Set a timer. I want another block."
+    },
+    {
+      "id": "s11.sug.f3.002",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Time a question. I am watching."
+    },
+    {
+      "id": "s11.sug.f3.003",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A paragraph, then back to the list."
+    },
+    {
+      "id": "s11.sug.f3.004",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Note what you need next. Quickly."
+    },
+    {
+      "id": "s11.sug.f3.005",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "midday",
+            "afternoon"
+          ]
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "A short walk, then another item."
+    },
+    {
+      "id": "s11.sug.f3.006",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Clear a flashcard. I am counting."
+    },
+    {
+      "id": "s11.sug.f3.007",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Next task's title, and nothing else."
+    },
+    {
+      "id": "s11.sug.f3.008",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Too much on the list. Do the smallest."
+    },
+    {
+      "id": "s11.sug.f3.009",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Do an item you already know, then stop."
+    },
+    {
+      "id": "s11.sug.f3.010",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "Short items only now. Then stop."
+    },
+    {
+      "id": "s11.sug.f3.011",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A line in the log will do."
+    },
+    {
+      "id": "s11.sug.f3.012",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Close the tabs. Yes, that one."
+    },
+    {
+      "id": "s11.sug.f3.013",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "slot",
+          "op": "eq",
+          "value": "nudge"
+        },
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "afternoon"
+        }
+      ],
+      "mentions": [],
+      "text": "Afternoon: a question, then a stretch."
+    },
+    {
+      "id": "s11.sug.f3.014",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Evening: a summary, then a log line."
+    },
+    {
+      "id": "s11.sug.f3.015",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Tonight, just log what you did."
+    },
+    {
+      "id": "s11.sug.f3.016",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "lateSession"
+      ],
+      "text": "It is late, so log the block and stop."
+    },
+    {
+      "id": "s11.sug.f3.017",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [],
+      "text": "First question, however small."
+    },
+    {
+      "id": "s11.sug.f3.018",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "in",
+          "value": [
+            "1-29",
+            "30-59"
+          ]
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning",
+            "midday",
+            "afternoon"
+          ]
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Add a block before evening. I insist."
+    },
+    {
+      "id": "s11.sug.f3.019",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "in",
+          "value": [
+            "60-119",
+            "120-239"
+          ]
+        },
+        {
+          "fact": "minutesRatio",
+          "op": "in",
+          "value": [
+            "most",
+            "full",
+            "over"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Enough for now. Log it and move on."
+    },
+    {
+      "id": "s11.sug.f3.020",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesDone",
+          "op": "eq",
+          "value": "240+"
+        }
+      ],
+      "mentions": [],
+      "text": "Stop here. Log the day and go."
+    },
+    {
+      "id": "s11.sug.f3.021",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [],
+      "text": "The plan is waiting. Task one, go."
+    },
+    {
+      "id": "s11.sug.f3.022",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "some"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Another task keeps the day moving."
+    },
+    {
+      "id": "s11.sug.f3.023",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "in",
+          "value": [
+            "full",
+            "over"
+          ]
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Plan met. A bonus item, if you like."
+    },
+    {
+      "id": "s11.sug.f3.024",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "No questions yet. Start now."
+    },
+    {
+      "id": "s11.sug.f3.025",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "1-9"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "A few questions in. Another round."
+    },
+    {
+      "id": "s11.sug.f3.026",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "10-29"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "Good count. Check which ones missed."
+    },
+    {
+      "id": "s11.sug.f3.027",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "in",
+          "value": [
+            "30-59",
+            "60+"
+          ]
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "Plenty of questions. Review the misses."
+    },
+    {
+      "id": "s11.sug.f3.028",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "Review the misses, slowly."
+    },
+    {
+      "id": "s11.sug.f3.029",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "Try a harder item. Accuracy earns it."
+    },
+    {
+      "id": "s11.sug.f3.030",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "postponedToday"
+      ],
+      "text": "Do the postponed item now, briefly."
+    },
+    {
+      "id": "s11.sug.f3.031",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "postponedToday"
+      ],
+      "text": "The postponed item, kept short."
+    },
+    {
+      "id": "s11.sug.f3.032",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "in",
+          "value": [
+            "1-2",
+            "3+"
+          ]
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Clear the owed reviews before new work."
+    },
+    {
+      "id": "s11.sug.f3.033",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [],
+      "text": "Reading first, then the questions."
+    },
+    {
+      "id": "s11.sug.f3.034",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "readingsDone",
+          "op": "eq",
+          "value": "2+"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "readingsDone"
+      ],
+      "text": "Two readings in. Test yourself now."
+    },
+    {
+      "id": "s11.sug.f3.035",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s2"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Practice is today's step. Pick a set."
+    },
+    {
+      "id": "s11.sug.f3.036",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s1"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Reading is the step. Choose a chapter."
+    },
+    {
+      "id": "s11.sug.f3.037",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s3"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Review is the step now. Open the notes."
+    },
+    {
+      "id": "s11.sug.f3.038",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Mock done today. Log the first miss."
+    },
+    {
+      "id": "s11.sug.f3.039",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "1"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Yesterday's mock: note a lesson."
+    },
+    {
+      "id": "s11.sug.f3.040",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "Choose the weakest mock area to start."
+    },
+    {
+      "id": "s11.sug.f3.041",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "Strong areas next: lock them in."
+    },
+    {
+      "id": "s11.sug.f3.042",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "low"
+        }
+      ],
+      "mentions": [],
+      "text": "Check an item against your notes."
+    },
+    {
+      "id": "s11.sug.f3.043",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "1-2"
+        },
+        {
+          "fact": "slot",
+          "op": "eq",
+          "value": "nudge"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Overdue work first. Finish it today."
+    },
+    {
+      "id": "s11.sug.f3.044",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "7+"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Stop after the stalest overdue step."
+    },
+    {
+      "id": "s11.sug.f3.045",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "belowPass",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [],
+      "text": "A weak area, one set. That is the job."
+    },
+    {
+      "id": "s11.sug.f3.046",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "noteTone",
+          "op": "eq",
+          "value": "negative"
+        }
+      ],
+      "mentions": [],
+      "text": "Skip the notes. Items only, for now."
+    },
+    {
+      "id": "s11.sug.f3.047",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "Week accuracy is low. Review a miss."
+    },
+    {
+      "id": "s11.sug.f3.048",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "in",
+          "value": [
+            "5-9",
+            "10+"
+          ]
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "The run holds. A short block."
+    },
+    {
+      "id": "s11.sug.f3.049",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [],
+      "text": "Log {offPlanTopic} before you forget it."
+    },
+    {
+      "id": "s11.sug.f3.050",
+      "role": "suggestion",
+      "family": [
+        "F3"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "sendIndex",
+          "op": "gte",
+          "value": "4"
+        },
+        {
+          "fact": "slot",
+          "op": "eq",
+          "value": "nudge"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Pick the shortest open task."
+    },
+    {
+      "id": "s11.sug.f4.001",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Write tomorrow's first task on a card."
+    },
+    {
+      "id": "s11.sug.f4.002",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Note a question you got right."
+    },
+    {
+      "id": "s11.sug.f4.003",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Close the book, then log the day."
+    },
+    {
+      "id": "s11.sug.f4.004",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Leave a flashcard for the morning."
+    },
+    {
+      "id": "s11.sug.f4.005",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Save a good example for later."
+    },
+    {
+      "id": "s11.sug.f4.006",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Bookmark the summary you liked."
+    },
+    {
+      "id": "s11.sug.f4.007",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Leave the notes in plain sight."
+    },
+    {
+      "id": "s11.sug.f4.008",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Name the topic that came easily."
+    },
+    {
+      "id": "s11.sug.f4.009",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Jot the method you used, once."
+    },
+    {
+      "id": "s11.sug.f4.010",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Stop now. Tomorrow's list can wait."
+    },
+    {
+      "id": "s11.sug.f4.011",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Before bed: pencil in tomorrow's start."
+    },
+    {
+      "id": "s11.sug.f4.012",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "full"
+        }
+      ],
+      "mentions": [],
+      "text": "Set tomorrow's first task now."
+    },
+    {
+      "id": "s11.sug.f4.013",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "over"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Tomorrow stays short. Today ran long."
+    },
+    {
+      "id": "s11.sug.f4.014",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        }
+      ],
+      "mentions": [],
+      "text": "This method comes back tomorrow."
+    },
+    {
+      "id": "s11.sug.f4.015",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "80+"
+        },
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Lift holds. Same routine tomorrow."
+    },
+    {
+      "id": "s11.sug.f4.016",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "lift"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Week is up. Guard tomorrow morning."
+    },
+    {
+      "id": "s11.sug.f4.017",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "flow"
+        }
+      ],
+      "mentions": [],
+      "text": "Stop while it flows. Log and close."
+    },
+    {
+      "id": "s11.sug.f4.018",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, the same subject again."
+    },
+    {
+      "id": "s11.sug.f4.019",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "momentum"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Tonight: name tomorrow's first item."
+    },
+    {
+      "id": "s11.sug.f4.020",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "in",
+          "value": [
+            "5-9",
+            "10+"
+          ]
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "The run is alive. Tomorrow is ready."
+    },
+    {
+      "id": "s11.sug.f4.021",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "A run is building. Plan the next block."
+    },
+    {
+      "id": "s11.sug.f4.022",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "eq",
+          "value": "on-track"
+        }
+      ],
+      "mentions": [
+        "streak"
+      ],
+      "text": "On track. Note where tomorrow begins."
+    },
+    {
+      "id": "s11.sug.f4.023",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 5,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_DONE_COMEBACK"
+        }
+      ],
+      "mentions": [],
+      "text": "Comeback logged. Note what worked."
+    },
+    {
+      "id": "s11.sug.f4.024",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_REST_BONUS"
+        }
+      ],
+      "mentions": [],
+      "text": "Rest counted. Write nothing else today."
+    },
+    {
+      "id": "s11.sug.f4.025",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OVER"
+        }
+      ],
+      "mentions": [],
+      "text": "Over plan today. Log it and stop."
+    },
+    {
+      "id": "s11.sug.f4.026",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "fri"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Friday done. Weekend starts small."
+    },
+    {
+      "id": "s11.sug.f4.027",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday done. Tomorrow starts small."
+    },
+    {
+      "id": "s11.sug.f4.028",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend done. A note for Monday."
+    },
+    {
+      "id": "s11.sug.f4.029",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "imminent"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow's mock question, chosen now."
+    },
+    {
+      "id": "s11.sug.f4.030",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "in",
+          "value": [
+            "far",
+            "mid"
+          ]
+        }
+      ],
+      "mentions": [],
+      "text": "Log a topic for the next session."
+    },
+    {
+      "id": "s11.sug.f4.031",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsDone",
+          "op": "eq",
+          "value": "3+"
+        }
+      ],
+      "mentions": [
+        "reviewsDone"
+      ],
+      "text": "Reviews cleared. The next topic waits."
+    },
+    {
+      "id": "s11.sug.f4.032",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "No reviews owed. Start the next topic."
+    },
+    {
+      "id": "s11.sug.f4.033",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepPassedToday",
+          "op": "in",
+          "value": [
+            "1",
+            "2+"
+          ]
+        }
+      ],
+      "mentions": [
+        "stepPassedToday"
+      ],
+      "text": "Steps passed today. Plan the next one."
+    },
+    {
+      "id": "s11.sug.f4.034",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s4"
+        }
+      ],
+      "mentions": [],
+      "text": "Questions done. Note the weakest topic."
+    },
+    {
+      "id": "s11.sug.f4.035",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s1"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Reading done. Note a key point."
+    },
+    {
+      "id": "s11.sug.f4.036",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s5"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Mock block finished. Note a miss."
+    },
+    {
+      "id": "s11.sug.f4.037",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "60+"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "A big question count. Write a lesson."
+    },
+    {
+      "id": "s11.sug.f4.038",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "high"
+        }
+      ],
+      "mentions": [
+        "confToday"
+      ],
+      "text": "High confidence ticks. Write down why."
+    },
+    {
+      "id": "s11.sug.f4.039",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "mid"
+        }
+      ],
+      "mentions": [
+        "confToday"
+      ],
+      "text": "Note the question you hesitated on."
+    },
+    {
+      "id": "s11.sug.f4.040",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockBand",
+          "op": "eq",
+          "value": "70+"
+        }
+      ],
+      "mentions": [
+        "mockBand"
+      ],
+      "text": "Good mock score. Save its best section."
+    },
+    {
+      "id": "s11.sug.f4.041",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "evening",
+            "late"
+          ]
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Log the day, then close the laptop."
+    },
+    {
+      "id": "s11.sug.f4.042",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "lateSession",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "lateSession"
+      ],
+      "text": "Late finish. Close the book and sleep."
+    },
+    {
+      "id": "s11.sug.f4.043",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "afterDark",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "afterDark"
+      ],
+      "text": "Dark already. Write tomorrow's start."
+    },
+    {
+      "id": "s11.sug.f4.044",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "coverage",
+          "op": "gte",
+          "value": "75-90"
+        }
+      ],
+      "mentions": [
+        "coverage"
+      ],
+      "text": "Coverage is high. Pick the last gap."
+    },
+    {
+      "id": "s11.sug.f4.045",
+      "role": "suggestion",
+      "family": [
+        "F4"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "noteTone",
+          "op": "eq",
+          "value": "positive"
+        }
+      ],
+      "mentions": [],
+      "text": "The good line is yours. Start there."
+    },
+    {
+      "id": "s11.sug.f5.001",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Note what got in the way. Plainly."
+    },
+    {
+      "id": "s11.sug.f5.002",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Tomorrow's first task: say it aloud."
+    },
+    {
+      "id": "s11.sug.f5.003",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Shorten the next task by half."
+    },
+    {
+      "id": "s11.sug.f5.004",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "What stopped you? Write that line."
+    },
+    {
+      "id": "s11.sug.f5.005",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "A ten-minute block is plenty."
+    },
+    {
+      "id": "s11.sug.f5.006",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Smallest item first, then go."
+    },
+    {
+      "id": "s11.sug.f5.007",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "filler",
+      "weight": 2,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [],
+      "mentions": [],
+      "text": "Set the plan to a smaller size."
+    },
+    {
+      "id": "s11.sug.f5.008",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "overloaded"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, cut the list to two tasks."
+    },
+    {
+      "id": "s11.sug.f5.009",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "frustration"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, the easy items only."
+    },
+    {
+      "id": "s11.sug.f5.010",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "mind",
+          "op": "eq",
+          "value": "fatigue"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, a short start. Nothing heavy."
+    },
+    {
+      "id": "s11.sug.f5.011",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_FIRST"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, a short block is enough."
+    },
+    {
+      "id": "s11.sug.f5.012",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_LOST_STREAK"
+        }
+      ],
+      "mentions": [],
+      "text": "A small first block restarts the run."
+    },
+    {
+      "id": "s11.sug.f5.013",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL"
+        }
+      ],
+      "mentions": [],
+      "text": "Finish the part you started tomorrow."
+    },
+    {
+      "id": "s11.sug.f5.014",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PARTIAL_BEHIND"
+        }
+      ],
+      "mentions": [],
+      "text": "Carry the unfinished item to the top."
+    },
+    {
+      "id": "s11.sug.f5.015",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, follow the plan for a task."
+    },
+    {
+      "id": "s11.sug.f5.016",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_OFF_PLAN_BEHIND"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Overdue step first, then new items."
+    },
+    {
+      "id": "s11.sug.f5.017",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "key",
+          "op": "eq",
+          "value": "D_PLAN_DOES_NOT_FIT"
+        }
+      ],
+      "mentions": [],
+      "text": "Cut a task from tomorrow's plan."
+    },
+    {
+      "id": "s11.sug.f5.018",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "logging",
+          "op": "eq",
+          "value": "off-plan"
+        }
+      ],
+      "mentions": [],
+      "text": "Keep {offPlanTopic} for a later block."
+    },
+    {
+      "id": "s11.sug.f5.019",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "some"
+        },
+        {
+          "fact": "mind",
+          "op": "in",
+          "value": [
+            "steady",
+            "momentum",
+            "flow",
+            "drifting",
+            "recovery"
+          ]
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Part done. Tomorrow, add a block."
+    },
+    {
+      "id": "s11.sug.f5.020",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "most"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Most is done. Finish the next open task."
+    },
+    {
+      "id": "s11.sug.f5.021",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "minutesRatio",
+          "op": "eq",
+          "value": "none"
+        }
+      ],
+      "mentions": [
+        "minutesRatio"
+      ],
+      "text": "Blank day. Tomorrow, I open the list."
+    },
+    {
+      "id": "s11.sug.f5.022",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "Tomorrow: the first question is mine."
+    },
+    {
+      "id": "s11.sug.f5.023",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "qToday",
+          "op": "eq",
+          "value": "1-9"
+        }
+      ],
+      "mentions": [
+        "qToday"
+      ],
+      "text": "A few questions logged. More tomorrow."
+    },
+    {
+      "id": "s11.sug.f5.024",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "accToday",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "accToday"
+      ],
+      "text": "Tomorrow, the misses come first."
+    },
+    {
+      "id": "s11.sug.f5.025",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "accTrend",
+          "op": "eq",
+          "value": "dip"
+        }
+      ],
+      "mentions": [
+        "accTrend"
+      ],
+      "text": "Week dipped. Revisit a miss."
+    },
+    {
+      "id": "s11.sug.f5.026",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "acc7d",
+          "op": "eq",
+          "value": "<60"
+        }
+      ],
+      "mentions": [
+        "acc7d"
+      ],
+      "text": "The week ran low. Pick a weak topic."
+    },
+    {
+      "id": "s11.sug.f5.027",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "confToday",
+          "op": "eq",
+          "value": "low"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, answer slowly. No rush."
+    },
+    {
+      "id": "s11.sug.f5.028",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "postponedToday",
+          "op": "eq",
+          "value": "2+"
+        }
+      ],
+      "mentions": [
+        "postponedToday"
+      ],
+      "text": "Several postponed. Take one first."
+    },
+    {
+      "id": "s11.sug.f5.029",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "eq",
+          "value": "5+"
+        }
+      ],
+      "mentions": [],
+      "text": "Shorten the task that keeps moving."
+    },
+    {
+      "id": "s11.sug.f5.030",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "postponed7d",
+          "op": "eq",
+          "value": "3-4"
+        }
+      ],
+      "mentions": [],
+      "text": "Shrink the task that keeps sliding."
+    },
+    {
+      "id": "s11.sug.f5.031",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "3-6"
+        },
+        {
+          "fact": "timeBand",
+          "op": "in",
+          "value": [
+            "dawn",
+            "morning"
+          ]
+        }
+      ],
+      "mentions": [
+        "behind",
+        "timeBand"
+      ],
+      "text": "Morning: start with the stalest step."
+    },
+    {
+      "id": "s11.sug.f5.032",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "1-2"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Overdue work first, then rest."
+    },
+    {
+      "id": "s11.sug.f5.033",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "behind",
+          "op": "eq",
+          "value": "7+"
+        }
+      ],
+      "mentions": [
+        "behind"
+      ],
+      "text": "Choose an overdue step and log it."
+    },
+    {
+      "id": "s11.sug.f5.034",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "belowPass",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "belowPass"
+      ],
+      "text": "Below the pass line. Pick one weak area."
+    },
+    {
+      "id": "s11.sug.f5.035",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "weekday",
+          "op": "eq",
+          "value": "sun"
+        }
+      ],
+      "mentions": [
+        "weekday"
+      ],
+      "text": "Sunday night. Keep tomorrow light."
+    },
+    {
+      "id": "s11.sug.f5.036",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "weekend",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "mentions": [
+        "weekend"
+      ],
+      "text": "Weekend log: a line, then rest."
+    },
+    {
+      "id": "s11.sug.f5.037",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "late"
+        }
+      ],
+      "mentions": [
+        "timeBand"
+      ],
+      "text": "Tonight, log what happened. Briefly."
+    },
+    {
+      "id": "s11.sug.f5.038",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 3,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "timeBand",
+          "op": "eq",
+          "value": "evening"
+        }
+      ],
+      "mentions": [],
+      "text": "Before bed, jot where the time went."
+    },
+    {
+      "id": "s11.sug.f5.039",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "eq",
+          "value": "drifting"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow: the easiest item leads."
+    },
+    {
+      "id": "s11.sug.f5.040",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "streak",
+          "op": "eq",
+          "value": "crisis"
+        }
+      ],
+      "mentions": [],
+      "text": "Tomorrow, a single question is the plan."
+    },
+    {
+      "id": "s11.sug.f5.041",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "dry"
+      ],
+      "criteria": [
+        {
+          "fact": "stepToday",
+          "op": "eq",
+          "value": "s1"
+        }
+      ],
+      "mentions": [
+        "stepToday"
+      ],
+      "text": "Reading was the step. Summarise a page."
+    },
+    {
+      "id": "s11.sug.f5.042",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "warm"
+      ],
+      "criteria": [
+        {
+          "fact": "reviewsOwed",
+          "op": "in",
+          "value": [
+            "1-2",
+            "3+"
+          ]
+        }
+      ],
+      "mentions": [
+        "reviewsOwed"
+      ],
+      "text": "Work through owed reviews, then stop."
+    },
+    {
+      "id": "s11.sug.f5.043",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "mockAgo",
+          "op": "eq",
+          "value": "2-7"
+        }
+      ],
+      "mentions": [
+        "mockAgo"
+      ],
+      "text": "Last mock was days ago. Review a miss."
+    },
+    {
+      "id": "s11.sug.f5.044",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "sharp"
+      ],
+      "criteria": [
+        {
+          "fact": "horizon",
+          "op": "eq",
+          "value": "imminent"
+        }
+      ],
+      "mentions": [
+        "horizon"
+      ],
+      "text": "Exam is near. A timed block tomorrow."
+    },
+    {
+      "id": "s11.sug.f5.045",
+      "role": "suggestion",
+      "family": [
+        "F5"
+      ],
+      "tier": "contextual",
+      "weight": 4,
+      "tone": [
+        "gentle"
+      ],
+      "criteria": [
+        {
+          "fact": "activeStreak",
+          "op": "eq",
+          "value": "0"
+        }
+      ],
+      "mentions": [
+        "activeStreak"
+      ],
+      "text": "A short session restarts the count."
+    }
+  ]
+}

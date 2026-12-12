@@ -16,19 +16,23 @@
 import { db } from "./db";
 import { sendMail, type Mail } from "./FUNC-mail";
 import { generateHorizon } from "./FUNC-schedule";
-import { renderCoachMail, type MailData, type MailTask } from "./FUNC-mail-render";
+import { renderCoachMail, type ComposedDialogue, type MailData, type MailTask } from "./FUNC-mail-render";
 import { dueSlots, localDateFor, parseSchedule, type DaySlot, type Slot } from "../core/slots";
 import { classify, type CoachInput } from "../core/coach-state";
 import { daySlots, messagesFor } from "../core/coach-ladder";
 import { greetingName, ladderFacts, type LadderFacts } from "../core/coach-facts";
-import { getProjection } from "./FUNC-projection";
+import { getProjection, stepOf, type Projection } from "./FUNC-projection";
 import { dialogueFor, type DialogueKey, type DialogueVars, type LineContext } from "../core/coach-dialogue";
 import { hoursOn, parsePeriods, type AvailabilityPeriod } from "../core/availability";
 import { missedStudyDays, type WeeklyAvailability } from "../core/pace";
 import { holidayFacts } from "../core/holiday";
 import { unsubscribeUrl } from "./FUNC-unsubscribe";
 import { splitLoggedWork } from "../core/logged-work";
-import { weatherTags } from "../core/weather";
+import { weatherTags, type Observation } from "../core/weather";
+import { coachBankEnabled, compose, getCoachBank, renderStored, type LedgerEntry } from "../core/coach-bank/index";
+import { buildDayFacts, slotFacts, streakRun, type DayFacts } from "../core/coach-bank/query";
+import { seedFor } from "../core/coach-bank/rng";
+import type { Shape } from "../core/coach-bank/facts";
 import { observationFor } from "./FUNC-weather";
 // Namespace import, not destructured, matching the convention this codebase
 // documents in FUNC-push.ts and cron/tick/route.ts: a destructured value import
@@ -332,14 +336,8 @@ export async function runCoachForPlan(
     return { sent: [], skipped: anchorCandidates, failed: [], pushSent: [], pushFailed: [] };
   }
 
-  const { state, vars, mailData, context, user, emailUnsubscribe, slots } = await buildCoachContext(
-    plan,
-    now,
-    localDate,
-    streakDays,
-    droppedCount,
-    appUrl,
-  );
+  const built = await buildCoachContext(plan, now, localDate, streakDays, droppedCount, appUrl);
+  const { state, vars, mailData, context, user, emailUnsubscribe, slots } = built;
 
   // The ladder's own list: anchors plus whatever midday and extras today's
   // state earns. Slots already sent are filtered per channel below and again by
@@ -390,6 +388,10 @@ export async function runCoachForPlan(
     // localDate is what rotates the variant, and the context is what lets the
     // horizon, phase and weather tags narrow the pool. Omitting either would
     // collapse every pool to one fixed line for the life of the plan.
+    //
+    // With the fragment bank on, the composed line is persisted before any
+    // send, so both channels and every retry render the same fragment ids.
+    const composed = await bankLine(planId, built, localDate, slot, key, true);
     const { subject, html, text, push } = renderCoachMail(
       key,
       vars,
@@ -400,6 +402,7 @@ export async function runCoachForPlan(
       // replacing one another, while a retry of the same slot still collapses
       // into one.
       `coach-${slot}`,
+      composed ?? undefined,
     );
 
     let claimedEither = false;
@@ -474,6 +477,15 @@ export type CoachContext = {
   context: LineContext;
   user: { id: string; email: string };
   emailUnsubscribe: string;
+  /** Fragment bank inputs, null when the plan has the bank switched off or its facts failed to load. */
+  bank: CoachBankContext | null;
+};
+
+export type CoachBankContext = {
+  day: DayFacts;
+  /** The last 30 days of utterances, oldest first; the send loop appends as it composes. */
+  ledger: LedgerEntry[];
+  milestones: Set<string>;
 };
 
 /**
@@ -492,12 +504,14 @@ export async function buildCoachContext(
   const planId = plan.id;
   const todayDate = new Date(localDate + "T00:00:00Z");
   const weeklyAvailability = plan.weeklyAvailability as Record<string, number>;
-  void now;
 
-  const todayTasks: TodayTask[] = await db.planTask.findMany({
+  const todayTasks: TodayTaskRow[] = await db.planTask.findMany({
     where: { planId, date: todayDate },
     orderBy: { order: "asc" },
-    select: { id: true, kind: true, readingIds: true, estimatedMinutes: true, status: true, insertedBecause: true },
+    select: {
+      id: true, kind: true, readingIds: true, estimatedMinutes: true, status: true, insertedBecause: true,
+      actualMinutes: true, workMinutes: true, answerReviewMinutes: true, answerReviewDone: true, postponedFrom: true, step: true,
+    },
   });
 
   const readingIds = [...new Set(todayTasks.flatMap((t) => t.readingIds))];
@@ -528,7 +542,7 @@ export async function buildCoachContext(
   // to come out as having done nothing.
   const todayLogs = await db.studyLogEntry.findMany({
     where: { planId, date: { gte: todayDate, lt: addUTCDays(todayDate, 1) } },
-    select: { losId: true },
+    select: { losId: true, questionsAnswered: true, questionsCorrect: true, confidence: true, date: true, note: true, selfDeclared: true },
   });
   const loggedTodayCount = todayLogs.length;
   const extraLogged = Math.max(0, loggedTodayCount - taskCount);
@@ -573,8 +587,9 @@ export async function buildCoachContext(
   // Engine facts. A plan the engine cannot project (no catalog yet) reads as
   // on plan rather than stopping the coach.
   let facts: LadderFacts | null = null;
+  let projection: Projection | null = null;
   try {
-    const projection = await getProjection(planId, localDate);
+    projection = await getProjection(planId, localDate);
     facts = ladderFacts(projection, daysToExam, plan.belowPassAccepted);
   } catch (err) {
     console.error(`FUNC-coach: projection failed for plan ${planId}, coaching without engine facts`, err);
@@ -661,9 +676,10 @@ export async function buildCoachContext(
   // response all end the same way, with `weather` undefined and the untagged
   // copy carrying the day. Weather must never be able to stop an email.
   let weather: LineContext["weather"];
+  let observation: Observation | null = null;
   if (plan.latitude !== null && plan.longitude !== null) {
     try {
-      const observation = await observationFor(plan.latitude, plan.longitude, localDate);
+      observation = (await observationFor(plan.latitude, plan.longitude, localDate)) ?? null;
       if (observation) weather = weatherTags(observation);
     } catch {
       // observationFor already swallows its own failures; this is belt and
@@ -694,7 +710,235 @@ export async function buildCoachContext(
     midday: state.stage === "mock-window" && count === 4,
   });
 
-  return { slots, state, vars, mailData, context, user, emailUnsubscribe };
+  let bank: CoachBankContext | null = null;
+  if (coachBankEnabled(plan.tuning)) {
+    try {
+      bank = await loadBankContext({
+        plan, now, localDate, todayDate, state, vars, coveragePercent, projection, observation,
+        tasks: todayTasks, logs: todayLogs,
+      });
+    } catch (err) {
+      warnOnce(`facts:${planId}`, `FUNC-coach: fragment bank facts failed for plan ${planId}, using the old lines`, err);
+    }
+  }
+
+  return { slots, state, vars, mailData, context, user, emailUnsubscribe, bank };
+}
+
+// ---- fragment bank -----------------------------------------------------------
+
+const warned = new Set<string>();
+/** Logs a fallback once per process and reason, so a broken bank is visible without flooding the sweep. */
+function warnOnce(key: string, message: string, err?: unknown): void {
+  if (warned.has(key)) return;
+  warned.add(key);
+  console.error(message, err ?? "");
+}
+
+const LEDGER_LOAD_DAYS = 30;
+const FINISHED_STATUSES = ["done", "partial", "completed"];
+
+/** Minutes after local midnight of an instant in the plan's zone. */
+function localMinutes(instant: Date, timeZone: string): number {
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(instant);
+  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value ?? 0);
+  return get("hour") * 60 + get("minute");
+}
+
+type TodayTaskRow = TodayTask & {
+  actualMinutes: number | null; workMinutes: number | null; answerReviewMinutes: number | null;
+  answerReviewDone: boolean; postponedFrom: Date | null; step: number | null;
+};
+type TodayLogRow = { questionsAnswered: number; questionsCorrect: number; confidence: number; date: Date; note: string | null; selfDeclared: boolean };
+
+/** The reads behind the fact query: work, accuracy, mocks, streaks and the 30-day ledger. */
+async function loadBankContext(i: {
+  plan: Awaited<ReturnType<typeof db.studyPlan.findUniqueOrThrow>>;
+  now: Date;
+  localDate: string;
+  todayDate: Date;
+  state: ReturnType<typeof classify>;
+  vars: DialogueVars;
+  coveragePercent: number;
+  projection: Projection | null;
+  observation: Observation | null;
+  tasks: TodayTaskRow[];
+  logs: TodayLogRow[];
+}): Promise<CoachBankContext> {
+  const { plan, localDate, todayDate } = i;
+  const planId = plan.id;
+  const tz = plan.timeZone;
+  const weekAgo = addUTCDays(todayDate, -7);
+  const ledgerFrom = toISODate(addUTCDays(todayDate, -LEDGER_LOAD_DAYS));
+
+  const [priorLogs, studiedLogs, doneTasks, declarations, mock, postponed7d, reviewsOwed, utterances, milestones] = await Promise.all([
+    db.studyLogEntry.findMany({
+      where: { planId, selfDeclared: false, date: { gte: weekAgo, lt: todayDate } },
+      select: { questionsAnswered: true, questionsCorrect: true, date: true },
+    }),
+    db.studyLogEntry.findMany({ where: { planId, selfDeclared: false, date: { lt: addUTCDays(todayDate, 1) } }, select: { date: true } }),
+    db.planTask.findMany({ where: { planId, status: { in: FINISHED_STATUSES }, date: { lte: todayDate } }, select: { date: true } }),
+    db.stepDeclaration.findMany({
+      where: { planId, confidence: { not: null }, createdAt: { gte: todayDate, lt: addUTCDays(todayDate, 1) } },
+      select: { confidence: true },
+    }),
+    db.mockExam.findFirst({ where: { planId, date: { lt: addUTCDays(todayDate, 1) } }, orderBy: { date: "desc" }, select: { date: true, scorePercent: true } }),
+    db.planTask.count({ where: { planId, postponedFrom: { not: null }, date: { gte: addUTCDays(todayDate, -6), lte: todayDate } } }),
+    // Finished question work whose answers are still unreviewed: the reviews the engine still owes.
+    db.planTask.count({
+      where: {
+        planId, status: { in: FINISHED_STATUSES }, answerReviewDone: false, kind: { not: "answer-review" },
+        date: { gte: addUTCDays(todayDate, -LEDGER_LOAD_DAYS), lte: todayDate },
+        OR: [{ step: { in: [2, 4] } }, { kind: "questions" }],
+      },
+    }),
+    db.coachUtterance.findMany({ where: { planId, localDate: { gte: ledgerFrom, lte: localDate } }, orderBy: [{ localDate: "asc" }, { sendIndex: "asc" }] }),
+    db.coachMilestone.findMany({ where: { planId }, select: { fragmentId: true } }),
+  ]);
+
+  const logs = i.logs.filter((l) => !l.selfDeclared);
+  const schedule = parseSchedule(plan.coachSchedule);
+  const nudgeMinutes = schedule.nudge.hour * 60 + schedule.nudge.minute;
+
+  // Late sessions over the last three study days, today included.
+  const firstByDay = new Map<string, number>();
+  for (const l of [...priorLogs, ...logs]) {
+    const day = toISODate(l.date);
+    const m = localMinutes(l.date, tz);
+    firstByDay.set(day, Math.min(firstByDay.get(day) ?? Infinity, m));
+  }
+  const lastThree = [...firstByDay.keys()].sort().slice(-3);
+  const lateDaysOfLast3 = lastThree.filter((d) => firstByDay.get(d)! > nudgeMinutes).length;
+
+  const studied = new Set([...studiedLogs.map((l) => toISODate(l.date)), ...doneTasks.map((t) => toISODate(t.date))]);
+  const periods = parsePeriods(plan.availabilityPeriods);
+  const weekly = plan.weeklyAvailability as Record<string, number>;
+  const start = toISODate(plan.startDate);
+  const runFrom = toISODate(addUTCDays(todayDate, -400)) > start ? toISODate(addUTCDays(todayDate, -400)) : start;
+  const run = streakRun(studied, (iso) => hoursOn(iso, weekly, periods) > 0, localDate, runFrom);
+
+  const daily = i.projection?.daily ?? [];
+  const sum = (from: string, to: string) => {
+    const rows = daily.filter((d) => d.date >= from && d.date <= to);
+    return rows.length ? { plannedMin: rows.reduce((a, d) => a + d.plannedMin, 0), doneMin: rows.reduce((a, d) => a + d.doneMin, 0) } : null;
+  };
+  const monday = toISODate(addUTCDays(todayDate, -((todayDate.getUTCDay() + 6) % 7)));
+  const yesterday = toISODate(addUTCDays(todayDate, -1));
+  const windows = (i.projection?.sections ?? []).flatMap((s) => s.modules.flatMap((m) => m.windows));
+  const passedToday = windows.filter((w) => w.doneOn === localDate);
+
+  const day = buildDayFacts({
+    localDate,
+    latitude: plan.latitude,
+    city: plan.city,
+    observation: i.observation,
+    state: i.state,
+    coveragePercent: i.coveragePercent,
+    tasksToday: i.tasks.map((t) => ({
+      estimatedMinutes: t.estimatedMinutes, actualMinutes: t.actualMinutes, workMinutes: t.workMinutes,
+      answerReviewMinutes: t.answerReviewMinutes, answerReviewDone: t.answerReviewDone, status: t.status,
+      postponed: t.postponedFrom !== null, step: stepOf({ step: t.step, kind: t.kind }),
+    })),
+    postponed7d,
+    logsToday: logs.map((l) => ({
+      questionsAnswered: l.questionsAnswered, questionsCorrect: l.questionsCorrect, confidence: l.confidence,
+      localMinutes: localMinutes(l.date, tz), note: l.note,
+    })),
+    logsPrior7d: priorLogs,
+    declarationConfidenceToday: declarations.map((d) => d.confidence!),
+    reviewsOwed,
+    stepsPassedToday: passedToday.filter((w) => w.step >= 2).length,
+    readingsDoneToday: passedToday.filter((w) => w.step === 1).length,
+    week: sum(monday, localDate),
+    last3: sum(toISODate(addUTCDays(todayDate, -2)), localDate),
+    yesterday: sum(yesterday, yesterday),
+    latestMock: mock ? { daysAgo: Math.max(0, Math.round((todayDate.getTime() - startOfUTCDay(mock.date).getTime()) / MS_PER_DAY)), score: mock.scorePercent } : null,
+    streakRun: run,
+    lateDaysOfLast3,
+    nudgeMinutes,
+    coachTone: (plan.tuning as Record<string, unknown> | null)?.coachTone as string | undefined,
+    // name is greetingName(email) already; the raw email never reaches copy.
+    baseVars: { ...i.vars },
+  });
+
+  return {
+    day,
+    ledger: utterances.map((u) => ({
+      localDate: u.localDate, slot: u.slot, sendIndex: u.sendIndex, shape: u.shape,
+      fragmentIds: u.fragmentIds, mentions: u.mentions, textHash: u.textHash,
+    })),
+    milestones: new Set(milestones.map((m) => m.fragmentId)),
+  };
+}
+
+/**
+ * The bank's line for one slot, or null to use the old line system. A stored
+ * utterance for (plan, date, slot) is re-rendered from its fragment ids, so a
+ * retry says exactly what the first attempt said. With `persist`, a new
+ * composition is written before anything is sent.
+ */
+async function bankLine(
+  planId: string,
+  ctx: CoachContext,
+  localDate: string,
+  slot: Slot,
+  key: DialogueKey,
+  persist: boolean,
+): Promise<ComposedDialogue | null> {
+  if (!ctx.bank) return null;
+  const load = getCoachBank();
+  if (load.status !== "ok") {
+    warnOnce(`load:${load.reason}`, `FUNC-coach: fragment bank ${load.status} (${load.reason}), using the old lines`);
+    return null;
+  }
+  const { bank } = load;
+  const b = ctx.bank;
+  try {
+    const at = ctx.slots.findIndex((d) => d.slot === slot);
+    const today = b.ledger.filter((e) => e.localDate === localDate && e.slot !== slot);
+    const sendIndex = at >= 0 ? at : today.length;
+    const self = ctx.slots[at] ?? { hour: 12, minute: 0 };
+    const earlierEntry = today.filter((e) => e.sendIndex < sendIndex).pop();
+    const earlierSlot = earlierEntry ? ctx.slots.find((d) => d.slot === earlierEntry.slot) : undefined;
+    const { facts, vars } = slotFacts(b.day, {
+      key, slot, sendIndex, sendsToday: ctx.slots.length, hour: self.hour, minute: self.minute,
+      earlier: earlierSlot ? { hour: earlierSlot.hour, minute: earlierSlot.minute } : null,
+    });
+
+    // Preview reads it too, so it shows what was actually sent.
+    const stored = await db.coachUtterance.findUnique({ where: { planId_localDate_slot: { planId, localDate, slot } } });
+    if (stored) return renderStored(bank, stored.shape as Shape, stored.fragmentIds, vars);
+
+    const c = compose({
+      bank, facts, vars, ledger: b.ledger, localDate, milestonesUsed: b.milestones,
+      seed: seedFor({ planId, localDate, slot, sendIndex, bankVersion: bank.version }),
+    });
+    const line: ComposedDialogue = { subject: c.subject, opening: c.opening, pressure: c.pressure, close: c.close };
+    if (!persist) return line;
+
+    try {
+      await db.coachUtterance.create({
+        data: {
+          planId, localDate, slot, sendIndex, dialogueKey: key, shape: c.shape, fragmentIds: c.fragmentIds,
+          mentions: c.mentions, textHash: c.textHash, bankVersion: bank.version,
+        },
+      });
+    } catch (err) {
+      if (!isUniqueConstraintViolation(err)) throw err;
+      // A concurrent run wrote it first: say what it says.
+      const won = await db.coachUtterance.findUniqueOrThrow({ where: { planId_localDate_slot: { planId, localDate, slot } } });
+      return renderStored(bank, won.shape as Shape, won.fragmentIds, vars);
+    }
+    if (c.milestoneIds.length) {
+      await db.coachMilestone.createMany({ data: c.milestoneIds.map((fragmentId) => ({ planId, fragmentId, localDate })), skipDuplicates: true });
+      for (const m of c.milestoneIds) b.milestones.add(m);
+    }
+    b.ledger.push({ localDate, slot, sendIndex, shape: c.shape, fragmentIds: c.fragmentIds, mentions: c.mentions, textHash: c.textHash });
+    return line;
+  } catch (err) {
+    warnOnce(`compose:${planId}:${(err as Error).message}`, `FUNC-coach: fragment bank failed for plan ${planId} ${slot}, using the old lines`, err);
+    return null;
+  }
 }
 
 export type CoachPreview = {
@@ -744,6 +988,8 @@ export async function previewCoach(
   };
   if (key === null) return { daySlots: daySlotList, slot, key, state, message: null };
 
-  const rendered = renderCoachMail(key, built.vars, built.mailData, localDate, built.context, "coach-preview");
+  // A slot preview shows the bank's line (stored if already sent, else composed without writing it).
+  const composed = slot ? await bankLine(planId, built, localDate, slot, key, false) : null;
+  const rendered = renderCoachMail(key, built.vars, built.mailData, localDate, built.context, "coach-preview", composed ?? undefined);
   return { daySlots: daySlotList, slot, key, state, message: rendered };
 }
