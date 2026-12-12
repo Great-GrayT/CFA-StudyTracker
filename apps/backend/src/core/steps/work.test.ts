@@ -93,6 +93,13 @@ describe("remainingWork", () => {
     expect(w.some((i) => i.step === 2 && i.kind === "questions")).toBe(false);
   });
 
+  it("the owed review item carries the day it may start", () => {
+    const w = work([mod([bank("uw", 200)])], [
+      task({ kind: "questions", step: 2, date: "2026-01-05", minutes: 90, answered: 30, correct: 27, answerReviewDone: false }),
+    ]);
+    expect(w.find((i) => i.extraReason === "answer-review-owed")!.notBefore).toBe("2026-01-06");
+  });
+
   it("an exemption puts a review before the fresh round", () => {
     const w = work([mod([bank("uw", 500)])], [
       task({ kind: "questions", step: 2, minutes: 180, answered: 60, correct: 40, packageSlug: "uw" }),

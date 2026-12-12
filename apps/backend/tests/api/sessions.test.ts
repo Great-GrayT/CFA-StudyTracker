@@ -125,4 +125,63 @@ describe("POST /api/plans/:id/sessions", () => {
     expect(logs.reduce((n, l) => n + l.questionsAnswered, 0)).toBe(2);
     expect((await post(user, planId, { ...base(reading.id), questionNumbers: [0] })).status).toBe(400);
   });
+
+  test("the review answer is stored on an off-plan question session", async () => {
+    const { planId, user, reading } = await setup();
+    const q = { ...base(reading.id), kind: "questions", questionsAnswered: 10, questionsCorrect: 8 };
+    const a = await readJson(await post(user, planId, { ...q, answerReviewDone: true, answerReviewMinutes: 12 }));
+    expect(await db.planTask.findUniqueOrThrow({ where: { id: a.task.id } })).toMatchObject({ answerReviewDone: true, answerReviewMinutes: 12 });
+    const b = await readJson(await post(user, planId, { ...q, minutes: 40, answerReviewDone: false }));
+    expect((await db.planTask.findUniqueOrThrow({ where: { id: b.task.id } })).answerReviewDone).toBe(false);
+  });
+
+  describe("duplicate guard", () => {
+    const qs = (readingId: string) => ({ ...base(readingId), kind: "questions", questionsAnswered: 20, questionsCorrect: 15 });
+
+    test("the same session twice is a 409 naming the first, unless confirmed", async () => {
+      const { planId, user, reading } = await setup();
+      const first = await readJson(await post(user, planId, qs(reading.id)));
+      const res = await post(user, planId, qs(reading.id));
+      expect(res.status).toBe(409);
+      const body = await readJson(res);
+      expect(body.duplicateOf).toMatchObject({ id: first.task.id, offPlan: true });
+      expect(Number.isNaN(Date.parse(body.duplicateOf.recordedAt))).toBe(false);
+      expect(await db.planTask.count({ where: { planId, insertedBecause: "off-plan" } })).toBe(1);
+
+      expect((await post(user, planId, { ...qs(reading.id), confirmDuplicate: true })).status).toBe(201);
+      expect(await db.planTask.count({ where: { planId, insertedBecause: "off-plan" } })).toBe(2);
+    });
+
+    test.each([
+      ["minutes", { minutes: 36 }],
+      ["questions answered", { questionsAnswered: 21 }],
+      ["questions correct", { questionsCorrect: 14 }],
+      ["kind", { kind: "eocq" }],
+      ["date", { date: "2027-01-04" }],
+    ])("a different %s is not a duplicate", async (_l, patch) => {
+      const { planId, user, reading } = await setup();
+      await post(user, planId, qs(reading.id));
+      expect((await post(user, planId, { ...qs(reading.id), ...patch })).status).toBe(201);
+    });
+
+    test("an off-plan record repeating one already settled on a planned task is caught", async () => {
+      const { planId, user, reading } = await setup();
+      const cell = await db.planTask.create({
+        data: { planId, date: new Date("2027-01-05T00:00:00Z"), order: 0, kind: "questions", readingIds: [reading.id], estimatedMinutes: 35 },
+      });
+      expect((await post(user, planId, { ...qs(reading.id), taskId: cell.id })).status).toBe(201);
+      const res = await post(user, planId, qs(reading.id));
+      expect(res.status).toBe(409);
+      expect((await readJson(res)).duplicateOf).toMatchObject({ id: cell.id, offPlan: false });
+    });
+
+    test("re-recording the same planned task is not a duplicate of itself", async () => {
+      const { planId, user, reading } = await setup();
+      const cell = await db.planTask.create({
+        data: { planId, date: new Date("2027-01-05T00:00:00Z"), order: 0, kind: "questions", readingIds: [reading.id], estimatedMinutes: 35 },
+      });
+      expect((await post(user, planId, { ...qs(reading.id), taskId: cell.id })).status).toBe(201);
+      expect((await post(user, planId, { ...qs(reading.id), taskId: cell.id })).status).toBe(201);
+    });
+  });
 });

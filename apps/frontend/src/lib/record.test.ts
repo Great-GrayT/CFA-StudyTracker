@@ -170,3 +170,56 @@ test("the part picker names its package", () => {
   expect(partLegend({ name: "Mark Meldrum" })).toBe("Which video (Mark Meldrum)");
   expect(partLegend(undefined)).toBe("Which video");
 });
+
+import { ApiError } from "./api";
+import {
+  duplicateMessage,
+  duplicateOf,
+  markReviewedPayload,
+  needsAnswerReview,
+  reviewHint,
+  reviewPayload,
+} from "./record";
+
+test("a question record must say whether the answers were reviewed", () => {
+  expect(reviewHint(true, null)).toBe("Choose whether you reviewed the answers to record this.");
+  expect(reviewHint(true, "yes")).toBeNull();
+  expect(reviewHint(true, "later")).toBeNull();
+  // Reads and reviews have no answers to review.
+  expect(reviewHint(false, null)).toBeNull();
+});
+
+test("the review choice maps to the flag, minutes only when reviewed", () => {
+  expect(reviewPayload(true, "yes", "12")).toEqual({ answerReviewDone: true, answerReviewMinutes: 12 });
+  expect(reviewPayload(true, "yes", "")).toEqual({ answerReviewDone: true });
+  expect(reviewPayload(true, "later", "12")).toEqual({ answerReviewDone: false });
+  expect(reviewPayload(false, "yes", "12")).toEqual({});
+  expect(reviewPayload(true, null, "")).toEqual({});
+});
+
+test("a 409 with a duplicate is read from the error, anything else is not", () => {
+  const dup = { id: "t1", recordedAt: "2026-11-15T22:34:00.000Z", offPlan: true };
+  expect(duplicateOf(new ApiError(409, "x", { duplicateOf: dup }))).toEqual(dup);
+  expect(duplicateOf(new ApiError(409, "x", { error: "y" }))).toBeNull();
+  expect(duplicateOf(new ApiError(400, "x", { duplicateOf: dup }))).toBeNull();
+  expect(duplicateOf(new Error("x"))).toBeNull();
+});
+
+test("the duplicate prompt names the time of the first record", () => {
+  const dup = { id: "t1", recordedAt: "2026-11-15T22:34:00.000Z", offPlan: false };
+  expect(duplicateMessage(dup, "UTC")).toBe("This looks like the same session you recorded at 22:34. Record it again?");
+});
+
+test("only a recorded question task with its review outstanding offers the clear button", () => {
+  const rec = { type: "task" as const, kind: "questions", status: "done" as const, answerReviewDone: false };
+  expect(needsAnswerReview(rec)).toBe(true);
+  expect(needsAnswerReview({ ...rec, kind: "eocq", status: "partial" })).toBe(true);
+  expect(needsAnswerReview({ ...rec, answerReviewDone: true })).toBe(false);
+  expect(needsAnswerReview({ ...rec, kind: "read" })).toBe(false);
+  expect(needsAnswerReview({ ...rec, kind: "answer-review" })).toBe(false);
+});
+
+test("marking reviewed sends only the flag and optional minutes", () => {
+  expect(markReviewedPayload("")).toEqual({ answerReviewDone: true });
+  expect(markReviewedPayload("15")).toEqual({ answerReviewDone: true, answerReviewMinutes: 15 });
+});

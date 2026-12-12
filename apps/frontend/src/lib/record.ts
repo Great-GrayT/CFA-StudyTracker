@@ -1,3 +1,4 @@
+import { ApiError } from "./api";
 import type { SessionKind } from "./hooks";
 import type { DeclarationItem, StepNo } from "./types";
 
@@ -169,4 +170,52 @@ export function packageForPart(owner: { id: string } | undefined, packageEditedA
 /** The part picker's label, naming the package its parts come from. */
 export function partLegend(owner: { name: string } | undefined): string {
   return owner ? `Which video (${owner.name})` : "Which video";
+}
+
+// ---- Answer review choice, duplicate warning, clearing a review later -----------------------
+
+/** "Did you review the answers?" has no default: a silent "no" is how reviews stayed owed forever. */
+export type ReviewChoice = "yes" | "later";
+
+/** The inline reason the record buttons are off while a question record has no choice. */
+export function reviewHint(asksQuestions: boolean, choice: ReviewChoice | null): string | null {
+  return asksQuestions && choice === null ? "Choose whether you reviewed the answers to record this." : null;
+}
+
+/** Later owes the review (it lands in tomorrow's plan); minutes count only when reviewed. */
+export function reviewPayload(
+  asksQuestions: boolean,
+  choice: ReviewChoice | null,
+  minutes: string,
+): { answerReviewDone?: boolean; answerReviewMinutes?: number } {
+  if (!asksQuestions || choice === null) return {};
+  if (choice === "later") return { answerReviewDone: false };
+  return { answerReviewDone: true, ...(minutes !== "" ? { answerReviewMinutes: Number(minutes) } : {}) };
+}
+
+export type DuplicateInfo = { id: string; recordedAt: string; offPlan: boolean };
+
+/** The earlier record a 409 names, or null for any other failure. */
+export function duplicateOf(err: unknown): DuplicateInfo | null {
+  if (!(err instanceof ApiError) || err.status !== 409) return null;
+  const dup = (err.body as { duplicateOf?: DuplicateInfo } | undefined)?.duplicateOf;
+  return dup && typeof dup.recordedAt === "string" ? dup : null;
+}
+
+/** Clock time of the earlier record; the zone is a parameter so tests do not depend on the machine. */
+export function duplicateMessage(dup: DuplicateInfo, timeZone?: string): string {
+  const at = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone })
+    .format(new Date(dup.recordedAt));
+  return `This looks like the same session you recorded at ${at}. Record it again?`;
+}
+
+/** A recorded question task whose answer review is still owed. */
+export function needsAnswerReview(rec: { type: string; kind?: string; status?: string; answerReviewDone?: boolean }): boolean {
+  return rec.type === "task" && (rec.kind === "questions" || rec.kind === "eocq")
+    && (rec.status === "done" || rec.status === "partial") && rec.answerReviewDone === false;
+}
+
+/** Body of the review-only PATCH: the flag and optional minutes, nothing else. */
+export function markReviewedPayload(minutes: string): { answerReviewDone: true; answerReviewMinutes?: number } {
+  return { answerReviewDone: true, ...(minutes !== "" ? { answerReviewMinutes: Number(minutes) } : {}) };
 }

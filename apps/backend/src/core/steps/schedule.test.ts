@@ -32,6 +32,13 @@ describe("schedule", () => {
     }
   });
 
+  it("notBefore keeps an item off earlier days", () => {
+    const r = schedule(base({ work: [item({ minutes: 60, notBefore: "2026-01-02", extraReason: "answer-review-owed" })] }));
+    expect(r.unplaced).toEqual([]);
+    expect(r.tasks.every((t) => t.date >= "2026-01-02")).toBe(true);
+    expect(r.tasks.length).toBeGreaterThan(0);
+  });
+
   it("respects after: dependent never starts before predecessor finishes", () => {
     const a = item({ minutes: 300, id: "A" });
     const b = item({ minutes: 100, id: "B", after: ["A"], step: 2, kind: "questions" });

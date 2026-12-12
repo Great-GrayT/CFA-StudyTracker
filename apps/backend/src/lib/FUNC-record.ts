@@ -7,6 +7,7 @@
 // two can never disagree about what was studied.
 import type { Prisma } from "@prisma/client";
 import { spread } from "../core/spread";
+import { OFF_PLAN } from "../core/task-credit";
 
 export type RecordInput = {
   status: "done" | "partial" | "pending";
@@ -21,6 +22,47 @@ export type RecordInput = {
 };
 
 type Tx = Prisma.TransactionClient;
+
+export type DuplicateOf = { id: string; recordedAt: string; offPlan: boolean };
+
+// Reading kinds are logged as notes or video off plan and as "read" on plan; they are one thing here.
+const kindGroup = (k: string) => (k === "read" || k === "content-notes" || k === "content-video" ? "read" : k);
+
+/**
+ * A record already on the plan that says the same thing as one about to be saved: same day,
+ * module(s), kind, counts and minutes. Counts are compared as stored (spread over outcomes, so
+ * none when a module has no outcomes). Returns the latest match, or null.
+ */
+export async function findDuplicateRecord(
+  tx: { planTask: Tx["planTask"]; lOS: Tx["lOS"] },
+  p: {
+    planId: string; date: Date; readingIds: string[]; kind: string; minutes: number;
+    answered: number; correct: number; excludeId?: string;
+  },
+): Promise<DuplicateOf | null> {
+  const same = await tx.planTask.findMany({
+    where: {
+      planId: p.planId, date: p.date, status: { in: ["done", "partial"] }, actualMinutes: p.minutes,
+      ...(p.excludeId ? { id: { not: p.excludeId } } : {}),
+    },
+    include: { logs: { select: { questionsAnswered: true, questionsCorrect: true, updatedAt: true } } },
+  });
+  const los = await tx.lOS.count({ where: { readingId: { in: p.readingIds } } });
+  const want = [...p.readingIds].sort().join();
+  const answered = los > 0 ? p.answered : 0;
+  const correct = los > 0 ? Math.min(p.correct, p.answered) : 0;
+  const hits = same
+    .filter((t) => kindGroup(t.kind) === kindGroup(p.kind) && [...t.readingIds].sort().join() === want
+      && t.logs.reduce((a, l) => a + l.questionsAnswered, 0) === answered
+      && t.logs.reduce((a, l) => a + l.questionsCorrect, 0) === correct)
+    .map((t) => ({
+      id: t.id, offPlan: t.insertedBecause === OFF_PLAN,
+      at: t.logs.reduce((a, l) => (l.updatedAt > a ? l.updatedAt : a), t.updatedAt),
+    }))
+    .sort((a, b) => b.at.getTime() - a.at.getTime());
+  const top = hits[0];
+  return top ? { id: top.id, recordedAt: top.at.toISOString(), offPlan: top.offPlan } : null;
+}
 
 /**
  * Applies a record to a task inside the caller's transaction. A task owns its

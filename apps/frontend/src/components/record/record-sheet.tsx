@@ -22,7 +22,22 @@ import { useIsMobile } from "@/hooks/ui/use-mobile";
 import { cn } from "@/lib/utils";
 import { PART_LABELS } from "@/lib/today";
 import { minutesLabel } from "@/components/day-plan";
-import { effectiveAnswered, packageForPart, partLegend, questionNumbersPayload, questionsError, resolvePreset, taskMatchesKind, taskQuestionCount } from "@/lib/record";
+import {
+  duplicateMessage,
+  duplicateOf,
+  effectiveAnswered,
+  packageForPart,
+  partLegend,
+  questionNumbersPayload,
+  questionsError,
+  resolvePreset,
+  reviewHint,
+  reviewPayload,
+  taskMatchesKind,
+  taskQuestionCount,
+  type DuplicateInfo,
+  type ReviewChoice,
+} from "@/lib/record";
 import { parseQuestionNumbers } from "@/lib/question-numbers";
 import { useOnline } from "@/hooks/use-online";
 import { useUndoRecord } from "./use-undo-record";
@@ -50,6 +65,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { DatePicker } from "@/components/ui/date-picker";
 import { Label } from "@/components/ui/label";
@@ -122,7 +138,10 @@ export function RecordSheet({
   const [note, setNote] = useState("");
   const [attach, setAttach] = useState(true);
   const [finished, setFinished] = useState(true);
-  const [reviewed, setReviewed] = useState(false);
+  const [reviewChoice, setReviewChoice] = useState<ReviewChoice | null>(null);
+  const [dup, setDup] = useState<{ info: DuplicateInfo; andNext: boolean } | null>(null);
+  // A ref, not state: a second click lands before the first render disables the buttons.
+  const inFlight = useRef(false);
   const [reviewMinutes, setReviewMinutes] = useState("");
   const [error, setError] = useState<string | null>(null);
 
@@ -232,7 +251,7 @@ export function RecordSheet({
   useEffect(() => {
     setAttach(true);
     setFinished(true);
-    setReviewed(false);
+    setReviewChoice(null);
     setReviewMinutes("");
     if (matchedTask) {
       setMinutes((m) => m || String(matchedTask.estimatedMinutes));
@@ -257,17 +276,21 @@ export function RecordSheet({
   const questionsMsg =
     asksQuestions && (knownCount !== null || answeredEff !== "" || correct !== "") ? questionsError(answeredEff, correct) : null;
   const reviewMinutesNum = Number(reviewMinutes);
+  const reviewed = reviewChoice === "yes";
+  const reviewMissing = reviewHint(asksQuestions, reviewChoice);
   const reviewMinutesValid = !reviewed || reviewMinutes === "" || (Number.isInteger(reviewMinutesNum) && reviewMinutesNum >= 1 && reviewMinutesNum <= 600);
   const packageName = [...packageOptions.onPlan, ...packageOptions.rest].find((p) => p.id === packageId)?.name;
   const busy = createSession.isPending || submitTask.isPending;
   const numbersMsg = asksQuestions ? parsedNumbers.error : null;
-  const ready = !!readingId && minutesValid && !questionsMsg && !numbersMsg && reviewMinutesValid;
+  const ready = !!readingId && minutesValid && !questionsMsg && !numbersMsg && reviewMinutesValid && !reviewMissing;
 
   function undo(taskId: string) {
     void undoRecord.undo(taskId);
   }
 
-  async function submit(andNext: boolean) {
+  async function submit(andNext: boolean, confirmDuplicate = false) {
+    if (inFlight.current) return;
+    if (reviewMissing) return setError(reviewMissing);
     if (!readingId) return setError("Choose a section and module first.");
     if (!minutesValid) return setError("Enter whole minutes between 1 and 600.");
     if (questionsMsg) return setError(questionsMsg);
@@ -275,6 +298,9 @@ export function RecordSheet({
     if (!reviewMinutesValid) return setError("Enter whole minutes for the answer review.");
     setError(null);
     const taskId = recordsTask ? matchedTask!.id : undefined;
+    const review = reviewPayload(asksQuestions, reviewChoice, reviewMinutes);
+    const again = confirmDuplicate ? { confirmDuplicate: true } : {};
+    inFlight.current = true;
     try {
       if (taskId) {
         // Planned work goes through the task, which carries the answer review.
@@ -284,8 +310,8 @@ export function RecordSheet({
           actualMinutes: minutesNum,
           confidence,
           ...(asksQuestions ? { questionsAnswered: answeredNum, questionsCorrect: correctNum, ...questionNumbersPayload(parsedNumbers.numbers) } : {}),
-          ...(asksQuestions ? { answerReviewDone: reviewed } : {}),
-          ...(asksQuestions && reviewed && reviewMinutes !== "" ? { answerReviewMinutes: reviewMinutesNum } : {}),
+          ...review,
+          ...again,
           ...(note.trim() ? { note: note.trim() } : {}),
         } as TaskSubmission & { taskId: string });
       } else await createSession.mutateAsync({
@@ -297,8 +323,11 @@ export function RecordSheet({
         ...(effectivePart ? { part: effectivePart } : {}),
         ...(packageId ? { packageId } : {}),
         ...(asksQuestions ? { questionsAnswered: answeredNum, questionsCorrect: correctNum, ...questionNumbersPayload(parsedNumbers.numbers) } : {}),
+        ...review,
+        ...again,
         ...(note.trim() ? { note: note.trim() } : {}),
       } as SessionInput);
+      setDup(null);
       // Off-plan records have no Undo: they are deleted from the journal instead.
       toast.success("Recorded", {
         description: taskId ? "Settled against your plan." : "Added off plan. Your plan is updated around it.",
@@ -310,7 +339,7 @@ export function RecordSheet({
       setAnswered("");
       setCorrect("");
       setNumbersText("");
-      setReviewed(false);
+      setReviewChoice(null);
       setReviewMinutes("");
       setNote("");
       if (andNext) {
@@ -321,7 +350,11 @@ export function RecordSheet({
         onOpenChange(false);
       }
     } catch (err) {
-      setError(err instanceof ApiError ? err.message : "Could not save that. Nothing was recorded.");
+      const twin = duplicateOf(err);
+      if (twin) setDup({ info: twin, andNext });
+      else setError(err instanceof ApiError ? err.message : "Could not save that. Nothing was recorded.");
+    } finally {
+      inFlight.current = false;
     }
   }
 
@@ -598,22 +631,25 @@ export function RecordSheet({
                 {questionsMsg}
               </p>
             ) : null}
-            {recordsTask ? (
-              <div className="space-y-2 pt-1">
-                <div className="flex items-start gap-3">
-                  <Checkbox
-                    id="record-reviewed"
-                    className="mt-0.5"
-                    checked={reviewed}
-                    onCheckedChange={(v) => setReviewed(v === true)}
-                  />
-                  <Label htmlFor="record-reviewed" className="leading-snug font-normal">
-                    Reviewed the answers
+            {/* Required and unset on purpose: a silent default left reviews owed for good. */}
+            <fieldset className="space-y-2 pt-1">
+              <legend className="mb-1.5 text-[13px] font-medium">Did you review the answers?</legend>
+              <RadioGroup
+                aria-label="Did you review the answers?"
+                aria-describedby="record-review-help"
+                value={reviewChoice ?? ""}
+                onValueChange={(v) => setReviewChoice(v as ReviewChoice)}
+                className="grid gap-2"
+              >
+                <div className="flex items-center gap-2">
+                  <RadioGroupItem id="record-review-yes" value="yes" />
+                  <Label htmlFor="record-review-yes" className="font-normal">
+                    Yes, reviewed
                   </Label>
                 </div>
                 {reviewed ? (
                   <div className="pl-7">
-                    <Field label="Minutes on the review" id="record-review-minutes">
+                    <Field label="Minutes on the review (optional)" id="record-review-minutes">
                       <Input
                         id="record-review-minutes"
                         type="number"
@@ -628,8 +664,22 @@ export function RecordSheet({
                     </Field>
                   </div>
                 ) : null}
-              </div>
-            ) : null}
+                <div className="flex items-center gap-2">
+                  <RadioGroupItem id="record-review-later" value="later" />
+                  <Label htmlFor="record-review-later" className="font-normal">
+                    Later
+                  </Label>
+                </div>
+              </RadioGroup>
+              <p
+                id="record-review-help"
+                className={cn("text-[13px]", reviewMissing ? "text-alarm-ink" : "text-muted-foreground")}
+                aria-live="polite"
+              >
+                {reviewMissing ??
+                  (reviewChoice === "later" ? "An answer review is added to tomorrow's plan." : "")}
+              </p>
+            </fieldset>
             {/* Live, so the review flag is never a surprise after saving. */}
             {accuracy !== null ? (
               <p
@@ -743,6 +793,27 @@ export function RecordSheet({
     </>
   );
 
+  const dupDialog = (
+    <Dialog open={!!dup} onOpenChange={(o) => !o && setDup(null)}>
+      <DialogContent className="gap-5 sm:max-w-md">
+        <DialogHeader className="text-left sm:text-left">
+          <DialogTitle className="text-[18px] font-semibold">Record it again?</DialogTitle>
+          <DialogDescription className="text-[13px] leading-relaxed">
+            {dup ? duplicateMessage(dup.info) : ""}
+          </DialogDescription>
+        </DialogHeader>
+        <DialogFooter className="sm:justify-end">
+          <Button type="button" variant="outline" onClick={() => setDup(null)}>
+            Cancel
+          </Button>
+          <Button type="button" disabled={busy} onClick={() => dup && void submit(dup.andNext, true)}>
+            Record anyway
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+
   const description = "Section, module and minutes are required. A matching planned cell can be settled.";
 
   if (isMobile) {
@@ -758,6 +829,7 @@ export function RecordSheet({
             {actions}
           </DrawerFooter>
         </DrawerContent>
+        {dupDialog}
       </Drawer>
     );
   }
@@ -772,6 +844,7 @@ export function RecordSheet({
         {body}
         <SheetFooter className="border-border flex-row justify-end border-t px-5 py-3">{actions}</SheetFooter>
       </SheetContent>
+      {dupDialog}
     </Sheet>
   );
 }

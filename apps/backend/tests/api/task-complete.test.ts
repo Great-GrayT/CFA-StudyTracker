@@ -276,6 +276,105 @@ describe("answer review on a questions task", () => {
     expect([undone.actualMinutes, undone.answerReviewMinutes]).toEqual([null, null]);
   });
 
+  test("a deferred review is planned for tomorrow, not today", async () => {
+    const { planId, user, task } = await questionTask();
+    await patch(user, planId, task.id, {
+      status: "done", confidence: 3, questionsAnswered: 20, questionsCorrect: 16, answerReviewDone: false,
+    });
+    const extras = await db.planTask.findMany({ where: { planId, extraReason: "answer-review-owed" } });
+    expect(extras.length).toBeGreaterThan(0);
+    expect(extras.every((e) => e.date.toISOString().slice(0, 10) >= "2027-01-05")).toBe(true);
+  });
+
+  test("recording the owed answer review task clears the debt", async () => {
+    const { planId, user, task } = await questionTask();
+    await patch(user, planId, task.id, {
+      status: "done", confidence: 3, questionsAnswered: 20, questionsCorrect: 16, answerReviewDone: false,
+    });
+    const owed = await db.planTask.findFirstOrThrow({ where: { planId, extraReason: "answer-review-owed" }, orderBy: { date: "asc" } });
+    vi.setSystemTime(new Date(`${owed.date.toISOString().slice(0, 10)}T15:00:00Z`));
+    expect((await patch(user, planId, owed.id, { status: "done", confidence: 3, actualMinutes: 10 })).status).toBe(200);
+    expect(await db.planTask.count({ where: { planId, extraReason: "answer-review-owed", status: "pending" } })).toBe(0);
+  });
+
+  describe("marking answers reviewed afterwards", () => {
+    async function deferred() {
+      const ctx = await questionTask();
+      await patch(ctx.user, ctx.planId, ctx.task.id, {
+        status: "done", confidence: 3, questionsAnswered: 20, questionsCorrect: 16, actualMinutes: 55,
+        answerReviewDone: false, note: "kept",
+      });
+      return ctx;
+    }
+
+    test("the flag alone clears the review and leaves the rest of the record alone", async () => {
+      const { planId, user, task } = await deferred();
+      const logsBefore = await db.studyLogEntry.findMany({ where: { taskId: task.id }, orderBy: { id: "asc" } });
+      const res = await patch(user, planId, task.id, { answerReviewDone: true, answerReviewMinutes: 12 });
+      expect(res.status).toBe(200);
+      const row = await db.planTask.findUniqueOrThrow({ where: { id: task.id } });
+      expect(row).toMatchObject({ status: "done", actualMinutes: 55, answerReviewDone: true, answerReviewMinutes: 12 });
+      const logsAfter = await db.studyLogEntry.findMany({ where: { taskId: task.id }, orderBy: { id: "asc" } });
+      expect(logsAfter.map((l) => [l.id, l.confidence, l.questionsAnswered, l.questionsCorrect, l.note]))
+        .toEqual(logsBefore.map((l) => [l.id, l.confidence, l.questionsAnswered, l.questionsCorrect, l.note]));
+      expect(await db.planTask.count({ where: { planId, extraReason: "answer-review-owed" } })).toBe(0);
+    });
+
+    test("minutes are optional", async () => {
+      const { planId, user, task } = await deferred();
+      expect((await patch(user, planId, task.id, { answerReviewDone: true })).status).toBe(200);
+      const row = await db.planTask.findUniqueOrThrow({ where: { id: task.id } });
+      expect(row).toMatchObject({ answerReviewDone: true, answerReviewMinutes: null, actualMinutes: 55 });
+    });
+
+    test("a task that was never recorded is refused", async () => {
+      const { planId, user, task } = await questionTask();
+      expect((await patch(user, planId, task.id, { answerReviewDone: true })).status).toBe(400);
+    });
+
+    test("false alone is not a review-only edit", async () => {
+      const { planId, user, task } = await deferred();
+      expect((await patch(user, planId, task.id, { answerReviewDone: false })).status).toBe(400);
+    });
+  });
+
+  describe("duplicate guard", () => {
+    async function twin() {
+      const ctx = await questionTask();
+      // Counts are stored per outcome, so the reading needs some to tell sessions apart.
+      for (const order of [1, 2]) await db.lOS.create({ data: { readingId: ctx.task.readingIds[0]!, text: `Outcome ${order}`, order } });
+      const copy = await db.planTask.create({
+        data: {
+          planId: ctx.planId, date: ctx.task.date, order: 50, kind: "questions", step: 2, round: 1,
+          readingIds: ctx.task.readingIds, estimatedMinutes: 60,
+        },
+      });
+      const body = { status: "done", confidence: 3, questionsAnswered: 20, questionsCorrect: 16, actualMinutes: 55, answerReviewDone: true };
+      expect((await patch(ctx.user, ctx.planId, copy.id, body)).status).toBe(200);
+      const target = await db.planTask.create({
+        data: {
+          planId: ctx.planId, date: ctx.task.date, order: 51, kind: "questions", step: 2, round: 1,
+          readingIds: ctx.task.readingIds, estimatedMinutes: 60,
+        },
+      });
+      return { ...ctx, copy, target, body };
+    }
+
+    test("an identical first record on another task is a 409, and goes through when confirmed", async () => {
+      const { planId, user, copy, target, body } = await twin();
+      const res = await patch(user, planId, target.id, body);
+      expect(res.status).toBe(409);
+      expect((await readJson(res)).duplicateOf).toMatchObject({ id: copy.id, offPlan: false });
+      expect((await db.planTask.findUniqueOrThrow({ where: { id: target.id } })).status).toBe("pending");
+      expect((await patch(user, planId, target.id, { ...body, confirmDuplicate: true })).status).toBe(200);
+    });
+
+    test("different numbers are not a duplicate", async () => {
+      const { planId, user, target, body } = await twin();
+      expect((await patch(user, planId, target.id, { ...body, questionsCorrect: 15 })).status).toBe(200);
+    });
+  });
+
   test("more correct than answered is a 400", async () => {
     const { planId, user, task } = await questionTask();
     const res = await patch(user, planId, task.id, {

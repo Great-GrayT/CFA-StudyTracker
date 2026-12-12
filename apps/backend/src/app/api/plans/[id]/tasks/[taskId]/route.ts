@@ -5,8 +5,8 @@
 import { db } from "../../../../../../lib/db";
 import { requireUser } from "../../../../../../lib/FUNC-auth";
 import { generateHorizon } from "../../../../../../lib/FUNC-schedule";
-import { submitTaskSchema } from "../../../../../../lib/validation";
-import { recordTask } from "../../../../../../lib/FUNC-record";
+import { answerReviewOnlySchema, submitTaskSchema } from "../../../../../../lib/validation";
+import { findDuplicateRecord, recordTask } from "../../../../../../lib/FUNC-record";
 import { OFF_PLAN } from "../../../../../../core/task-credit";
 
 function idsFromUrl(req: Request): { planId: string; taskId: string } {
@@ -36,7 +36,11 @@ export async function PATCH(req: Request): Promise<Response> {
     return Response.json({ error: "Not found" }, { status: 404 });
   }
 
-  const parsed = submitTaskSchema.safeParse(await req.json().catch(() => null));
+  const raw = await req.json().catch(() => null);
+  const reviewOnly = answerReviewOnlySchema.safeParse(raw);
+  if (reviewOnly.success) return markReviewed(plan, task, reviewOnly.data.answerReviewMinutes);
+
+  const parsed = submitTaskSchema.safeParse(raw);
   if (!parsed.success) {
     return Response.json({ error: "Invalid request body", issues: parsed.error.issues }, { status: 400 });
   }
@@ -47,7 +51,7 @@ export async function PATCH(req: Request): Promise<Response> {
     return Response.json({ error: "A task cannot be submitted before its day" }, { status: 400 });
   }
 
-  const { date, packageId, ...record } = parsed.data;
+  const { date, packageId, confirmDuplicate, ...record } = parsed.data;
   if ((date !== undefined || packageId !== undefined) && record.status === "pending") {
     return Response.json({ error: "Date and package apply to recorded tasks only" }, { status: 400 });
   }
@@ -56,6 +60,22 @@ export async function PATCH(req: Request): Promise<Response> {
   }
   if (packageId !== undefined && !(await db.planPackage.findFirst({ where: { planId, packageId } }))) {
     return Response.json({ error: "Not one of this plan's packages" }, { status: 400 });
+  }
+
+  // Only a first record is guarded: editing one that is already saved must not trip on its twin.
+  if (record.status !== "pending" && task.status === "pending" && !confirmDuplicate) {
+    const dup = await findDuplicateRecord(db, {
+      planId, date: new Date(`${date ?? task.date.toISOString().slice(0, 10)}T00:00:00Z`),
+      readingIds: task.readingIds, kind: task.kind, minutes: record.actualMinutes ?? task.estimatedMinutes,
+      answered: record.questionsAnswered ?? new Set(record.questionNumbers ?? []).size,
+      correct: record.questionsCorrect ?? 0, excludeId: task.id,
+    });
+    if (dup) {
+      return Response.json(
+        { error: "This looks like a session you already recorded. Record it again?", duplicateOf: dup },
+        { status: 409 },
+      );
+    }
   }
 
   const updated = await db.$transaction(async (tx) => {
@@ -88,6 +108,33 @@ export async function PATCH(req: Request): Promise<Response> {
     console.error(`tasks: could not regenerate plan ${planId} after a submission`, err);
   }
 
+  return Response.json({
+    task: { id: updated.id, status: updated.status, actualMinutes: updated.actualMinutes },
+  });
+}
+
+/** Clears the owed answer review of a recorded task and nothing else, then replans. */
+async function markReviewed(
+  plan: { id: string; timeZone: string | null },
+  task: { id: string; status: string },
+  minutes: number | undefined,
+): Promise<Response> {
+  if (task.status !== "done" && task.status !== "partial") {
+    return Response.json({ error: "Only a recorded task can be marked reviewed" }, { status: 400 });
+  }
+  const updated = await db.planTask.update({
+    where: { id: task.id },
+    data: {
+      answerReviewDone: true,
+      // Same rule as recordTask: a partial's review minutes would inflate its credit ratio.
+      ...(task.status === "done" && minutes !== undefined ? { answerReviewMinutes: Math.min(600, minutes) } : {}),
+    },
+  });
+  try {
+    await generateHorizon(plan.id, todayIn(plan.timeZone ?? "UTC"));
+  } catch (err) {
+    console.error(`tasks: could not regenerate plan ${plan.id} after marking a review done`, err);
+  }
   return Response.json({
     task: { id: updated.id, status: updated.status, actualMinutes: updated.actualMinutes },
   });

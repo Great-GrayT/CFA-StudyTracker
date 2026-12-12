@@ -2,6 +2,10 @@
 
 import { useId, useState } from "react";
 import { ChevronRight } from "lucide-react";
+import { toast } from "sonner";
+import { usePlan, useSubmitTask } from "@/lib/hooks";
+import { ApiError } from "@/lib/api";
+import { markReviewedPayload, needsAnswerReview } from "@/lib/record";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { StatValue } from "@/components/today/question-stats";
@@ -189,6 +193,7 @@ function RecordRow({ rec, onEdit, onDelete }: { rec: HistoryRecord; onEdit: () =
           ))}
         </dl>
       ) : null}
+      {rec.type === "task" && needsAnswerReview(rec) ? <MarkReviewed taskId={rec.id} when={when} /> : null}
       {rec.type === "task" && rec.materials.length > 0 ? (
         <p className="mt-0.5 flex flex-wrap gap-x-3 text-[13px]">
           <span className="text-muted-foreground">Materials</span>
@@ -213,6 +218,32 @@ function RecordRow({ rec, onEdit, onDelete }: { rec: HistoryRecord; onEdit: () =
         <p className="font-prose text-muted-foreground mt-1 text-[14px] leading-snug">{rec.note}</p>
       ) : null}
     </li>
+  );
+}
+
+/** Clears an owed answer review from the journal: the record itself stays as it was. */
+function MarkReviewed({ taskId, when }: { taskId: string; when: string }) {
+  const planId = usePlan().data?.id;
+  const submit = useSubmitTask(planId);
+  async function mark() {
+    try {
+      await submit.mutateAsync({ taskId, ...markReviewedPayload("") });
+      toast.success("Answers marked as reviewed. The plan was rebuilt.");
+    } catch (err) {
+      toast.error(err instanceof ApiError ? err.message : "Could not save that. The record is unchanged.");
+    }
+  }
+  return (
+    <Button
+      variant="outline"
+      size="sm"
+      className="mt-1 rounded-sm text-[13px] max-md:h-11"
+      disabled={!planId || submit.isPending}
+      onClick={() => void mark()}
+      aria-label={`Mark answers reviewed for record from ${when}`}
+    >
+      {submit.isPending ? "Saving" : "Mark answers reviewed"}
+    </Button>
   );
 }
 

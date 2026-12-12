@@ -410,6 +410,10 @@ export type SessionInput = {
   /** Step 1 resource type (lecture, eocq, seminar) the session covers. */
   part?: string;
   questionNumbers?: number[];
+  answerReviewDone?: boolean;
+  answerReviewMinutes?: number;
+  /** Resend after a 409 duplicate warning to record the same session again on purpose. */
+  confirmDuplicate?: boolean;
 };
 
 /** Records a session shaped like a plan cell: on plan it settles the cell, off plan it adds one. */
@@ -439,13 +443,17 @@ type RecordDetail = {
   answerReviewMinutes?: number;
   note?: string;
   questionNumbers?: number[];
+  confirmDuplicate?: boolean;
 };
 /** Edits to an already recorded task: move it to another day or package. */
 type TaskMove = { date?: string; packageId?: string };
+/** Clears a recorded task's owed answer review without resending the record. */
+export type ReviewedPatch = { answerReviewDone: true; answerReviewMinutes?: number };
 export type TaskSubmission =
   | ({ status: "done"; actualMinutes?: number } & RecordDetail & TaskMove)
   | ({ status: "partial"; actualMinutes: number } & RecordDetail & TaskMove)
-  | { status: "pending" };
+  | { status: "pending" }
+  | ReviewedPatch;
 
 /**
  * Submits one task from the day view. The server rebuilds the coming days on

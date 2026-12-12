@@ -18,6 +18,8 @@ export type WorkItem = {
   part?: string | null;
   after: string[]; // ids of items that must finish first
   mockRef?: string | null; // step 5 only; null = generic placeholder
+  /** First day this may be scheduled; an owed answer review waits for the day after the record that owes it. */
+  notBefore?: string;
 };
 
 type QState = ModuleState["s2"];
@@ -145,6 +147,7 @@ function pendingReview(m: ModuleCatalog, step: 2 | 4, r: QState): WorkItem[] {
     kind: "answer-review", minutes: r.pendingAnswerReview, packageId: o?.packageId ?? "",
     resourceIds: o?.resourceIds ?? [], label: `${o?.label ?? "questions"} answer review owed`,
     extraReason: "answer-review-owed", after: [],
+    ...(r.reviewFrom ? { notBefore: r.reviewFrom } : {}),
   }];
 }
 

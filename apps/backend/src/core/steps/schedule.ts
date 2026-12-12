@@ -208,6 +208,7 @@ function runPasses(p: {
           if (nd.rem <= EPS || nd.pending > 0) continue;
           if (only3 && nd.step !== 3) continue;
           if (nd.step <= 2 && dN > gateN) continue;
+          if (nd.item.notBefore && day.date < nd.item.notBefore) continue;
           let limit = Infinity;
           if (nd.gated && !relax && !(urgent && nd.step === 3)) {
             if (p.reviewPolicy === "decay-triggered") {

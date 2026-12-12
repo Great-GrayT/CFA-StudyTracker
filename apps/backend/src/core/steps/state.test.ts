@@ -91,6 +91,23 @@ describe("deriveState", () => {
     expect(part.s2.pendingAnswerReview).toBe(20);
   });
 
+  it("an owed review is available from the day after the record that owes it", () => {
+    const qt = task({ kind: "questions", step: 2, date: "2026-01-05", minutes: 90, answered: 30, correct: 27, answerReviewDone: false });
+    expect(st([qt]).s2.reviewFrom).toBe("2026-01-06");
+    const later = task({ kind: "questions", step: 2, date: "2026-01-07", minutes: 30, answered: 10, correct: 9, answerReviewDone: false });
+    expect(st([qt, later]).s2.reviewFrom).toBe("2026-01-08");
+    // Reviewed on the day: nothing owed, nothing to defer.
+    expect(st([{ ...qt, answerReviewDone: true }]).s2.reviewFrom).toBeNull();
+  });
+
+  it("recording the answer review clears the deferral with the debt", () => {
+    const qt = task({ kind: "questions", step: 2, date: "2026-01-05", minutes: 90, answered: 30, correct: 27, answerReviewDone: false });
+    const ar = task({ kind: "answer-review", step: 2, date: "2026-01-06", minutes: 30 });
+    const s = st([qt, ar]);
+    expect(s.s2.pendingAnswerReview).toBe(0);
+    expect(s.s2.reviewFrom).toBeNull();
+  });
+
   it("exemption opens round 2 and owes a review", () => {
     // 60 q at 67%: 240 min = 2 x adequate
     const s = st([task({ kind: "questions", step: 2, minutes: 180, answered: 60, correct: 40 })]);

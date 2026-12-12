@@ -247,6 +247,8 @@ export const submitTaskSchema = z
     // Question tasks owe a review of the answers; saying it is done is what clears the debt.
     answerReviewDone: z.boolean().optional(),
     answerReviewMinutes: z.number().int().min(0).max(600).optional(),
+    // Set after a 409 duplicate warning to record the same session again on purpose.
+    confirmDuplicate: z.boolean().optional(),
     note: z.string().max(2000).optional(),
     // Editing a recorded task: move it to another day or re-tag its package.
     date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((d) => !Number.isNaN(Date.parse(d)), "Not a date").optional(),
@@ -264,6 +266,14 @@ export const submitTaskSchema = z
     message: "More correct than answered",
     path: ["questionsCorrect"],
   });
+
+// Clearing the owed review of an already recorded task, with nothing else resent.
+export const answerReviewOnlySchema = z
+  .object({
+    answerReviewDone: z.literal(true),
+    answerReviewMinutes: z.number().int().min(0).max(600).optional(),
+  })
+  .strict();
 
 /**
  * Deleting an account.
@@ -426,6 +436,10 @@ export const createSessionSchema = z
     questionsAnswered: z.number().int().min(0).optional(),
     questionsCorrect: z.number().int().min(0).optional(),
     questionNumbers: questionNumbersSchema.optional(),
+    // Question sessions owe an answer review; saying it is done clears the debt.
+    answerReviewDone: z.boolean().optional(),
+    answerReviewMinutes: z.number().int().min(0).max(600).optional(),
+    confirmDuplicate: z.boolean().optional(),
     // A calendar day in the plan's own time zone; absent means today there.
     date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
     note: z.string().max(2000).optional(),

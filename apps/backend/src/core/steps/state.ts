@@ -1,4 +1,5 @@
 import { adequateMinutes, step1Minutes } from "./catalog";
+import { addDays } from "./dates";
 import { DEFAULT_RULES, EPS, MIN_PER_QUESTION, roundOutcome } from "./rules";
 import type { ModuleCatalog, RoundState, StepNo } from "./types";
 
@@ -25,13 +26,14 @@ export type MockResult = { date: string; topicScores: Array<{ topicId: string; a
 export type ModuleState = {
   readingId: string;
   s1: { doneMin: number; done: boolean; lowConfidence: boolean; /** Minutes credited per part by tasks that name one. */ partMin: Record<string, number> };
-  s2: RoundState & { passed: boolean; pendingAnswerReview: number };
+  s2: RoundState & { passed: boolean; pendingAnswerReview: number; reviewFrom?: string | null };
   s3: { doneMin: number; done: boolean; owed: number };
-  s4: RoundState & { passed: boolean; pendingAnswerReview: number };
+  s4: RoundState & { passed: boolean; pendingAnswerReview: number; reviewFrom?: string | null };
   mockRetestFrom: string | null;
 };
 
-type Round = RoundState & { passed: boolean; pendingAnswerReview: number };
+// reviewFrom: first day the owed review may be planned (the day after the latest record that owes it).
+type Round = RoundState & { passed: boolean; pendingAnswerReview: number; reviewFrom: string | null };
 type Work = {
   m: ModuleCatalog;
   s1Min: number; s1Parts: Record<string, number>; lowConf: boolean;
@@ -40,8 +42,8 @@ type Work = {
 };
 
 // Question usage is cumulative across rounds: a fresh set is brand new questions.
-const freshRound = (round: number, pending = 0, used: Record<string, number> = {}): Round =>
-  ({ round, answered: 0, correct: 0, minutes: 0, usedByPackage: { ...used }, passed: false, pendingAnswerReview: pending });
+const freshRound = (round: number, pending = 0, used: Record<string, number> = {}, reviewFrom: string | null = null): Round =>
+  ({ round, answered: 0, correct: 0, minutes: 0, usedByPackage: { ...used }, passed: false, pendingAnswerReview: pending, reviewFrom: pending > 0 ? reviewFrom : null });
 
 // Old-kind rows (step null) predate the engine; see spec Builder answer 1.
 const OLD_STEP1 = new Set(["content-notes", "content-video", "seminar", "eocq"]);
@@ -73,20 +75,25 @@ function evaluate(w: Work, step: 2 | 4) {
     if (step === 4) w.retest = null;
   } else if (out === "exemption") {
     owe(w);
-    const fresh = freshRound(r.round + 1, r.pendingAnswerReview, r.usedByPackage);
+    const fresh = freshRound(r.round + 1, r.pendingAnswerReview, r.usedByPackage, r.reviewFrom);
     if (step === 2) w.s2 = fresh; else w.s4 = fresh;
   }
 }
 
 function addQuestions(w: Work, step: 2 | 4, answered: number, correct: number, answerMin: number,
-  reviewMin: number, reviewDone: boolean, slug: string | null) {
+  reviewMin: number, reviewDone: boolean, slug: string | null, date: string | null = null) {
   const r = step === 2 ? w.s2 : w.s4;
   r.answered += answered;
   r.correct += correct;
   r.minutes += answerMin;
   const key = slug ?? "unknown";
   r.usedByPackage[key] = (r.usedByPackage[key] ?? 0) + answered;
-  if (reviewDone) r.minutes += reviewMin; else r.pendingAnswerReview += reviewMin;
+  if (reviewDone) r.minutes += reviewMin;
+  else {
+    r.pendingAnswerReview += reviewMin;
+    // A review deferred today is for tomorrow; evaluate() below carries it into a fresh round.
+    if (date) { const from = addDays(date, 1); if (!r.reviewFrom || from > r.reviewFrom) r.reviewFrom = from; }
+  }
   w.lastQStep = step;
   evaluate(w, step);
 }
@@ -164,7 +171,7 @@ export function deriveState(
           owe(w);
           // An untouched open round simply continues as the retest.
           if (w.s4.passed || w.s4.answered > 0) {
-            w.s4 = freshRound(w.s4.round + 1, w.s4.pendingAnswerReview, w.s4.usedByPackage);
+            w.s4 = freshRound(w.s4.round + 1, w.s4.pendingAnswerReview, w.s4.usedByPackage, w.s4.reviewFrom);
           }
           w.retest = ev.date;
         }
@@ -196,12 +203,13 @@ export function deriveState(
       else if ((step === 2 || step === 4) && isQ) {
         const q = step as 2 | 4;
         const rev = ans > 0 ? ans * reviewPerQ(w.m, q, t.packageSlug) : min / 3;
-        addQuestions(w, q, ans, cor, min, rev, t.answerReviewDone, t.packageSlug);
+        addQuestions(w, q, ans, cor, min, rev, t.answerReviewDone, t.packageSlug, t.date);
       } else if ((step === 2 || step === 4) && isAR) {
         const r = step === 2 ? w.s2 : w.s4;
         r.minutes += min;
         // Done means the review is finished, however fast; only partial leaves a remainder owed.
         r.pendingAnswerReview = t.status === "done" ? 0 : Math.max(0, r.pendingAnswerReview - min);
+        if (r.pendingAnswerReview <= EPS) r.reviewFrom = null;
         w.lastQStep = step;
         evaluate(w, step);
       }

@@ -3,10 +3,13 @@
 
 export class ApiError extends Error {
   readonly status: number;
-  constructor(status: number, message: string) {
+  /** The parsed error body, for callers that need more than the message (a 409's duplicateOf). */
+  readonly body?: unknown;
+  constructor(status: number, message: string, body?: unknown) {
     super(message);
     this.name = "ApiError";
     this.status = status;
+    this.body = body;
   }
 }
 
@@ -49,13 +52,15 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 
   if (!res.ok) {
     let detail: string | undefined;
+    let parsed: unknown;
     try {
       const body = (await res.json()) as { error?: string };
+      parsed = body;
       detail = body?.error;
     } catch {
       // Non-JSON error body, typically the framework 500 described above.
     }
-    throw new ApiError(res.status, messageForStatus(res.status, detail));
+    throw new ApiError(res.status, messageForStatus(res.status, detail), parsed);
   }
 
   if (res.status === 204) return undefined as T;

@@ -2,7 +2,7 @@ import { db } from "../../../../../lib/db";
 import { requireUser } from "../../../../../lib/FUNC-auth";
 import { createSessionSchema } from "../../../../../lib/validation";
 import { assertUsablePackage } from "../../../../../lib/FUNC-packages";
-import { recordTask } from "../../../../../lib/FUNC-record";
+import { findDuplicateRecord, recordTask } from "../../../../../lib/FUNC-record";
 import { generateHorizon } from "../../../../../lib/FUNC-schedule";
 import { OFF_PLAN } from "../../../../../core/task-credit";
 import { localDateFor } from "../../../../../core/slots";
@@ -67,8 +67,22 @@ export async function POST(req: Request): Promise<Response> {
     questionsAnswered: input.questionsAnswered,
     questionsCorrect: input.questionsCorrect,
     questionNumbers: input.questionNumbers,
+    answerReviewDone: input.answerReviewDone,
+    answerReviewMinutes: input.answerReviewMinutes,
     note: input.note,
   };
+  const answered = input.questionsAnswered ?? new Set(input.questionNumbers ?? []).size;
+  const duplicateGuard = (p: { date: Date; readingIds: string[]; kind: string; excludeId?: string }) =>
+    input.confirmDuplicate
+      ? null
+      : findDuplicateRecord(db, {
+        ...p, planId, minutes: input.minutes, answered, correct: input.questionsCorrect ?? 0,
+      });
+  const conflict = (dup: Awaited<ReturnType<typeof findDuplicateRecord>>) =>
+    Response.json(
+      { error: "This looks like a session you already recorded. Record it again?", duplicateOf: dup },
+      { status: 409 },
+    );
 
   // A part chosen by hand settles the module's pending task for that part when it is due,
   // else it is logged off plan with the part stored so the engine credits that part.
@@ -96,8 +110,14 @@ export async function POST(req: Request): Promise<Response> {
     if (planned.date.toISOString().slice(0, 10) > today) {
       return Response.json({ error: "A task cannot be recorded before its day" }, { status: 400 });
     }
+    if (planned.status === "pending") {
+      const dup = await duplicateGuard({ date: planned.date, readingIds: planned.readingIds, kind: planned.kind, excludeId: planned.id });
+      if (dup) return conflict(dup);
+    }
     task = await db.$transaction((tx) => recordTask(tx, auth.userId, planned, record));
   } else {
+    const dup = await duplicateGuard({ date: dayDate, readingIds: [input.readingId], kind: input.kind });
+    if (dup) return conflict(dup);
     task = await db.$transaction(async (tx) => {
       const last = await tx.planTask.findFirst({
         where: { planId, date: dayDate, order: { gte: OFF_PLAN_ORDER_BASE } },
