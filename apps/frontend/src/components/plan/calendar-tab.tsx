@@ -8,7 +8,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { OfflineLine, RegionError, regionState } from "@/components/states/region-states";
 import { usePrescription, useProjection } from "@/lib/hooks";
 import { heatLevel, isMissed, monthCells, monthOf, monthPlannedMin, shiftMonth } from "@/lib/calendar";
-import { kindLabel, minutesShort } from "@/lib/today";
+import { partLabel, minutesShort } from "@/lib/today";
 import type { Plan, PrescribedTask, Projection } from "@/lib/types";
 import { extraReasonLabel } from "@/lib/history";
 import { cn } from "@/lib/utils";
@@ -224,7 +224,7 @@ function TaskLine({
   const isMock = task.kind === "mock" || task.kind === "mock-review";
   return (
     <li className="border-border flex min-h-11 flex-wrap items-center gap-x-3 gap-y-0.5 border-b py-1.5 text-[14px]">
-      <span className="text-muted-foreground w-24 shrink-0 text-[13px]">{kindLabel(task.kind)}</span>
+      <span className="text-muted-foreground w-24 shrink-0 text-[13px]">{partLabel(task)}</span>
       <span className={cn("min-w-0 flex-1 basis-48", done && "text-muted-foreground")}>
         {isMock ? (
           <Link href="/progress?tab=mocks" className={link}>

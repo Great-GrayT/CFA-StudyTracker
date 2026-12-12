@@ -20,7 +20,7 @@ import { StatValue } from "./question-stats";
 import { useRecord } from "@/components/record/record-provider";
 import { useUndoRecord } from "@/components/record/use-undo-record";
 import { cn } from "@/lib/utils";
-import { kindLabel, minutesShort, paceHint, postponedLabel, sortCells } from "@/lib/today";
+import { partLabel, minutesShort, paceHint, postponedLabel, sortCells } from "@/lib/today";
 import type { PrescribedDay, PrescribedMaterial, PrescribedTask } from "@/lib/types";
 import { RegionError } from "@/components/states/region-states";
 
@@ -169,7 +169,7 @@ function WorkRow({
           )}
         />
         <span className="text-muted-foreground w-24 shrink-0 py-1.5 text-[13px] leading-5 max-md:w-auto">
-          {kindLabel(task.kind)}
+          {partLabel(task)}
         </span>
 
         {/* Name gets the width; badges and numbers drop to line 2 instead of squeezing it. */}
@@ -258,7 +258,7 @@ function WorkRow({
               size="sm"
               className="w-16 rounded-sm text-[13px] max-md:h-11"
               onClick={() => record.open({ taskId: task.id, date })}
-              aria-label={`Record ${kindLabel(task.kind).toLowerCase()} for ${moduleName}`}
+              aria-label={`Record ${partLabel(task).toLowerCase()} for ${moduleName}`}
             >
               Record
             </Button>

@@ -10,6 +10,7 @@ import {
   usePlan,
   usePlanPackages,
   usePrescription,
+  useStep1Parts,
   type SessionInput,
   type SessionKind,
   type TaskSubmission,
@@ -18,6 +19,7 @@ import { ApiError, messageForStatus } from "@/lib/api";
 import type { PackageRole } from "@/lib/types";
 import { useIsMobile } from "@/hooks/ui/use-mobile";
 import { cn } from "@/lib/utils";
+import { PART_LABELS } from "@/lib/today";
 import { minutesLabel } from "@/components/day-plan";
 import { effectiveAnswered, questionNumbersPayload, questionsError, resolvePreset, taskMatchesKind, taskQuestionCount } from "@/lib/record";
 import { parseQuestionNumbers } from "@/lib/question-numbers";
@@ -107,6 +109,7 @@ export function RecordSheet({
   const [kind, setKind] = useState<SessionKind>("content-notes");
   const [packageId, setPackageId] = useState("");
   const [packageTouched, setPackageTouched] = useState(false);
+  const [part, setPart] = useState("");
   const [lockedTaskId, setLockedTaskId] = useState<string | null>(null);
   const [minutes, setMinutes] = useState("");
   const [confidence, setConfidence] = useState(3);
@@ -150,6 +153,11 @@ export function RecordSheet({
     setPackageId(wanted?.id ?? "");
   }, [kind, packageOptions, packageTouched]);
 
+  const step1Parts = useStep1Parts(planId);
+  // A part is chosen only for step 1 video work on a module whose package is split by type.
+  const modParts = kind === "content-video" && readingId ? step1Parts.data?.[readingId] ?? [] : [];
+  const effectivePart = modParts.some((m) => m.part === part) ? part : "";
+
   const dayPlan = usePrescription(planId, date, date);
   const dayTasks = dayPlan.data?.days[0]?.tasks;
 
@@ -164,6 +172,7 @@ export function RecordSheet({
       setTopicId("");
       setReadingId("");
       setKind("content-notes");
+      setPart("");
       setPackageId("");
       setPackageTouched(false);
       setLockedTaskId(null);
@@ -185,6 +194,7 @@ export function RecordSheet({
     setReadingId(fields.readingId ?? "");
     // Answer review has no session kind; the chip comes from the locked task.
     if (fields.kind) setKind(fields.kind === "answer-review" ? "review" : fields.kind);
+    setPart(fields.part ?? "");
     setPackageTouched(false);
     if (fields.packageId) {
       setPackageId(fields.packageId);
@@ -200,9 +210,11 @@ export function RecordSheet({
     const locked = lockedTaskId ? tasks.find((t) => t.id === lockedTaskId) : undefined;
     if (locked && locked.status === "pending" && locked.readingIds.includes(readingId)) return locked;
     return tasks.find(
-      (t) => !t.offPlan && t.status === "pending" && taskMatchesKind(t.kind, kind) && t.readingIds.includes(readingId),
+      (t) => !t.offPlan && t.status === "pending" && taskMatchesKind(t.kind, kind) && t.readingIds.includes(readingId)
+        // A chosen part settles only that part's task; none chosen keeps the first match.
+        && (!effectivePart || !t.part || t.part === effectivePart),
     );
-  }, [dayTasks, readingId, kind, lockedTaskId]);
+  }, [dayTasks, readingId, kind, lockedTaskId, effectivePart]);
   useEffect(() => {
     setAttach(true);
     setFinished(true);
@@ -268,6 +280,7 @@ export function RecordSheet({
         minutes: minutesNum,
         confidence,
         date,
+        ...(effectivePart ? { part: effectivePart } : {}),
         ...(packageId ? { packageId } : {}),
         ...(asksQuestions ? { questionsAnswered: answeredNum, questionsCorrect: correctNum, ...questionNumbersPayload(parsedNumbers.numbers) } : {}),
         ...(note.trim() ? { note: note.trim() } : {}),
@@ -399,6 +412,29 @@ export function RecordSheet({
             <p className="text-muted-foreground text-[13px]">Going back over the questions you answered</p>
           ) : null}
         </fieldset>
+
+        {modParts.length > 0 && !lockedTaskId ? (
+          <fieldset className="space-y-1.5">
+            <legend className="mb-1.5 text-[13px] font-medium">Which video</legend>
+            <ToggleGroup
+              type="single"
+              variant="outline"
+              value={effectivePart}
+              onValueChange={(v) => setPart(v)}
+              className="flex w-full flex-wrap gap-1.5"
+            >
+              {modParts.map((m) => (
+                <ToggleGroupItem
+                  key={m.part}
+                  value={m.part}
+                  className="h-9 flex-none rounded-md border-l px-3 first:rounded-md last:rounded-md data-[state=on]:border-primary data-[state=on]:bg-accent max-md:h-11"
+                >
+                  {PART_LABELS[m.part] ?? m.part}
+                </ToggleGroupItem>
+              ))}
+            </ToggleGroup>
+          </fieldset>
+        ) : null}
 
         <div className="grid grid-cols-[1fr_7rem] gap-3">
           <Field label="Package" id="record-package">

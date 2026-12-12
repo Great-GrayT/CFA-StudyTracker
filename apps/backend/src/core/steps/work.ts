@@ -1,7 +1,7 @@
 import { adequateMinutes, step1Minutes } from "./catalog";
 import { DEFAULT_RULES, EPS, MIN_PER_QUESTION, topUpParts } from "./rules";
 import type { ModuleState } from "./state";
-import type { ModuleCatalog, SourceOption } from "./types";
+import type { ModuleCatalog, SourceOption, SourcePart } from "./types";
 
 /** Work added because of under-performance or skipped answer review. Normal supply, such as the next package's bank, is not an extra. */
 export type ExtraReason = "top-up-80" | "top-up-adequacy" | "exemption-review" | "mock-retest" | "answer-review-owed";
@@ -14,6 +14,8 @@ export type WorkItem = {
   kind: "read" | "questions" | "answer-review" | "review" | "mock" | "mock-review";
   minutes: number; questions?: number; packageId: string; resourceIds: string[]; label: string;
   extraReason: ExtraReason | null;
+  /** Step 1 only: the resource type this item covers (lecture, eocq, seminar); null for a whole-module read. */
+  part?: string | null;
   after: string[]; // ids of items that must finish first
   mockRef?: string | null; // step 5 only; null = generic placeholder
 };
@@ -146,6 +148,35 @@ function pendingReview(m: ModuleCatalog, step: 2 | 4, r: QState): WorkItem[] {
   }];
 }
 
+/**
+ * One item per resource type, chained in study order. Credit named for a part counts there; credit
+ * without a part (a legacy single read, a stated step) fills the parts in order, so a half-done
+ * legacy module owes only the later parts.
+ */
+function partItems(readingId: string, packageId: string, parts: SourcePart[], f: number,
+  st: ModuleState, target: number): WorkItem[] {
+  let spare = Math.max(0, st.s1.doneMin - Object.values(st.s1.partMin).reduce((a, b) => a + b, 0));
+  const rem = parts.map((p) => {
+    let r = Math.max(0, f * p.minutes - (st.s1.partMin[p.part] ?? 0));
+    const take = Math.min(r, spare);
+    r -= take; spare -= take;
+    return r;
+  });
+  // Over-credit on one part must not strand the step: the shortfall goes on the first part.
+  const short = Math.max(0, target - st.s1.doneMin);
+  if (rem.every((r) => r <= EPS) && short > EPS) rem[0] = short;
+  const out: WorkItem[] = [];
+  parts.forEach((p, i) => {
+    if (rem[i]! <= EPS) return;
+    out.push({
+      id: `${readingId}:s1:read:${p.part}`, readingId, step: 1, round: 1, kind: "read", minutes: rem[i]!,
+      packageId, resourceIds: p.resourceIds, label: p.label, extraReason: null, part: p.part,
+      after: out.length ? [out[out.length - 1]!.id] : [],
+    });
+  });
+  return out;
+}
+
 export function remainingWork(cat: ModuleCatalog[], state: Map<string, ModuleState>): WorkItem[] {
   const out: WorkItem[] = [];
   for (const m of cat) {
@@ -158,8 +189,11 @@ export function remainingWork(cat: ModuleCatalog[], state: Map<string, ModuleSta
     const s1 = step1Minutes(m);
     if (!st.s1.done && s1 > 0) {
       const src = st.s1.lowConfidence ? (m.options[3][0] ?? m.options[1][0]) : m.options[1][0];
-      const target = (st.s1.lowConfidence ? 0.5 : 1) * s1;
-      mine.push({
+      const f = st.s1.lowConfidence ? 0.5 : 1;
+      const target = f * s1;
+      const parts = m.options[1][0]?.parts;
+      if (parts?.length) mine.push(...partItems(m.readingId, src.packageId, parts, f, st, target));
+      else mine.push({
         id: `${m.readingId}:s1:read`, readingId: m.readingId, step: 1, round: 1, kind: "read",
         minutes: Math.max(0, target - st.s1.doneMin), packageId: src.packageId,
         resourceIds: src.resourceIds, label: src.label, extraReason: null, after: [],

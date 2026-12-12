@@ -197,3 +197,35 @@ describe("DELETE /api/plans/:id/declarations/:readingId/:step", () => {
     expect(await db.stepDeclaration.count({ where: { planId } })).toBe(1);
   });
 });
+
+describe("step 1 parts on declarations", () => {
+  beforeEach(async () => {
+    await resetDb();
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2027-01-04T09:00:00Z"));
+  });
+
+  test("parts are stored on step 1, returned by GET, and a repeat with empty parts means all", async () => {
+    const { planId, user, r } = await setup();
+    await post(user, planId, { items: [{ readingId: r[0], step: 1, parts: ["lecture", "seminar"] }] });
+    let body = await readJson(await GET(authedRequest(user, `/api/plans/${planId}/declarations`)));
+    expect(body.items[0].parts).toEqual(["lecture", "seminar"]);
+    await post(user, planId, { items: [{ readingId: r[0], step: 1, parts: [] }] });
+    body = await readJson(await GET(authedRequest(user, `/api/plans/${planId}/declarations`)));
+    expect(body.items[0].parts).toEqual([]);
+    expect((await post(user, planId, { items: [{ readingId: r[0], step: 1, parts: ["bogus"] }] })).status).toBe(400);
+  });
+
+  test("the onboarding form's per-module parts become step 1 self-states with those parts", async () => {
+    const { declaredSteps } = await import("../../src/lib/FUNC-prior-work");
+    const { priorWorkSchema } = await import("../../src/lib/validation");
+    const decls = priorWorkSchema.parse({
+      declarations: [{ topicId: "t", readingId: "r1", videosFrom: "src", parts: ["lecture"] }, { topicId: "t", videosFrom: "src", parts: ["lecture"] }],
+    }).declarations;
+    const topics = new Map([["t", { readings: [{ id: "r1", los: [{ id: "l" }] }, { id: "r2", los: [{ id: "l" }] }] }]]) as any;
+    const out = declaredSteps(decls, topics, new Date("2027-01-01T00:00:00Z"));
+    expect(out.find((s) => s.readingId === "r1")!.parts).toEqual(["lecture"]);
+    // A topic-wide row cannot name parts: it states all of step 1.
+    expect(out.filter((s) => s.readingId === "r2").every((s) => s.parts.length === 0)).toBe(true);
+  });
+});

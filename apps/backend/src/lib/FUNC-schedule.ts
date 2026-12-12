@@ -88,7 +88,7 @@ export function missedOrigin(
 }
 
 type Planned = {
-  date: string; kind: string; step: number; round: number; extraReason: string | null;
+  date: string; kind: string; step: number; round: number; extraReason: string | null; part: string | null;
   mockRef: string | null; resourceIds: string[]; packageId: string | null; readingIds: string[];
   estimatedMinutes: number; workMinutes: number; questionCount: number | null; requiresConfidence: boolean;
 };
@@ -96,11 +96,11 @@ type Planned = {
 const sameArr = (a: string[], b: string[]) => a.length === b.length && a.every((v, i) => v === b[i]);
 
 function taskMatchesPlan(e: {
-  kind: string; step: number | null; round: number | null; extraReason: string | null; mockRef: string | null;
+  kind: string; step: number | null; round: number | null; extraReason: string | null; part: string | null; mockRef: string | null;
   resourceIds: string[]; packageId: string | null; readingIds: string[]; estimatedMinutes: number;
   workMinutes: number | null; questionCount: number | null; requiresConfidence: boolean;
 }, p: Planned): boolean {
-  return e.kind === p.kind && e.step === p.step && e.round === p.round && e.extraReason === p.extraReason
+  return e.kind === p.kind && e.step === p.step && e.round === p.round && e.extraReason === p.extraReason && e.part === p.part
     && e.mockRef === p.mockRef && sameArr(e.resourceIds, p.resourceIds) && e.packageId === p.packageId
     && sameArr(e.readingIds, p.readingIds) && e.estimatedMinutes === p.estimatedMinutes
     && e.workMinutes === p.workMinutes && e.questionCount === p.questionCount
@@ -122,7 +122,7 @@ function toPlanned(tasks: ScheduledTask[]): Planned[] {
       done.set(it.id, acc);
     }
     return {
-      date: t.date, kind: it.kind, step: it.step, round: it.round, extraReason: it.extraReason,
+      date: t.date, kind: it.kind, step: it.step, round: it.round, extraReason: it.extraReason, part: it.part ?? null,
       mockRef: it.mockRef ?? null, resourceIds: it.resourceIds, packageId: it.packageId || null,
       readingIds: [it.readingId], estimatedMinutes: Math.max(1, Math.round(t.minutes)),
       workMinutes: Math.max(1, Math.round(t.workMinutes)), questionCount,
@@ -288,7 +288,7 @@ async function planAndWrite(
       status: t.status as "done" | "partial", minutes: work * ratio, estimateMinutes: work,
       answered: t.logs.reduce((a, l) => a + l.questionsAnswered, 0),
       correct: t.logs.reduce((a, l) => a + l.questionsCorrect, 0),
-      answerReviewDone: t.answerReviewDone, packageSlug: t.packageId ? slugOf.get(t.packageId) ?? null : null,
+      answerReviewDone: t.answerReviewDone, part: t.part, packageSlug: t.packageId ? slugOf.get(t.packageId) ?? null : null,
     };
   });
 
@@ -331,7 +331,7 @@ async function planAndWrite(
   for (const s of stated) {
     declarations.push({
       readingId: s.readingId, step: s.step as 1 | 2 | 3 | 4, confidence: s.confidence,
-      answered: s.answered, correct: s.correct, date: iso(s.date),
+      answered: s.answered, correct: s.correct, parts: s.parts, date: iso(s.date),
     });
   }
 
@@ -462,7 +462,7 @@ async function planAndWrite(
       const key = `${date.getTime()}|${order}`;
       const postponedFrom = missedOrigin(missed, { kind: p.kind, readingIds: p.readingIds });
       const fields = {
-        kind: p.kind, step: p.step, round: p.round, extraReason: p.extraReason, mockRef: p.mockRef,
+        kind: p.kind, step: p.step, round: p.round, extraReason: p.extraReason, part: p.part, mockRef: p.mockRef,
         resourceIds: p.resourceIds, packageId: p.packageId, readingIds: p.readingIds,
         estimatedMinutes: p.estimatedMinutes, workMinutes: p.workMinutes, questionCount: p.questionCount,
         questionTarget: p.questionCount, requiresConfidence: p.requiresConfidence,

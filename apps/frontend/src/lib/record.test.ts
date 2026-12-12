@@ -144,3 +144,15 @@ test("presets resolve engine kinds and carry the task's package", () => {
     topicId: "t1", readingId: "r1", kind: "content-notes",
   });
 });
+
+import { declarationItem as declItem, resolvePreset as resolve } from "./record";
+test("a step 1 part preset opens as Watch video with the part", () => {
+  const topics = [{ id: "t", readings: [{ id: "r", los: [] }] }];
+  const day = { date: "2027-01-04", tasks: [{ id: "k", kind: "read", readingIds: ["r"], part: "eocq" }] };
+  expect(resolve({ taskId: "k", date: "2027-01-04" }, topics, day, "2027-01-04")).toMatchObject({ kind: "content-video", part: "eocq" });
+});
+test("a declared step 1 carries its parts, empty meaning all", () => {
+  expect(declItem("r", 1, { confidence: 3, answered: "", correct: "", parts: ["lecture"] }).parts).toEqual(["lecture"]);
+  expect(declItem("r", 1, { confidence: 3, answered: "", correct: "", parts: [] }).parts).toEqual([]);
+  expect(declItem("r", 1, { confidence: 3, answered: "", correct: "" }).parts).toBeUndefined();
+});

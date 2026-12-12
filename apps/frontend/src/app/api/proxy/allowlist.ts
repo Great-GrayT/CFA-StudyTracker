@@ -44,6 +44,8 @@ export const ALLOWED = [
   /^settings$/,
   // What setup's "already studied" form may name, before a plan exists.
   /^prior-work\/sources$/,
+  // Onboarding's step 1 part picker, read before a plan exists.
+  /^step1-parts$/,
   // City lookup for the study-location picker.
   /^geocode$/,
   // "Send me one now", so a candidate can tell a working channel from a

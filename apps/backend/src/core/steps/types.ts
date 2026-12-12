@@ -30,6 +30,9 @@ export type ResourceRow = {
   wordCount: number | null;
 };
 
+/** One resource type of a step 1 package: lecture, eocq or seminar. */
+export type SourcePart = { part: string; minutes: number; resourceIds: string[]; label: string };
+
 export type SourceOption = {
   packageSlug: string;
   packageId: string;
@@ -41,6 +44,8 @@ export type SourceOption = {
   minutesPerQuestion?: number;
   answerReviewPerQuestion?: number;
   label: string;
+  /** Step 1 only: per resource type pieces, in study order; their minutes sum to `minutes`. */
+  parts?: SourcePart[];
 };
 
 export type ModuleCatalog = {

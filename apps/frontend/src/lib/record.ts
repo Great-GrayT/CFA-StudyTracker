@@ -35,8 +35,8 @@ export function taskMatchesKind(taskKind: string, kind: SessionKind): boolean {
 
 type PresetInput = { taskId?: string; losId?: string; date?: string };
 type TopicLike = { id: string; readings: { id: string; los: { id: string }[] }[] };
-type TaskLike = { id: string; kind: string; readingIds: string[]; packageId?: string | null };
-export type PresetFields = { topicId?: string; readingId?: string; kind?: SheetKind; packageId?: string };
+type TaskLike = { id: string; kind: string; readingIds: string[]; packageId?: string | null; part?: string | null };
+export type PresetFields = { topicId?: string; readingId?: string; kind?: SheetKind; packageId?: string; part?: string };
 
 /**
  * The fields a preset sets, or undefined while what it needs is still loading.
@@ -60,11 +60,13 @@ export function resolvePreset(
     const rid = task?.readingIds[0];
     const topic = rid ? topics.find((t) => t.readings.some((r) => r.id === rid)) : undefined;
     if (task && topic) {
-      const kind = sheetKindForTask(task.kind);
+      // A step 1 part is a video, so its chip is Watch video.
+      const kind = task.part ? "content-video" : sheetKindForTask(task.kind);
       return {
         topicId: topic.id,
         readingId: rid,
         ...(kind ? { kind } : {}),
+        ...(task.part ? { part: task.part } : {}),
         ...(task.packageId ? { packageId: task.packageId } : {}),
       };
     }
@@ -142,11 +144,13 @@ export function declarationError(items: { readingId: string; step: StepNo }[], d
 export function declarationItem(
   readingId: string,
   step: StepNo,
-  f: { confidence: number; answered: string; correct: string; date?: string },
+  f: { confidence: number; answered: string; correct: string; date?: string; parts?: string[] },
 ): DeclarationItem {
   const item: DeclarationItem = { readingId, step, ...(f.date ? { date: f.date } : {}) };
   if (step === 1 || step === 3) {
     if (f.confidence >= 1) item.confidence = f.confidence;
+    // Empty means all of step 1; sent explicitly so a repeat clears an earlier subset.
+    if (step === 1 && f.parts) item.parts = f.parts;
   } else if (f.answered !== "" && WHOLE.test(f.answered)) {
     item.answered = Number(f.answered);
     if (f.correct !== "" && WHOLE.test(f.correct)) item.correct = Number(f.correct);

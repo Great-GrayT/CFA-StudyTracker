@@ -24,7 +24,8 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const STALE_DAYS = 30;
 
 // The task's own kind names the work, so an answer review on step 2 never reads as "questions".
-const stepName = (n: number | string, kind: string) => `step ${n}, ${kindLabel(kind).toLowerCase()}`;
+const stepName = (n: number | string, kind: string, part?: string | null) =>
+  `step ${n}, ${partLabel({ kind, part }).toLowerCase()}`;
 
 /** The plan's next tasks in plan order; the title is topic and reading, or the task kind when it has none. */
 export function studyNextRows(p: Progress, limit = 5): StudyNextRow[] {
@@ -32,7 +33,7 @@ export function studyNextRows(p: Progress, limit = 5): StudyNextRow[] {
     const first = t.readingNames[0];
     const reading = !first ? "" : t.readingNames.length > 1 ? `${first} and ${t.readingNames.length - 1} more` : first;
     const title = [t.topicName, reading].filter(Boolean).join(" · ") || kindLabel(t.kind);
-    return { taskId: t.taskId, date: t.date, title, step: t.step ? stepName(t.step, t.kind) : null, minutes: t.estimatedMinutes };
+    return { taskId: t.taskId, date: t.date, title, step: t.step ? stepName(t.step, t.kind, t.part) : null, minutes: t.estimatedMinutes };
   });
 }
 
@@ -70,6 +71,18 @@ const KIND_LABELS: Record<string, string> = {
   mock: "Mock",
   "mock-review": "Mock review",
 };
+
+// Step 1 parts, named after what the candidate sits through.
+export const PART_LABELS: Record<string, string> = {
+  lecture: "Teaching video",
+  eocq: "End of chapter questions video",
+  seminar: "Seminar",
+};
+
+/** The label for a task: its step 1 part when it has one, else its kind. */
+export function partLabel(task: { kind: string; part?: string | null }): string {
+  return (task.part && PART_LABELS[task.part]) || kindLabel(task.kind);
+}
 
 export function kindLabel(kind: string): string {
   if (KIND_LABELS[kind]) return KIND_LABELS[kind];

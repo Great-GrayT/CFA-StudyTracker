@@ -85,7 +85,7 @@ export async function GET(req: Request): Promise<Response> {
           rec: {
             type: "task" as const, id: t.id, date: iso(t.date), recordedAt, kind: t.kind, step: t.step, round: t.round,
             status: t.status as "done" | "partial",
-            offPlan: t.insertedBecause === OFF_PLAN, extraReason: t.extraReason,
+            offPlan: t.insertedBecause === OFF_PLAN, extraReason: t.extraReason, part: t.part,
             packageId: t.packageId, packageName: t.packageId ? (packageName.get(t.packageId) ?? null) : null,
             materials: (materialsByTask.get(t.id) ?? []).map((x) => ({ label: x.label, url: x.url })),
             estimatedMinutes: t.estimatedMinutes, actualMinutes: t.actualMinutes,

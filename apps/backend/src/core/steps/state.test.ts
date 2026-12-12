@@ -238,3 +238,12 @@ describe("non-default rules", () => {
     expect(deriveState(withRules(rules), base, [], mock).get("r1")!.s4.passed).toBe(true);
   });
 });
+
+describe("step 1 part credit", () => {
+  it("part minutes add up to the step total and are tracked per part", () => {
+    const s = st([task({ kind: "read", step: 1, part: "lecture", minutes: 30 }), task({ kind: "read", step: 1, part: "eocq", minutes: 30 })]);
+    expect(s.s1.done).toBe(true);
+    expect(s.s1.partMin).toEqual({ lecture: 30, eocq: 30 });
+    expect(st([task({ kind: "read", step: 1, minutes: 60 })]).s1.partMin).toEqual({});
+  });
+});

@@ -1,10 +1,12 @@
 import type {
-  ModuleCatalog, ReadingRow, ResourceRow, SourceOption, StepNo, UnitRow,
+  ModuleCatalog, ReadingRow, ResourceRow, SourceOption, SourcePart, StepNo, UnitRow,
 } from "./types";
 import { ANSWER_WPM, DEFAULT_RULES, MIN_PER_QUESTION, NOTES_MIN_PER_PAGE, type StepRules } from "./rules";
 
 export const LES_SLUG = "cfa-les";
 const READ_KINDS = new Set(["lecture", "eocq", "seminar"]);
+// Teaching first, then end-of-chapter questions, then the seminar.
+const PART_ORDER = ["lecture", "eocq", "seminar"];
 
 type Agg = {
   packageId: string;
@@ -14,6 +16,8 @@ type Agg = {
   notesSec: number;
   q: number;
   reviewMin: number; // answer review minutes for the q questions
+  partSec: Record<string, number>;
+  partIds: Record<string, Set<string>>;
   readIds: Set<string>;
   noteIds: Set<string>;
   qIds: Set<string>;
@@ -22,7 +26,7 @@ type Agg = {
 function newAgg(packageId: string): Agg {
   return {
     packageId, readSec: 0, reviewSec: 0, pages: 0, notesSec: 0, q: 0, reviewMin: 0,
-    readIds: new Set(), noteIds: new Set(), qIds: new Set(),
+    partSec: {}, partIds: {}, readIds: new Set(), noteIds: new Set(), qIds: new Set(),
   };
 }
 
@@ -87,6 +91,11 @@ export function buildCatalog(input: {
       const q = nowRound - prevRound;
       prevRound = nowRound;
       a.readSec += readSec * s;
+      for (const r of rs) {
+        if (!READ_KINDS.has(r.kind)) continue;
+        a.partSec[r.kind] = (a.partSec[r.kind] ?? 0) + ((r.durationSeconds ?? 0) * s);
+        (a.partIds[r.kind] ??= new Set()).add(r.id);
+      }
       a.reviewSec += reviewSec * s;
       a.notesSec += notesSec * s;
       a.pages += (u.notesPageCount ?? 0) * s;
@@ -115,8 +124,14 @@ export function buildCatalog(input: {
       if (!a) continue;
       const minutes = readMin(slug, a);
       if (minutes > 0) {
+        const scale = slug === LES_SLUG ? lesScale : 1;
+        const parts: SourcePart[] = PART_ORDER.filter((k) => (a.partSec[k] ?? 0) > 0).map((k) => ({
+          part: k, minutes: (a.partSec[k]! / 60) * scale, resourceIds: [...a.partIds[k]!], label: `${slug} ${k}`,
+        }));
+        // Text-only sources (LES notes) stay one undivided item.
+        const split = parts.length > 0 && !(a.notesSec > 0);
         options[1].push({ packageSlug: slug, packageId: a.packageId, resourceIds: [...a.readIds],
-          kind: "read", minutes, label: `${slug} reading` });
+          kind: "read", minutes, label: `${slug} reading`, ...(split ? { parts } : {}) });
       }
     }
     const s1 = options[1][0]?.minutes ?? 0;

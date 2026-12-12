@@ -10,9 +10,13 @@ export type HistoryTask = {
   // Planned minutes; a partial task is credited min(minutes, estimateMinutes).
   estimateMinutes?: number;
   answered: number; correct: number; answerReviewDone: boolean; packageSlug: string | null;
+  /** Step 1 resource type (lecture, eocq, seminar) the task covers; absent on legacy single read tasks. */
+  part?: string | null;
 };
 export type Declaration = {
   readingId: string; step: StepNo; confidence: number | null; answered: number | null; correct: number | null;
+  /** Step 1: resource types stated done; empty or absent means the whole step. */
+  parts?: string[];
   /** YYYY-MM-DD the stated work was done; it enters the history on that day. */
   date: string;
 };
@@ -20,7 +24,7 @@ export type MockResult = { date: string; topicScores: Array<{ topicId: string; a
 
 export type ModuleState = {
   readingId: string;
-  s1: { doneMin: number; done: boolean; lowConfidence: boolean };
+  s1: { doneMin: number; done: boolean; lowConfidence: boolean; /** Minutes credited per part by tasks that name one. */ partMin: Record<string, number> };
   s2: RoundState & { passed: boolean; pendingAnswerReview: number };
   s3: { doneMin: number; done: boolean; owed: number };
   s4: RoundState & { passed: boolean; pendingAnswerReview: number };
@@ -30,7 +34,7 @@ export type ModuleState = {
 type Round = RoundState & { passed: boolean; pendingAnswerReview: number };
 type Work = {
   m: ModuleCatalog;
-  s1Min: number; lowConf: boolean;
+  s1Min: number; s1Parts: Record<string, number>; lowConf: boolean;
   s3Min: number; s3Req: number; s3Target: number; s3Trig: boolean;
   s2: Round; s4: Round; lastQStep: 2 | 4; retest: string | null;
 };
@@ -94,7 +98,7 @@ export function deriveState(
   for (const m of cat) {
     const o3 = m.options[3][0]?.minutes ?? 0;
     works.set(m.readingId, {
-      m, s1Min: 0, lowConf: false, s3Min: 0, s3Req: o3, s3Target: o3, s3Trig: false,
+      m, s1Min: 0, s1Parts: {}, lowConf: false, s3Min: 0, s3Req: o3, s3Target: o3, s3Trig: false,
       s2: freshRound(1), s4: freshRound(1), lastQStep: 2, retest: null,
     });
   }
@@ -107,7 +111,16 @@ export function deriveState(
     if (!w) return;
     if (d.step === 1) {
       if (d.confidence !== null && d.confidence <= 2) w.lowConf = true;
-      else w.s1Min = Math.max(w.s1Min, step1Minutes(w.m));
+      else {
+        const opt = w.m.options[1][0]?.parts;
+        const named = d.parts?.length && opt ? opt.filter((p) => d.parts!.includes(p.part)) : [];
+        if (named.length) {
+          for (const p of named) {
+            const have = w.s1Parts[p.part] ?? 0;
+            if (have < p.minutes) { w.s1Min += p.minutes - have; w.s1Parts[p.part] = p.minutes; }
+          }
+        } else w.s1Min = Math.max(w.s1Min, step1Minutes(w.m));
+      }
     } else if (d.step === 3) {
       if (!s1Done(w)) return; // cannot be stated before step 1
       w.s3Min = Math.max(w.s3Min, w.s3Target);
@@ -175,7 +188,10 @@ export function deriveState(
         else if (isQ) step = w.s2.passed && s3Done(w) ? 4 : 2;
         else if (isAR) step = w.lastQStep;
       }
-      if (step === 1 && !isQ && !isAR) w.s1Min += min;
+      if (step === 1 && !isQ && !isAR) {
+        w.s1Min += min;
+        if (t.part) w.s1Parts[t.part] = (w.s1Parts[t.part] ?? 0) + min;
+      }
       else if (step === 3) w.s3Min += min;
       else if ((step === 2 || step === 4) && isQ) {
         const q = step as 2 | 4;
@@ -204,7 +220,7 @@ export function deriveState(
       : 0;
     out.set(w.m.readingId, {
       readingId: w.m.readingId,
-      s1: { doneMin: w.s1Min, done: s1Done(w), lowConfidence: w.lowConf },
+      s1: { doneMin: w.s1Min, done: s1Done(w), lowConfidence: w.lowConf, partMin: { ...w.s1Parts } },
       s2: { ...w.s2 },
       s3: { doneMin: w.s3Min, done: s3Done(w), owed },
       s4: { ...w.s4 },

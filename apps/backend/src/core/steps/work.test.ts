@@ -186,3 +186,58 @@ describe("remainingWork", () => {
     });
   });
 });
+
+describe("step 1 parts", () => {
+  const parts = [
+    { part: "lecture", minutes: 272.17, resourceIds: ["lec"], label: "mm lecture" },
+    { part: "eocq", minutes: 52.93, resourceIds: ["eocq"], label: "mm eocq" },
+    { part: "seminar", minutes: 54.58, resourceIds: ["sem"], label: "mm seminar" },
+  ];
+  const total = parts.reduce((a, p) => a + p.minutes, 0);
+  const pm = (): ModuleCatalog => ({
+    ...mod([bank("uw", 200)]),
+    options: { 1: [{ ...read("mm", total), parts }], 2: [bank("uw", 200)], 3: [read("mm", 20)], 4: [bank("uw", 200)] },
+  });
+  const s1 = (cat: ModuleCatalog[], tasks: HistoryTask[] = [], decls: any[] = []) =>
+    remainingWork(cat, deriveState(cat, tasks, decls, [])).filter((i) => i.step === 1);
+
+  it("emits one chained item per part, totals preserved", () => {
+    const w = s1([pm()]);
+    expect(w.map((i) => i.part)).toEqual(["lecture", "eocq", "seminar"]);
+    expect(w.map((i) => i.id)).toEqual(["r1:s1:read:lecture", "r1:s1:read:eocq", "r1:s1:read:seminar"]);
+    expect(w[1].after).toEqual([w[0].id]);
+    expect(w[2].after).toEqual([w[1].id]);
+    expect(w.reduce((a, i) => a + i.minutes, 0)).toBeCloseTo(total, 9);
+  });
+  it("step 2 waits for every part", () => {
+    const cat = [pm()];
+    const q = remainingWork(cat, deriveState(cat, [], [], [])).find((i) => i.step === 2)!;
+    expect(q.after).toHaveLength(3);
+  });
+  it("recording two of three parts leaves only the third", () => {
+    const w = s1([pm()], [
+      task({ kind: "read", step: 1, part: "lecture", minutes: 272.17 }),
+      task({ kind: "read", step: 1, part: "eocq", minutes: 52.93 }),
+    ]);
+    expect(w.map((i) => i.part)).toEqual(["seminar"]);
+    expect(w[0].minutes).toBeCloseTo(54.58, 9);
+    expect(w[0].after).toEqual([]);
+  });
+  it("low confidence halves each part", () => {
+    const w = s1([pm()], [], [{ readingId: "r1", step: 1, confidence: 2, answered: null, correct: null, date: "2026-01-01" }]);
+    expect(w.map((i) => i.minutes)).toEqual(parts.map((p) => expect.closeTo(p.minutes / 2, 9)));
+  });
+  it("a finished legacy single read task yields no parts", () => {
+    expect(s1([pm()], [task({ kind: "read", step: 1, minutes: total })])).toEqual([]);
+  });
+  it("declared step 1 yields no parts", () => {
+    expect(s1([pm()], [], [{ readingId: "r1", step: 1, confidence: 4, answered: null, correct: null, date: "2026-01-01" }])).toEqual([]);
+  });
+  it("a half credited legacy task fills parts in order and plans only the remainder", () => {
+    const w = s1([pm()], [task({ kind: "read", step: 1, minutes: 300 })]);
+    expect(w.map((i) => i.part)).toEqual(["eocq", "seminar"]);
+    expect(w[0].minutes).toBeCloseTo(272.17 + 52.93 - 300, 9);
+    expect(w[1].minutes).toBeCloseTo(54.58, 9);
+    expect(w[0].after).toEqual([]);
+  });
+});

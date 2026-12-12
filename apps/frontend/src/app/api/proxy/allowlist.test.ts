@@ -28,6 +28,7 @@ test.each([
   "plans/abc123/declarations/r1/2",
   "plans/abc123/restart",
   "prior-work/sources",
+  "step1-parts",
   "packages",
   "logs",
   "logs/abc123",

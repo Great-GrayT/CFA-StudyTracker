@@ -38,6 +38,7 @@ export const keys = {
   history: (planId: string, topicId?: string) =>
     (topicId === undefined ? ["history", planId] : ["history", planId, topicId]) as readonly string[],
   declarations: (planId: string) => ["declarations", planId] as const,
+  step1Parts: (planId: string) => ["step1-parts", planId] as const,
   plannerState: (planId: string) => ["planner-state", planId] as const,
   mockSessions: (planId: string) => ["mock-sessions", planId] as const,
   planPackages: (planId: string) => ["plan-packages", planId] as const,
@@ -147,6 +148,27 @@ export function useDeclarations(planId: string | undefined): UseQueryResult<Decl
     queryFn: async () =>
       (await api.get<{ items: DeclarationItem[] }>(`plans/${encodeURIComponent(planId!)}/declarations`)).items,
     enabled: !!planId,
+  });
+}
+
+/** Step 1 resource types per module from the plan's step 1 package; modules without a split are absent. */
+export type Step1Parts = Record<string, Array<{ part: string; minutes: number }>>;
+export function useStep1Parts(planId: string | undefined): UseQueryResult<Step1Parts> {
+  return useQuery({
+    queryKey: keys.step1Parts(planId ?? ""),
+    queryFn: async () => (await api.get<{ modules: Step1Parts }>(`plans/${encodeURIComponent(planId!)}/step1-parts`)).modules,
+    enabled: !!planId,
+    staleTime: 5 * 60_000,
+  });
+}
+
+/** The same per level, for onboarding where no plan exists yet. */
+export function useLevelStep1Parts(levelId: string | undefined): UseQueryResult<Step1Parts> {
+  return useQuery({
+    queryKey: ["step1-parts-level", levelId ?? ""] as const,
+    queryFn: async () => (await api.get<{ modules: Step1Parts }>(`step1-parts?levelId=${encodeURIComponent(levelId!)}`)).modules,
+    enabled: !!levelId,
+    staleTime: 5 * 60_000,
   });
 }
 
@@ -375,6 +397,8 @@ export type SessionInput = {
   note?: string;
   taskId?: string;
   finished?: boolean;
+  /** Step 1 resource type (lecture, eocq, seminar) the session covers. */
+  part?: string;
   questionNumbers?: number[];
 };
 

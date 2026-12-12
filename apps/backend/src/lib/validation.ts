@@ -3,6 +3,9 @@ import { availabilityPeriodsSchema } from "../core/availability";
 import { TUNING_RANGES } from "../core/tuning";
 import { formatSchedule, parseSchedule } from "../core/slots";
 
+export const STEP1_PARTS = ["lecture", "eocq", "seminar"] as const;
+const partsSchema = z.array(z.enum(STEP1_PARTS)).max(3);
+
 // A crafted far-future examDate would make pace.ts's remaining-hours math
 // (and anything iterating the plan's day span) churn for an unbounded span;
 // 10 years comfortably covers any real CFA candidate's plan while keeping
@@ -190,6 +193,8 @@ const priorWorkDeclarationSchema = z
     // The day the work was done; the plan's first day when left out.
     date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((d) => !Number.isNaN(Date.parse(d)), "Not a date").nullable().optional(),
     read: z.boolean().optional(),
+    // Per module only: the step 1 resource types done; absent or empty means all of step 1.
+    parts: partsSchema.optional(),
     questionsAnswered: z.number().int().min(0).max(100_000).optional(),
     accuracyPercent: z.number().min(0).max(100).nullable().optional(),
   })
@@ -209,6 +214,7 @@ const priorWorkDeclarationSchema = z
       questions: d.questions ?? legacyQuestions,
       confidence: d.confidence ?? null,
       date: d.date ?? null,
+      parts: d.readingId ? d.parts ?? [] : [],
     };
   });
 
@@ -350,6 +356,8 @@ export const declarationsSchema = z.object({
           confidence: z.number().int().min(1).max(5).optional(),
           answered: z.number().int().min(0).max(5000).optional(),
           correct: z.number().int().min(0).max(5000).optional(),
+          // Step 1 only: the resource types done; absent or empty means all of step 1.
+          parts: partsSchema.optional(),
           // The day the work was done; the plan's first day on create when left out.
           date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((d) => !Number.isNaN(Date.parse(d)), "Not a date").optional(),
         })
@@ -423,6 +431,8 @@ export const createSessionSchema = z
     note: z.string().max(2000).optional(),
     taskId: z.string().min(1).optional(),
     finished: z.boolean().optional(),
+    // Step 1 resource type the session covers, when the module's package is split by type.
+    part: z.enum(STEP1_PARTS).optional(),
   })
   .refine((d) => (d.questionsCorrect ?? 0) <= (d.questionsAnswered ?? 0), {
     message: "questionsCorrect cannot exceed questionsAnswered",

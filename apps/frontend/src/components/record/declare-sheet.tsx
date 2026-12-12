@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { toast } from "sonner";
 import { ApiError } from "@/lib/api";
-import { useDeclarations, useDeclare, usePlan, useProjection } from "@/lib/hooks";
+import { useDeclarations, useDeclare, usePlan, useProjection, useStep1Parts } from "@/lib/hooks";
 import { dateError, defaultDeclaredDate, todayIn } from "@/lib/starting-point";
 import { DeclaredDate } from "./declared-date";
 import { declarationError, declarationItem, questionsError } from "@/lib/record";
@@ -20,6 +20,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { dayText } from "@/lib/history";
+import { PART_LABELS } from "@/lib/today";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 
 export const STEP_LABELS: Record<StepNo, string> = {
@@ -49,6 +50,10 @@ export function DeclareSheet({
   const declarations = useDeclarations(planId);
   const projection = useProjection(planId);
   const plan = usePlan();
+  const step1Parts = useStep1Parts(planId);
+  const modParts = target ? step1Parts.data?.[target.readingId] ?? [] : [];
+  // Empty means all of step 1.
+  const [picked, setPicked] = useState<string[]>([]);
   const today = todayIn(plan.data?.timeZone);
   const firstDay = defaultDeclaredDate(plan.data?.startDate, today);
   const [date, setDate] = useState(firstDay);
@@ -62,6 +67,7 @@ export function DeclareSheet({
     if (!target) return;
     setStep(target.step);
     setConfidence(3);
+    setPicked([]);
     setAnswered("");
     setCorrect("");
     setDate(firstDay);
@@ -93,7 +99,7 @@ export function DeclareSheet({
     if (message) return setError(message);
     setError(null);
     try {
-      await declare.mutateAsync([declarationItem(target.readingId, step, { confidence, answered, correct, date })]);
+      await declare.mutateAsync([declarationItem(target.readingId, step, { confidence, answered, correct, date, parts: picked.length === modParts.length ? [] : picked })]);
       toast.success(`Noted. The plan was rebuilt from today with this work counted on ${dayText(date)}.`);
       onOpenChange(false);
     } catch (err) {
@@ -141,6 +147,36 @@ export function DeclareSheet({
               ))}
             </ToggleGroup>
           </fieldset>
+
+          {step === 1 && modParts.length > 0 ? (
+            <fieldset className="grid gap-1.5">
+              <legend className="mb-1.5 text-[13px] font-medium">What you finished</legend>
+              <ToggleGroup
+                type="multiple"
+                variant="outline"
+                value={picked}
+                onValueChange={setPicked}
+                className="flex w-full flex-wrap gap-1.5"
+                aria-label="Step 1 videos finished"
+              >
+                {modParts.map((m) => (
+                  <ToggleGroupItem
+                    key={m.part}
+                    value={m.part}
+                    className="h-9 flex-none rounded-md border-l px-3 first:rounded-md last:rounded-md data-[state=on]:border-primary data-[state=on]:bg-accent max-md:h-11"
+                  >
+                    {PART_LABELS[m.part] ?? m.part}
+                  </ToggleGroupItem>
+                ))}
+              </ToggleGroup>
+              <Button type="button" variant="outline" size="sm" className="w-fit max-md:h-11" onClick={() => setPicked([])}>
+                All of step 1
+              </Button>
+              <p className="text-muted-foreground text-[13px]">
+                {picked.length === 0 ? "Nothing picked counts all of step 1." : "Only the picked videos count, the rest stay in your plan."}
+              </p>
+            </fieldset>
+          ) : null}
 
           {asksCounts ? (
             <div className="grid grid-cols-2 gap-3">

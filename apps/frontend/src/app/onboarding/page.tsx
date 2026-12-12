@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { api, ApiError } from "@/lib/api";
-import { useLevels, useCurriculum, usePackages, usePlan, keys } from "@/lib/hooks";
+import { useLevels, useCurriculum, useLevelStep1Parts, usePackages, usePlan, keys } from "@/lib/hooks";
 import { hoursBetween, toISODate, startOfUTCDay } from "@/lib/pace";
 import { WEEKDAYS, type WeeklyAvailability, type PackageRole } from "@/lib/types";
 import { Mark } from "@/components/mark";
@@ -84,6 +84,7 @@ export default function OnboardingPage() {
 
   const levels = useLevels();
   const curriculum = useCurriculum(draft.levelId ?? undefined);
+  const step1Parts = useLevelStep1Parts(draft.levelId ?? undefined);
   const packages = usePackages();
   const plan = usePlan();
   // Resumable: closing the tab mid-setup must not restart a flow whose last
@@ -376,6 +377,7 @@ export default function OnboardingPage() {
                 onChange={(startingPoint) => dispatch({ type: "set", patch: { startingPoint } })}
                 defaultDate={defaultDeclaredDate(draft.startDate, todayIn())}
                 maxDate={todayIn()}
+                parts={step1Parts.data}
               />
             )}
 

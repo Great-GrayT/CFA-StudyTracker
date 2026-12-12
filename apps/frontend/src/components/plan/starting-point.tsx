@@ -9,6 +9,8 @@ import { applyDateToAll, canState, dateError, itemsError, patchItem, setStep } f
 import { DeclaredDate } from "@/components/record/declared-date";
 import { dayText } from "@/lib/history";
 import { cn } from "@/lib/utils";
+import { PART_LABELS } from "@/lib/today";
+import type { Step1Parts } from "@/lib/hooks";
 import type { DeclarationItem, StepNo, Topic } from "@/lib/types";
 
 const STEPS: { step: StepNo; label: string }[] = [
@@ -38,6 +40,7 @@ export function StartingPoint({
   onRemove,
   defaultDate,
   maxDate,
+  parts,
 }: {
   topics: Topic[];
   stored: DeclarationItem[];
@@ -52,6 +55,8 @@ export function StartingPoint({
   defaultDate: string;
   /** Last selectable day: today in the plan's zone. */
   maxDate: string;
+  /** Step 1 resource types per module; a module absent here is stated as one piece. */
+  parts?: Step1Parts;
 }) {
   const sorted = useMemo(
     () =>
@@ -159,6 +164,7 @@ export function StartingPoint({
                           item={it}
                           disabled={disabled}
                           maxDate={maxDate}
+                          parts={step === 1 ? parts?.[r.id] : undefined}
                           onPatch={(p) => onChange(patchItem(value, r.id, step, p))}
                         />
                       );
@@ -185,16 +191,50 @@ function Detail({
   item,
   disabled,
   maxDate,
+  parts,
   onPatch,
 }: {
   label: string;
   item: DeclarationItem;
   disabled: boolean;
   maxDate: string;
-  onPatch: (p: Partial<Pick<DeclarationItem, "confidence" | "answered" | "correct" | "date">>) => void;
+  parts?: Array<{ part: string; minutes: number }>;
+  onPatch: (p: Partial<Pick<DeclarationItem, "confidence" | "answered" | "correct" | "date" | "parts">>) => void;
 }) {
+  const picked = item.parts ?? [];
   return (
     <div className="flex flex-col gap-2">
+      {parts && parts.length > 0 ? (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pl-6" role="group" aria-label={`${label}: what you finished`}>
+          <span className="text-muted-foreground text-[12px]">Finished</span>
+          <div className="flex min-h-9 items-center gap-2 max-md:min-h-11">
+            <Checkbox
+              id={`sp-${item.readingId}-all`}
+              checked={picked.length === 0}
+              disabled={disabled}
+              onCheckedChange={() => onPatch({ parts: [] })}
+            />
+            <Label htmlFor={`sp-${item.readingId}-all`} className="text-[13px] font-normal">All of step 1</Label>
+          </div>
+          {parts.map((pt) => (
+            <div key={pt.part} className="flex min-h-9 items-center gap-2 max-md:min-h-11">
+              <Checkbox
+                id={`sp-${item.readingId}-p-${pt.part}`}
+                checked={picked.includes(pt.part)}
+                disabled={disabled}
+                onCheckedChange={(v) => {
+                  const next = v === true ? [...picked, pt.part] : picked.filter((x) => x !== pt.part);
+                  // Every part ticked is the same as all of step 1.
+                  onPatch({ parts: next.length === parts.length ? [] : next });
+                }}
+              />
+              <Label htmlFor={`sp-${item.readingId}-p-${pt.part}`} className="text-[13px] font-normal">
+                {PART_LABELS[pt.part] ?? pt.part}
+              </Label>
+            </div>
+          ))}
+        </div>
+      ) : null}
       <DetailFields label={label} item={item} disabled={disabled} onPatch={onPatch} />
       <DeclaredDate
         id={`sp-${item.readingId}-${item.step}-date`}

@@ -191,6 +191,8 @@ export type StudyNextTask = {
   date: string;
   kind: string;
   step: number | null;
+  /** Step 1 resource type (lecture, eocq, seminar), null for a whole-module read. */
+  part?: string | null;
   topicName: string;
   readingNames: string[];
   estimatedMinutes: number;
@@ -287,6 +289,8 @@ export type PrescribedTask = {
   questionCount: number | null;
   /** Why an extra task was added, null for base work. */
   extraReason: string | null;
+  /** Step 1 resource type (lecture, eocq, seminar), null for a whole-module read. */
+  part?: string | null;
   answerReviewDone: boolean;
   mockRef: string | null;
   /** How much faster than normal the plan asks for this task (1.5 = 1.5x); null or absent at normal pace. */
@@ -437,6 +441,8 @@ export type DeclarationItem = {
   confidence?: number;
   answered?: number;
   correct?: number;
+  /** Step 1 only: resource types done; absent or empty means all of step 1. */
+  parts?: string[];
   /** YYYY-MM-DD the work was done. The server defaults it to the plan's first day. */
   date?: string;
 };
@@ -468,6 +474,7 @@ export type HistoryTaskRecord = {
   status: "done" | "partial";
   offPlan: boolean;
   extraReason: string | null;
+  part?: string | null;
   packageId: string | null;
   packageName: string | null;
   materials: HistoryMaterial[];

@@ -108,3 +108,11 @@ test("paceHint names the speed-up per kind and stays quiet at normal pace", () =
   expect(paceHint("questions", 1)).toBeNull();
   expect(paceHint("questions", null)).toBeNull();
 });
+
+test("partLabel names a step 1 part, else falls back to the kind", async () => {
+  const { partLabel } = await import("./today");
+  expect(partLabel({ kind: "read", part: "lecture" })).toBe("Teaching video");
+  expect(partLabel({ kind: "read", part: "eocq" })).toBe("End of chapter questions video");
+  expect(partLabel({ kind: "read", part: "seminar" })).toBe("Seminar");
+  expect(partLabel({ kind: "questions", part: null })).toBe("Questions");
+});

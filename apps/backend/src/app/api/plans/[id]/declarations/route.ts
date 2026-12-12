@@ -88,12 +88,14 @@ export async function POST(req: Request): Promise<Response> {
           planId, readingId: i.readingId, step: i.step,
           date: new Date(`${dateOf.get(`${i.readingId}|${i.step}`)}T00:00:00Z`),
           confidence: i.confidence ?? null, answered: i.answered ?? null, correct: i.correct ?? null,
+          parts: i.step === 1 ? i.parts ?? [] : [],
         },
         update: {
           ...(i.date !== undefined && { date: new Date(`${i.date}T00:00:00Z`) }),
           ...(i.confidence !== undefined && { confidence: i.confidence }),
           ...(i.answered !== undefined && { answered: i.answered }),
           ...(i.correct !== undefined && { correct: i.correct }),
+          ...(i.step === 1 && i.parts !== undefined && { parts: i.parts }),
         },
       }),
     ),
@@ -120,7 +122,7 @@ export async function GET(req: Request): Promise<Response> {
   }
   const rows = await db.stepDeclaration.findMany({
     where: { planId },
-    select: { readingId: true, step: true, confidence: true, answered: true, correct: true, date: true },
+    select: { readingId: true, step: true, confidence: true, answered: true, correct: true, parts: true, date: true },
     orderBy: [{ readingId: "asc" }, { step: "asc" }],
   });
   return Response.json({ items: rows.map((r) => ({ ...r, date: r.date.toISOString().slice(0, 10) })) });

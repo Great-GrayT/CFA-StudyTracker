@@ -27,7 +27,7 @@ test("orders by date then order, only after today, pending and on-plan", () => {
   );
   expect(out.map((x) => x.taskId)).toEqual(["a", "b", "late"]);
   expect(out[0]).toEqual({
-    taskId: "a", date: "2026-12-12", kind: "content-notes", step: 1,
+    taskId: "a", date: "2026-12-12", kind: "content-notes", step: 1, part: null,
     topicName: "Quant", readingNames: ["Reading 2"], estimatedMinutes: 30,
   });
 });

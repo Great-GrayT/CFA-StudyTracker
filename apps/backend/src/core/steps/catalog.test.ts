@@ -117,3 +117,28 @@ describe("step 3 review share", () => {
     expect(lead.resourceIds).toContain("k-n");
   });
 });
+
+describe("step 1 parts (Meldrum Economics LM1)", () => {
+  const rd: ReadingRow[] = [{ id: "e1", topicId: "t1", order: 1, topicOrder: 1, examWeightMin: 10, examWeightMax: 20 }];
+  const us = [unit("eu", "mm-l2", ["e1"], 10)];
+  const rs = [
+    res("seminar", "eu", "seminar", { durationSeconds: 3275 }),
+    res("lec", "eu", "lecture", { durationSeconds: 16330 }),
+    res("eocq", "eu", "eocq", { durationSeconds: 3176 }),
+    res("rev", "eu", "review", { durationSeconds: 3526 }),
+  ];
+  const cat = buildCatalog({ readings: rd, units: us, resources: rs, planPackageSlugs: ["mm-l2"], priority, lesHours: 200 });
+  const o1 = cat[0].options[1][0];
+
+  it("splits by resource type in teaching, eocq, seminar order and keeps review in step 3", () => {
+    expect(o1.parts!.map((p) => p.part)).toEqual(["lecture", "eocq", "seminar"]);
+    expect(o1.parts!.map((p) => p.minutes * 60)).toEqual([16330, 3176, 3275].map((x) => expect.closeTo(x, 5)));
+    expect(o1.parts!.reduce((a, p) => a + p.minutes, 0)).toBeCloseTo(o1.minutes, 9);
+    expect(o1.minutes).toBeCloseTo((16330 + 3176 + 3275) / 60, 9);
+    expect(o1.parts!.flatMap((p) => p.resourceIds).sort()).toEqual(["eocq", "lec", "seminar"]);
+  });
+  it("LES notes stay one undivided item", () => {
+    const c = build(["cfa-les"]);
+    expect(c[0].options[1][0].parts).toBeUndefined();
+  });
+});

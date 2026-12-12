@@ -242,3 +242,14 @@ describe("schedule mock gate", () => {
     expect(s3 < addDays(exam, -28)).toBe(true);
   });
 });
+
+describe("crash per step 1 part", () => {
+  it("each part item is crashed on its own and the total matches one item", async () => {
+    
+    const mk = (m: number) => item({ minutes: m, kind: "read", step: 1 });
+    const parts = [100, 30, 20].map(mk);
+    const k = 1.5;
+    const sum = parts.reduce((a, p) => a + p.minutes * crashFactor(p, k), 0);
+    expect(sum).toBeCloseTo(mk(150).minutes * crashFactor(mk(150), k), 9);
+  });
+});

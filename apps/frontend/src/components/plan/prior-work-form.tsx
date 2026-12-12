@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { OfflineLine, regionState } from "@/components/states/region-states";
 import { StartingPoint } from "@/components/plan/starting-point";
 import { ApiError } from "@/lib/api";
-import { useCurriculum, useDeclarations, useDeclare, useRemoveDeclaration } from "@/lib/hooks";
+import { useCurriculum, useDeclarations, useDeclare, useRemoveDeclaration, useStep1Parts } from "@/lib/hooks";
 import { dateError, defaultDeclaredDate, itemsError, todayIn } from "@/lib/starting-point";
 import { dayText } from "@/lib/history";
 import { useOnline } from "@/hooks/use-online";
@@ -23,6 +23,7 @@ export function PriorWorkForm({ plan, onSaved }: { plan: Plan; onSaved?: () => v
   const stored = useDeclarations(plan.id);
   const declare = useDeclare(plan.id);
   const remove = useRemoveDeclaration(plan.id);
+  const step1Parts = useStep1Parts(plan.id);
   const [draft, setDraft] = useState<DeclarationItem[]>([]);
   const [error, setError] = useState<string | null>(null);
 
@@ -69,6 +70,7 @@ export function PriorWorkForm({ plan, onSaved }: { plan: Plan; onSaved?: () => v
         onChange={setDraft}
         defaultDate={defaultDeclaredDate(plan.startDate, today)}
         maxDate={today}
+        parts={step1Parts.data}
       />
       {error ? (
         <p className="text-alarm-ink text-[13px]" role="alert">

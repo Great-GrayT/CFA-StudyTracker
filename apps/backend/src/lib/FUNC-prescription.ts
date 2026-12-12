@@ -55,6 +55,8 @@ export type PrescribedTask = {
   round: number | null;
   questionCount: number | null;
   extraReason: string | null;
+  /** Step 1 resource type (lecture, eocq, seminar), null for a whole-module read. */
+  part: string | null;
   answerReviewDone: boolean;
   mockRef: string | null;
   /** How much faster than normal the plan asks for this task (1.5 = 1.5x), null at normal pace. */
@@ -413,7 +415,7 @@ export async function getPrescription(
       step: task.step,
       round: task.round,
       questionCount: task.questionCount,
-      extraReason: task.extraReason,
+      extraReason: task.extraReason, part: task.part,
       answerReviewDone: task.answerReviewDone,
       mockRef: task.mockRef,
       pace: paceOf(task, offPlan),

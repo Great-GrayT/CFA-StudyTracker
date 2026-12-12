@@ -70,9 +70,23 @@ export async function POST(req: Request): Promise<Response> {
     note: input.note,
   };
 
+  // A part chosen by hand settles the module's pending task for that part when it is due,
+  // else it is logged off plan with the part stored so the engine credits that part.
+  let taskId = input.taskId;
+  if (!taskId && input.part) {
+    const pending = await db.planTask.findFirst({
+      where: {
+        planId, step: 1, part: input.part, readingIds: { has: input.readingId },
+        status: "pending", date: { lte: dayDate },
+      },
+      orderBy: [{ date: "asc" }, { order: "asc" }],
+    });
+    if (pending) taskId = pending.id;
+  }
+
   let task;
-  if (input.taskId) {
-    const planned = await db.planTask.findUnique({ where: { id: input.taskId } });
+  if (taskId) {
+    const planned = await db.planTask.findUnique({ where: { id: taskId } });
     if (!planned || planned.planId !== planId) {
       return Response.json({ error: "Task not found on this plan" }, { status: 404 });
     }
@@ -96,6 +110,7 @@ export async function POST(req: Request): Promise<Response> {
           date: dayDate,
           order: last ? last.order + 1 : OFF_PLAN_ORDER_BASE,
           kind: input.kind,
+          ...(input.part ? { part: input.part, step: 1 } : {}),
           readingIds: [input.readingId],
           // The session's own minutes are the only measure of the material it
           // covered, so they are its estimate too.
@@ -124,6 +139,7 @@ export async function POST(req: Request): Promise<Response> {
         id: row.id,
         status: row.status,
         kind: row.kind,
+        part: row.part,
         readingIds: row.readingIds,
         actualMinutes: row.actualMinutes,
         insertedBecause: row.insertedBecause,

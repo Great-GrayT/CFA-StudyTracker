@@ -4,6 +4,7 @@ export type NextTaskInput = {
   order: number;
   kind: string;
   step: number | null;
+  part?: string | null;
   readingIds: string[];
   estimatedMinutes: number;
   status: string;
@@ -15,6 +16,7 @@ export type StudyNextTask = {
   date: string;
   kind: string;
   step: number | null;
+  part: string | null;
   topicName: string;
   readingNames: string[];
   estimatedMinutes: number;
@@ -42,6 +44,7 @@ export function nextPlanTasks(
         date: t.date.toISOString().slice(0, 10),
         kind: t.kind,
         step: t.step,
+        part: t.part ?? null,
         topicName: found[0]?.topicName ?? "",
         readingNames: found.map((r) => r.name),
         estimatedMinutes: t.estimatedMinutes,

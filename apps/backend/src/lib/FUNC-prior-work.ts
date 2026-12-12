@@ -171,6 +171,7 @@ export function scopeReadingIds(declarations: PriorWorkDeclaration[], topics: Ma
 
 export type DeclaredStep = {
   readingId: string; step: 1 | 2; confidence: number | null; answered: number | null; correct: number | null;
+  parts: string[];
   date: Date;
 };
 
@@ -187,10 +188,10 @@ export function declaredSteps(
     const c = spread(correct, readings.length);
     readings.forEach((r, i) => {
       if (d.notesFrom || d.videosFrom) {
-        out.push({ readingId: r.id, step: 1, confidence: d.confidence ?? 3, answered: null, correct: null, date: dateOf(d, defaultDate) });
+        out.push({ readingId: r.id, step: 1, confidence: d.confidence ?? 3, answered: null, correct: null, parts: d.parts, date: dateOf(d, defaultDate) });
       }
       if (a[i]! > 0) {
-        out.push({ readingId: r.id, step: 2, confidence: null, answered: a[i]!, correct: Math.min(a[i]!, c[i]!), date: dateOf(d, defaultDate) });
+        out.push({ readingId: r.id, step: 2, confidence: null, answered: a[i]!, correct: Math.min(a[i]!, c[i]!), parts: [], date: dateOf(d, defaultDate) });
       }
     });
   }

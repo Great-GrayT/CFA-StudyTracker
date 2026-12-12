@@ -33,7 +33,7 @@ export function patchItem(
   items: DeclarationItem[],
   readingId: string,
   step: StepNo,
-  patch: Partial<Pick<DeclarationItem, "confidence" | "answered" | "correct" | "date">>,
+  patch: Partial<Pick<DeclarationItem, "confidence" | "answered" | "correct" | "date" | "parts">>,
 ): DeclarationItem[] {
   return items.map((i) => (i.readingId === readingId && i.step === step ? { ...i, ...patch } : i));
 }
