@@ -65,10 +65,15 @@ export function ServiceWorkerRegistrar(): null {
         duration: Infinity,
         action: {
           label: "Reload",
-          onClick: () => {
-            if (waiting) {
+          onClick: async () => {
+            // The build check usually offers first with no worker in hand, and a
+            // plain reload never activates a waiting worker, which looped the
+            // prompt forever. Look the waiting worker up at click time.
+            const reg = await navigator.serviceWorker.getRegistration().catch(() => undefined);
+            const next = waiting ?? reg?.waiting ?? null;
+            if (next) {
               skipWaitingSent = true;
-              waiting.postMessage({ type: "SKIP_WAITING" });
+              next.postMessage({ type: "SKIP_WAITING" });
             } else {
               window.location.reload();
             }
